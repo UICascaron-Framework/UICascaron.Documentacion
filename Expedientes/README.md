@@ -1,0 +1,18 @@
+# Expedientes
+
+Los expedientes nuevos del framework van en esta carpeta, numerados.
+
+## Heredados de Lab-Documentos
+
+Lo que se hizo mientras el framework era Framework-Concept queda donde está: en `hdcm-dev/Lab-Documentos.Documentacion`, carpeta `PROMPTs/Concepts/01-Framework-Concept/`. No se mueve. Este índice lo apunta.
+
+| Qué | Dónde, dentro de esa carpeta |
+|---|---|
+| Prompts 01 a 05 del PO (crear el concepto, flujo de autenticación, pruebas de iOS, coherencia y reedición, correr la aplicación) | `01-Crear-Framework-Concept.md` a `05-Correr-Aplicacion.md` |
+| Expediente 0001, framework MAUI autoactualizable | `OUTPUTs/Expedientes/0001-Framework-Concept-Maui-Autoactualizable/` |
+| Ensayos E01 a E05 (WASM descargado en el WebView, integración de la demo, red y autenticación, arranque superpuesto, ingreso en el contenido) | `OUTPUTs/Ensayos/` |
+| Bitácoras (registro, núcleos, cohesión, verificación de la guía, investigación, relevamientos) | `OUTPUTs/Bitacoras/` |
+
+El índice temático de la guía está en el mismo repo: `ia-db/indexes/13_Framework-Concept.md`.
+
+Dos ramas de Lab-Documentos quedaron sin fusionar: `fc/e04-arranque-superpuesto` y `fc/e04-semilla-apk`. Son ensayos sobre el tiempo de arranque y se retoman si se vuelve sobre esa decisión.

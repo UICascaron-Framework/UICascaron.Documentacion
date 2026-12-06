@@ -1,0 +1,82 @@
+12-06 18:08:39.960 I/FC      ( 7765): t=2047ms arranque: pantalla visible
+12-06 18:08:40.301 I/FC      ( 7765): t=2393ms db: esquema 1 comprobado
+12-06 18:08:40.337 I/FC      ( 7765): t=2429ms red: RedSinServidor (señal SistemaConRed; sistema con internet)
+12-06 18:08:40.619 I/FC      ( 7765): t=2711ms claves: demo-2026 cargada
+12-06 18:08:40.851 I/FC      ( 7765): t=2943ms red: salud ok (HTTP 200)
+12-06 18:08:40.851 I/FC      ( 7765): t=2943ms red: EnLinea (señal SaludOk; sistema con internet)
+12-06 18:08:40.851 I/FC      ( 7765): t=2944ms outbox: volvió el servidor; se envía lo pendiente
+12-06 18:08:41.032 I/FC      ( 7765): t=3125ms actualizador: semilla: ya revisada para esta instalación del cascarón; no se carga
+12-06 18:08:41.033 I/FC      ( 7765): t=3126ms arranque: ContenidoListo 1.0.0+daf8b9a
+12-06 18:08:42.936 I/FC      ( 7765): t=5028ms ERROR sincronizador: InvalidCastException: Specified cast is not valid.
+12-06 18:08:46.728 I/FC      ( 7765): t=8820ms ERROR sincronizador: InvalidCastException: Specified cast is not valid.
+12-06 18:08:46.814 I/FC      ( 7765): t=8906ms contenido: hybridwebview agregado (1.0.0+daf8b9a)
+12-06 18:08:53.543 I/FC      ( 7765): t=15635ms servidor: req#1 GET /index.html
+12-06 18:08:55.503 I/AndroidRuntime( 7866): VM exiting with result code 0, cleanup skipped.
+12-06 18:08:55.540 I/FC      ( 7765): t=17632ms servidor: req#3 GET /css/app.css
+12-06 18:08:55.693 I/FC      ( 7765): t=17785ms servidor: req#4 GET /js/puente.js
+12-06 18:08:55.742 I/FC      ( 7765): t=17834ms servidor: req#5 GET /_framework/blazor.webassembly.js
+12-06 18:08:55.770 I/FC      ( 7765): t=17863ms servidor: req#6 GET /_framework/dotnet.js
+12-06 18:08:55.774 I/FC      ( 7765): t=17866ms contenido: carga iniciada (1.0.0+daf8b9a)
+12-06 18:08:55.825 I/FC      ( 7765): t=17918ms servidor: req#7 GET /_framework/dotnet.runtime.js
+12-06 18:08:55.846 I/FC      ( 7765): t=17938ms servidor: req#8 GET /_framework/dotnet.native.js
+12-06 18:08:55.856 I/FC      ( 7765): t=17948ms servidor: req#9 GET /_framework/dotnet.native.wasm
+12-06 18:08:55.916 I/FC      ( 7765): t=18008ms servidor: req#10 GET /_framework/Microsoft.AspNetCore.Components.WebAssembly.wasm
+12-06 18:08:55.917 I/FC      ( 7765): t=18009ms servidor: req#11 GET /_framework/Microsoft.AspNetCore.Components.Web.wasm
+12-06 18:08:55.918 I/FC      ( 7765): t=18010ms servidor: req#12 GET /_framework/System.Runtime.InteropServices.JavaScript.wasm
+12-06 18:08:55.919 I/FC      ( 7765): t=18012ms servidor: req#13 GET /_framework/Microsoft.Extensions.Configuration.Json.wasm
+12-06 18:08:55.925 I/FC      ( 7765): t=18018ms servidor: req#14 GET /_framework/Microsoft.Extensions.Configuration.Abstractions.wasm
+12-06 18:08:55.933 I/FC      ( 7765): t=18019ms servidor: req#15 GET /_framework/Microsoft.AspNetCore.Components.wasm
+12-06 18:08:55.936 I/FC      ( 7765): t=18028ms servidor: req#16 GET /_framework/System.Private.CoreLib.wasm
+12-06 18:08:55.957 I/FC      ( 7765): t=18030ms servidor: req#17 GET /_framework/Microsoft.Extensions.Logging.Abstractions.wasm
+12-06 18:08:55.958 I/FC      ( 7765): t=18035ms servidor: req#19 GET /_framework/Microsoft.Extensions.Configuration.wasm
+12-06 18:08:55.959 I/FC      ( 7765): t=18037ms servidor: req#18 GET /_framework/Microsoft.Extensions.DependencyInjection.wasm
+12-06 18:08:55.973 I/FC      ( 7765): t=18065ms servidor: req#20 GET /_framework/Microsoft.Extensions.Primitives.wasm
+12-06 18:08:55.973 I/FC      ( 7765): t=18065ms servidor: req#21 GET /_framework/Microsoft.Extensions.Options.wasm
+12-06 18:08:55.975 I/FC      ( 7765): t=18067ms servidor: req#22 GET /_framework/Microsoft.JSInterop.wasm
+12-06 18:08:56.002 I/FC      ( 7765): t=18094ms servidor: req#24 GET /_framework/Microsoft.JSInterop.WebAssembly.wasm
+12-06 18:08:56.002 I/FC      ( 7765): t=18095ms servidor: req#27 GET /_framework/System.Collections.wasm
+12-06 18:08:56.004 I/FC      ( 7765): t=18094ms servidor: req#28 GET /_framework/System.Collections.Concurrent.wasm
+12-06 18:08:56.005 I/FC      ( 7765): t=18098ms servidor: req#30 GET /_framework/System.ComponentModel.wasm
+12-06 18:08:56.006 I/FC      ( 7765): t=18098ms servidor: req#29 GET /_framework/System.Console.wasm
+12-06 18:08:56.008 I/FC      ( 7765): t=18101ms servidor: req#32 GET /_framework/System.IO.Compression.ZipFile.wasm
+12-06 18:08:56.011 I/FC      ( 7765): t=18101ms servidor: req#33 GET /_framework/System.IO.Compression.wasm
+12-06 18:08:56.011 I/FC      ( 7765): t=18099ms servidor: req#31 GET /_framework/System.Diagnostics.DiagnosticSource.wasm
+12-06 18:08:56.013 I/FC      ( 7765): t=18105ms servidor: req#35 GET /_framework/System.Linq.wasm
+12-06 18:08:56.014 I/FC      ( 7765): t=18102ms servidor: req#23 GET /_framework/Microsoft.Extensions.Logging.wasm
+12-06 18:08:56.016 I/FC      ( 7765): t=18109ms servidor: req#37 GET /_framework/System.Private.Uri.wasm
+12-06 18:08:56.021 I/FC      ( 7765): t=18113ms servidor: req#39 GET /_framework/System.Security.Cryptography.wasm
+12-06 18:08:56.023 I/FC      ( 7765): t=18111ms servidor: req#38 GET /_framework/System.Runtime.wasm
+12-06 18:08:56.025 I/FC      ( 7765): t=18117ms servidor: req#41 GET /_framework/System.Text.Json.wasm
+12-06 18:08:56.028 I/FC      ( 7765): t=18120ms servidor: req#42 GET /_framework/System.Text.RegularExpressions.wasm
+12-06 18:08:56.028 I/FC      ( 7765): t=18102ms servidor: req#25 GET /_framework/System.Collections.Immutable.wasm
+12-06 18:08:56.031 I/FC      ( 7765): t=18123ms servidor: req#43 GET /_framework/System.Threading.wasm
+12-06 18:08:56.031 I/FC      ( 7765): t=18102ms servidor: req#26 GET /_framework/Microsoft.Extensions.DependencyInjection.Abstractions.wasm
+12-06 18:08:56.033 I/FC      ( 7765): t=18125ms servidor: req#44 GET /_framework/UICascaron.Content.wasm
+12-06 18:08:56.041 I/FC      ( 7765): t=18121ms servidor: req#40 GET /_framework/System.Text.Encodings.Web.wasm
+12-06 18:08:56.041 I/FC      ( 7765): t=18114ms servidor: req#34 GET /_framework/System.IO.Pipelines.wasm
+12-06 18:08:56.042 I/FC      ( 7765): t=18111ms servidor: req#36 GET /_framework/System.Memory.wasm
+12-06 18:08:56.106 I/FC      ( 7765): t=18198ms servidor: req#45 GET /_framework/UICascaron.Core.wasm
+12-06 18:08:56.110 I/FC      ( 7765): t=18201ms servidor: req#46 GET /favicon.ico → sin manejar
+12-06 18:08:56.129 I/FC      ( 7765): t=18221ms servidor: req#47 GET /_framework/icudt_EFIGS.dat
+12-06 18:08:56.830 I/FC      ( 7765): t=18922ms contenido: consulta del arranque en frío (sin Listo a los 10 s)
+12-06 18:08:56.837 I/FC      ( 7765): t=18929ms canal: GET dev/puente-1/indice.json
+12-06 18:08:56.852 I/FC      ( 7765): t=18944ms red: llamada fallida (canal WebException)
+12-06 18:08:56.852 I/FC      ( 7765): t=18944ms red: RedSinServidor (señal LlamadaFallida; sistema con internet)
+12-06 18:08:56.868 I/FC      ( 7765): t=18960ms acciones: localidades.guardar=sí, encuesta.enviar=pendiente, outbox.enviarAhora=no, sesion.ingresar=no
+12-06 18:08:56.873 I/FC      ( 7765): t=18965ms ERROR consulta (ArranqueEnFrio): WebException: Failed to connect to /i9dev:8099
+12-06 18:08:56.873 I/FC      ( 7765): t=18966ms red: salud falla (HttpRequestException: Connection failure)
+12-06 18:08:57.165 I/FC      ( 7765): t=19257ms red: sistema sin internet, perfiles []
+12-06 18:08:57.165 I/FC      ( 7765): t=19257ms red: SinRed (señal SistemaSinRed; sistema sin internet)
+12-06 18:08:57.165 I/FC      ( 7765): t=19257ms acciones: localidades.guardar=sí, encuesta.enviar=pendiente, outbox.enviarAhora=no, sesion.ingresar=no
+12-06 18:08:57.725 I/chromium( 7765): [INFO:CONSOLE:84] "FC-MARCA primer-render contenido=1.0.0+daf8b9a perf.now=5115ms", source: https://0.0.0.1/js/puente.js (84)
+12-06 18:08:57.793 I/FC      ( 7765): t=19886ms puente Listo(1.0.0+daf8b9a)
+12-06 18:08:57.833 I/FC      ( 7765): t=19926ms FC-MARCA primer-render contenido=1.0.0+daf8b9a tpr=19817ms (leída por el cascarón)
+12-06 18:08:59.725 I/FC      ( 7765): t=21817ms red: sistema con internet, perfiles [WiFi]
+12-06 18:08:59.725 I/FC      ( 7765): t=21817ms red: RedSinServidor (señal SistemaConRed; sistema con internet)
+12-06 18:08:59.725 I/FC      ( 7765): t=21818ms acciones: localidades.guardar=sí, encuesta.enviar=pendiente, outbox.enviarAhora=no, sesion.ingresar=no
+12-06 18:09:00.275 I/FC      ( 7765): t=22367ms red: salud ok (HTTP 200)
+12-06 18:09:00.275 I/FC      ( 7765): t=22368ms red: EnLinea (señal SaludOk; sistema con internet)
+12-06 18:09:00.276 I/FC      ( 7765): t=22368ms outbox: volvió el servidor; se envía lo pendiente
+12-06 18:09:00.279 I/FC      ( 7765): t=22371ms acciones: localidades.guardar=sí, encuesta.enviar=sí, outbox.enviarAhora=sí, sesion.ingresar=no
+12-06 18:09:00.283 I/FC      ( 7765): t=22375ms ERROR sincronizador: InvalidCastException: Specified cast is not valid.
+12-06 18:09:30.317 I/FC      ( 7765): t=52409ms ERROR sincronizador: InvalidCastException: Specified cast is not valid.

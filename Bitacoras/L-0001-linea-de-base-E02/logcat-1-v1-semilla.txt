@@ -1,0 +1,91 @@
+12-06 18:00:26.353 D/AndroidRuntime(  292): >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-06 18:00:26.358 I/AndroidRuntime(  292): Using default boot image
+12-06 18:00:26.358 I/AndroidRuntime(  292): Leaving lock profiling enabled
+12-06 18:00:51.010 I/AndroidRuntime( 1027): VM exiting with result code 0, cleanup skipped.
+12-06 18:02:05.064 I/AndroidRuntime( 4488): VM exiting with result code 0, cleanup skipped.
+12-06 18:02:40.197 I/FC      ( 5405): t=3957ms arranque: pantalla visible
+12-06 18:02:40.806 I/FC      ( 5405): t=4572ms db: creada /data/user/0/com.uicascaron.demo/files/cascaron.db con esquema 1
+12-06 18:02:40.857 I/FC      ( 5405): t=4623ms red: RedSinServidor (señal SistemaConRed; sistema con internet)
+12-06 18:02:41.225 I/FC      ( 5405): t=4991ms claves: demo-2026 cargada
+12-06 18:02:41.802 I/FC      ( 5405): t=5569ms red: salud ok (HTTP 200)
+12-06 18:02:41.803 I/FC      ( 5405): t=5569ms red: EnLinea (señal SaludOk; sistema con internet)
+12-06 18:02:41.803 I/FC      ( 5405): t=5569ms outbox: volvió el servidor; se envía lo pendiente
+12-06 18:02:51.313 I/FC      ( 5405): t=15079ms semilla: contenido 1.0.0+daf8b9a, 1 definición(es)
+12-06 18:03:01.302 I/FC      ( 5405): t=25068ms actualizador: activada la semilla 1.0.0+daf8b9a
+12-06 18:03:01.303 I/FC      ( 5405): t=25070ms arranque: ContenidoListo 1.0.0+daf8b9a
+12-06 18:03:02.032 I/FC      ( 5405): t=25798ms contenido: hybridwebview agregado (1.0.0+daf8b9a)
+12-06 18:03:06.102 I/FC      ( 5405): t=29868ms servidor: req#1 GET /index.html
+12-06 18:03:06.901 I/FC      ( 5405): t=30667ms servidor: req#2 GET /css/app.css
+12-06 18:03:07.114 I/FC      ( 5405): t=30880ms servidor: req#4 GET /js/puente.js
+12-06 18:03:07.128 I/FC      ( 5405): t=30895ms servidor: req#5 GET /_framework/blazor.webassembly.js
+12-06 18:03:07.185 I/FC      ( 5405): t=30951ms servidor: req#6 GET /_framework/dotnet.js
+12-06 18:03:07.217 I/FC      ( 5405): t=30984ms servidor: req#7 GET /favicon.ico → sin manejar
+12-06 18:03:07.221 I/FC      ( 5405): t=30987ms contenido: carga iniciada (1.0.0+daf8b9a)
+12-06 18:03:07.266 I/FC      ( 5405): t=31032ms servidor: req#8 GET /_framework/dotnet.runtime.js
+12-06 18:03:07.295 I/FC      ( 5405): t=31040ms servidor: req#9 GET /_framework/dotnet.native.js
+12-06 18:03:07.295 I/FC      ( 5405): t=31041ms servidor: req#10 GET /_framework/dotnet.native.wasm
+12-06 18:03:07.426 I/FC      ( 5405): t=31192ms servidor: req#13 GET /_framework/Microsoft.AspNetCore.Components.WebAssembly.wasm
+12-06 18:03:07.431 I/FC      ( 5405): t=31197ms servidor: req#14 GET /_framework/System.Private.CoreLib.wasm
+12-06 18:03:07.434 I/FC      ( 5405): t=31200ms servidor: req#12 GET /_framework/System.Runtime.InteropServices.JavaScript.wasm
+12-06 18:03:07.460 I/FC      ( 5405): t=31226ms servidor: req#19 GET /_framework/Microsoft.Extensions.DependencyInjection.Abstractions.wasm
+12-06 18:03:07.498 I/FC      ( 5405): t=31264ms servidor: req#20 GET /_framework/Microsoft.Extensions.DependencyInjection.wasm
+12-06 18:03:07.513 I/FC      ( 5405): t=31200ms servidor: req#15 GET /_framework/Microsoft.AspNetCore.Components.wasm
+12-06 18:03:07.516 I/FC      ( 5405): t=31282ms servidor: req#21 GET /_framework/Microsoft.Extensions.Logging.wasm
+12-06 18:03:07.526 I/FC      ( 5405): t=31208ms servidor: req#11 GET /_framework/Microsoft.AspNetCore.Components.Web.wasm
+12-06 18:03:07.528 I/FC      ( 5405): t=31294ms servidor: req#22 GET /_framework/Microsoft.Extensions.Options.wasm
+12-06 18:03:07.530 I/FC      ( 5405): t=31222ms servidor: req#18 GET /_framework/Microsoft.Extensions.Configuration.Abstractions.wasm
+12-06 18:03:07.545 I/FC      ( 5405): t=31311ms servidor: req#23 GET /_framework/Microsoft.Extensions.Primitives.wasm
+12-06 18:03:07.549 I/FC      ( 5405): t=31315ms servidor: req#24 GET /_framework/Microsoft.JSInterop.WebAssembly.wasm
+12-06 18:03:07.567 I/FC      ( 5405): t=31207ms servidor: req#16 GET /_framework/Microsoft.Extensions.Configuration.Json.wasm
+12-06 18:03:07.568 I/FC      ( 5405): t=31221ms servidor: req#17 GET /_framework/Microsoft.Extensions.Configuration.wasm
+12-06 18:03:07.570 I/FC      ( 5405): t=31336ms servidor: req#26 GET /_framework/System.Collections.Immutable.wasm
+12-06 18:03:07.599 I/FC      ( 5405): t=31365ms servidor: req#27 GET /_framework/System.ComponentModel.wasm
+12-06 18:03:07.601 I/FC      ( 5405): t=31368ms servidor: req#28 GET /_framework/System.Console.wasm
+12-06 18:03:07.604 I/FC      ( 5405): t=31370ms servidor: req#29 GET /_framework/System.Collections.Concurrent.wasm
+12-06 18:03:07.609 I/FC      ( 5405): t=31375ms servidor: req#31 GET /_framework/Microsoft.Extensions.Logging.Abstractions.wasm
+12-06 18:03:07.614 I/FC      ( 5405): t=31378ms servidor: req#25 GET /_framework/Microsoft.JSInterop.wasm
+12-06 18:03:07.614 I/FC      ( 5405): t=31378ms servidor: req#30 GET /_framework/System.Diagnostics.DiagnosticSource.wasm
+12-06 18:03:07.616 I/FC      ( 5405): t=31382ms servidor: req#32 GET /_framework/System.Linq.wasm
+12-06 18:03:07.622 I/FC      ( 5405): t=31388ms servidor: req#37 GET /_framework/System.Private.Uri.wasm
+12-06 18:03:07.628 I/FC      ( 5405): t=31383ms servidor: req#34 GET /_framework/System.IO.Compression.ZipFile.wasm
+12-06 18:03:07.628 I/FC      ( 5405): t=31386ms servidor: req#35 GET /_framework/System.Memory.wasm
+12-06 18:03:07.628 I/FC      ( 5405): t=31387ms servidor: req#36 GET /_framework/System.Collections.wasm
+12-06 18:03:07.630 I/FC      ( 5405): t=31396ms servidor: req#39 GET /_framework/System.Text.Encodings.Web.wasm
+12-06 18:03:07.635 I/FC      ( 5405): t=31394ms servidor: req#38 GET /_framework/System.IO.Pipelines.wasm
+12-06 18:03:07.636 I/FC      ( 5405): t=31402ms servidor: req#41 GET /_framework/System.Security.Cryptography.wasm
+12-06 18:03:07.640 I/FC      ( 5405): t=31406ms servidor: req#42 GET /_framework/System.Runtime.wasm
+12-06 18:03:07.641 I/FC      ( 5405): t=31382ms servidor: req#33 GET /_framework/System.IO.Compression.wasm
+12-06 18:03:07.658 I/FC      ( 5405): t=31396ms servidor: req#40 GET /_framework/System.Text.Json.wasm
+12-06 18:03:07.660 I/FC      ( 5405): t=31407ms servidor: req#43 GET /_framework/System.Text.RegularExpressions.wasm
+12-06 18:03:07.687 I/FC      ( 5405): t=31454ms servidor: req#44 GET /_framework/System.Threading.wasm
+12-06 18:03:07.692 I/FC      ( 5405): t=31457ms servidor: req#45 GET /_framework/UICascaron.Core.wasm
+12-06 18:03:07.714 I/FC      ( 5405): t=31480ms servidor: req#46 GET /_framework/icudt_EFIGS.dat
+12-06 18:03:07.782 I/FC      ( 5405): t=31548ms servidor: req#47 GET /_framework/UICascaron.Content.wasm
+12-06 18:03:12.105 I/FC      ( 5405): t=35871ms contenido: consulta del arranque en frío (sin Listo a los 10 s)
+12-06 18:03:12.111 I/FC      ( 5405): t=35877ms canal: GET dev/puente-1/indice.json
+12-06 18:03:12.165 I/FC      ( 5405): t=35931ms canal: GET dev/puente-1/indice.json.sig
+12-06 18:03:12.248 I/FC      ( 5405): t=36014ms consulta (ArranqueEnFrio): AlDia Ninguno — contenido: al día (1.0.0+daf8b9a); definición encuesta-movilidad v1: al día
+12-06 18:03:12.459 I/chromium( 5405): [INFO:CONSOLE:84] "FC-MARCA primer-render contenido=1.0.0+daf8b9a perf.now=7863ms", source: https://0.0.0.1/js/puente.js (84)
+12-06 18:03:12.555 I/FC      ( 5405): t=36321ms puente Listo(1.0.0+daf8b9a)
+12-06 18:03:12.680 I/FC      ( 5405): t=36446ms FC-MARCA primer-render contenido=1.0.0+daf8b9a tpr=36225ms (leída por el cascarón)
+12-06 18:03:14.660 I/AndroidRuntime( 4164): VM exiting with result code 0, cleanup skipped.
+12-06 18:03:14.818 I/AndroidRuntime( 5814): VM exiting with result code 0, cleanup skipped.
+12-06 18:03:14.975 I/AndroidRuntime( 5840): VM exiting with result code 0, cleanup skipped.
+12-06 18:03:15.054 I/AndroidRuntime( 5859): VM exiting with result code 0, cleanup skipped.
+12-06 18:03:15.167 I/AndroidRuntime( 5877): VM exiting with result code 0, cleanup skipped.
+12-06 18:03:15.238 I/AndroidRuntime( 5894): VM exiting with result code 0, cleanup skipped.
+12-06 18:03:15.322 I/AndroidRuntime( 5911): VM exiting with result code 0, cleanup skipped.
+12-06 18:03:15.385 I/AndroidRuntime( 5928): VM exiting with result code 0, cleanup skipped.
+12-06 18:03:15.461 I/AndroidRuntime( 5945): VM exiting with result code 0, cleanup skipped.
+12-06 18:03:15.529 I/AndroidRuntime( 5962): VM exiting with result code 0, cleanup skipped.
+12-06 18:03:15.603 I/AndroidRuntime( 5979): VM exiting with result code 0, cleanup skipped.
+12-06 18:03:15.668 I/AndroidRuntime( 5996): VM exiting with result code 0, cleanup skipped.
+12-06 18:03:15.781 I/AndroidRuntime( 6013): VM exiting with result code 0, cleanup skipped.
+12-06 18:03:15.873 I/AndroidRuntime( 6030): VM exiting with result code 0, cleanup skipped.
+12-06 18:03:15.963 I/AndroidRuntime( 6047): VM exiting with result code 0, cleanup skipped.
+12-06 18:03:16.043 I/AndroidRuntime( 6064): VM exiting with result code 0, cleanup skipped.
+12-06 18:03:16.100 I/AndroidRuntime( 6081): VM exiting with result code 0, cleanup skipped.
+12-06 18:03:16.183 I/AndroidRuntime( 6098): VM exiting with result code 0, cleanup skipped.
+12-06 18:03:22.119 I/AndroidRuntime( 6268): VM exiting with result code 0, cleanup skipped.
+12-06 18:03:22.199 I/AndroidRuntime( 6286): VM exiting with result code 0, cleanup skipped.
+12-06 18:03:22.277 I/AndroidRuntime( 6305): VM exiting with result code 0, cleanup skipped.

@@ -1,0 +1,18 @@
+12-06 18:04:05.292 D/AndroidRuntime( 7062): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-06 18:04:05.298 I/AndroidRuntime( 7062): Using default boot image
+12-06 18:04:05.298 I/AndroidRuntime( 7062): Leaving lock profiling enabled
+12-06 18:04:05.549 D/AndroidRuntime( 7062): Calling main entry com.android.commands.uiautomator.Launcher
+12-06 18:04:06.686 D/AndroidRuntime( 7062): Shutting down VM
+12-06 18:04:18.660 I/AndroidRuntime( 7121): VM exiting with result code 0, cleanup skipped.
+12-06 18:04:18.855 I/AndroidRuntime( 7140): VM exiting with result code 0, cleanup skipped.
+12-06 18:04:19.094 I/AndroidRuntime( 7158): VM exiting with result code 0, cleanup skipped.
+12-06 18:04:19.180 I/AndroidRuntime( 7175): VM exiting with result code 0, cleanup skipped.
+12-06 18:04:19.264 I/AndroidRuntime( 7192): VM exiting with result code 0, cleanup skipped.
+12-06 18:04:42.729 I/FC      ( 5405): t=126495ms red: salud falla (WebException: Failed to connect to /i9dev:8099)
+12-06 18:04:42.730 I/FC      ( 5405): t=126496ms red: RedSinServidor (señal SaludFalla; sistema con internet)
+12-06 18:04:42.934 I/FC      ( 5405): t=126700ms acciones: localidades.guardar=sí, encuesta.enviar=pendiente, outbox.enviarAhora=no, sesion.ingresar=no
+12-06 18:04:58.743 I/FC      ( 5405): t=142506ms red: salud falla (HttpRequestException: Connection failure)
+12-06 18:05:18.788 I/FC      ( 5405): t=162554ms red: salud falla (HttpRequestException: Connection failure)
+12-06 18:05:58.809 I/FC      ( 5405): t=202575ms red: salud falla (HttpRequestException: Connection failure)
+12-06 18:06:58.824 I/FC      ( 5405): t=262590ms red: salud falla (HttpRequestException: Connection failure)
+12-06 18:07:24.907 I/FC      ( 5405): t=288673ms outbox: encolada 0bcf48c2d38b4d939101d4dc5ce276f5 (encuesta-movilidad v1)
