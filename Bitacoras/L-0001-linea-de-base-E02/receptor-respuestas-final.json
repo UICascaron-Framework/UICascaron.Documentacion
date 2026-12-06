@@ -1,0 +1,36 @@
+{
+  "aceptadas": [
+    {
+      "clave": "0bcf48c2d38b4d939101d4dc5ce276f5",
+      "version": 1,
+      "estado": "aceptada",
+      "recibidaEn": "2026-12-06T18:15:03.9566977+00:00",
+      "reenvios": 0,
+      "envio": {
+        "claveIdempotencia": "0bcf48c2d38b4d939101d4dc5ce276f5",
+        "encuestaId": "encuesta-movilidad",
+        "versionDefinicion": 1,
+        "versionContenido": "1.0.0+daf8b9a",
+        "registradaEn": "2026-12-06T18:07:24.576+00:00",
+        "valores": {
+          "nombre": "Ana Perez",
+          "edad": 34,
+          "localidad": "Corrientes",
+          "medios": [
+            "tren"
+          ],
+          "frecuencia": "diaria",
+          "distancia": 12.5,
+          "minutos": 45,
+          "motivo": "trabajo"
+        },
+        "definicion": {
+          "encuestaId": "encuesta-movilidad",
+          "versionDefinicion": 1
+        }
+      }
+    }
+  ],
+  "cartaMuerta": [],
+  "reenviosQueNoSeDuplicaron": 0
+}

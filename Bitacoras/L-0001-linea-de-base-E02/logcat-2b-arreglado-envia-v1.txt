@@ -1,0 +1,73 @@
+12-06 18:14:55.095 I/FC      ( 8373): t=3359ms arranque: pantalla visible
+12-06 18:14:55.443 I/FC      ( 8373): t=3712ms db: esquema 1 comprobado
+12-06 18:14:55.496 I/FC      ( 8373): t=3766ms red: RedSinServidor (señal SistemaConRed; sistema con internet)
+12-06 18:14:55.756 I/FC      ( 8373): t=4025ms claves: demo-2026 cargada
+12-06 18:15:01.704 I/FC      ( 8373): t=9973ms semilla: contenido 1.0.0+daf8b9a, 1 definición(es)
+12-06 18:15:01.826 I/FC      ( 8373): t=10095ms red: salud ok (HTTP 200)
+12-06 18:15:01.827 I/FC      ( 8373): t=10097ms red: EnLinea (señal SaludOk; sistema con internet)
+12-06 18:15:01.828 I/FC      ( 8373): t=10098ms outbox: volvió el servidor; se envía lo pendiente
+12-06 18:15:04.801 I/FC      ( 8373): t=13070ms arranque: ContenidoListo 1.0.0+daf8b9a
+12-06 18:15:08.008 I/FC      ( 8373): t=16277ms contenido: hybridwebview agregado (1.0.0+daf8b9a)
+12-06 18:15:09.324 I/FC      ( 8373): t=17592ms outbox: 0bcf48c2d38b4d939101d4dc5ce276f5 intento 1 → Enviada (HTTP 201 {
+12-06 18:15:09.324 I/FC      ( 8373):   "clave": "0bcf48c2d38b4d939101d4dc5ce276f5",
+12-06 18:15:09.324 I/FC      ( 8373):   "estado": "aceptada",
+12-06 18:15:09.324 I/FC      ( 8373):   "version": 1,
+12-06 18:15:09.324 I/FC      ( 8373):   "duplicada": false
+12-06 18:15:09.324 I/FC      ( 8373): })
+12-06 18:15:16.439 I/FC      ( 8373): t=24575ms servidor: req#1 GET /index.html
+12-06 18:15:18.699 I/FC      ( 8373): t=26968ms servidor: req#2 GET /css/app.css
+12-06 18:15:19.615 I/FC      ( 8373): t=27771ms servidor: req#4 GET /js/puente.js
+12-06 18:15:20.227 I/FC      ( 8373): t=28496ms servidor: req#5 GET /_framework/blazor.webassembly.js
+12-06 18:15:20.283 I/FC      ( 8373): t=28553ms contenido: el WebView no pidió el contenido a los 10 s (¿la app no llegó al frente? pantalla apagada o bloqueada)
+12-06 18:15:20.292 I/FC      ( 8373): t=28558ms contenido: consulta del arranque en frío (sin Listo a los 10 s)
+12-06 18:15:20.336 I/FC      ( 8373): t=28605ms canal: GET dev/puente-1/indice.json
+12-06 18:15:20.412 I/FC      ( 8373): t=28681ms servidor: req#6 GET /_framework/dotnet.js
+12-06 18:15:20.431 I/FC      ( 8373): t=28700ms contenido: carga iniciada (1.0.0+daf8b9a)
+12-06 18:15:20.441 I/FC      ( 8373): t=28710ms servidor: req#7 GET /favicon.ico → sin manejar
+12-06 18:15:20.515 I/FC      ( 8373): t=28785ms canal: GET dev/puente-1/indice.json.sig
+12-06 18:15:20.567 I/FC      ( 8373): t=28837ms canal: GET dev/puente-1/paquetes/contenido-1.1.0.zip
+12-06 18:15:21.450 I/FC      ( 8373): t=29719ms servidor: req#8 GET /_framework/dotnet.runtime.js
+12-06 18:15:21.493 I/FC      ( 8373): t=29762ms servidor: req#9 GET /_framework/dotnet.native.js
+12-06 18:15:21.497 I/FC      ( 8373): t=29763ms servidor: req#10 GET /_framework/dotnet.native.wasm
+12-06 18:15:21.698 I/FC      ( 8373): t=29967ms servidor: req#11 GET /_framework/System.Private.CoreLib.wasm
+12-06 18:15:21.730 I/FC      ( 8373): t=29999ms servidor: req#12 GET /_framework/Microsoft.AspNetCore.Components.Web.wasm
+12-06 18:15:21.769 I/FC      ( 8373): t=30038ms servidor: req#18 GET /_framework/Microsoft.Extensions.Configuration.wasm
+12-06 18:15:21.816 I/FC      ( 8373): t=30003ms servidor: req#13 GET /_framework/Microsoft.AspNetCore.Components.wasm
+12-06 18:15:21.827 I/FC      ( 8373): t=30005ms servidor: req#14 GET /_framework/Microsoft.Extensions.Configuration.Abstractions.wasm
+12-06 18:15:21.838 I/FC      ( 8373): t=30026ms servidor: req#15 GET /_framework/System.Runtime.InteropServices.JavaScript.wasm
+12-06 18:15:21.840 I/FC      ( 8373): t=30029ms servidor: req#16 GET /_framework/Microsoft.Extensions.Configuration.Json.wasm
+12-06 18:15:21.841 I/FC      ( 8373): t=30035ms servidor: req#17 GET /_framework/Microsoft.AspNetCore.Components.WebAssembly.wasm
+12-06 18:15:21.902 I/FC      ( 8373): t=30171ms servidor: req#19 GET /_framework/Microsoft.Extensions.Options.wasm
+12-06 18:15:21.915 I/FC      ( 8373): t=30184ms servidor: req#21 GET /_framework/Microsoft.Extensions.DependencyInjection.wasm
+12-06 18:15:21.926 I/FC      ( 8373): t=30195ms servidor: req#22 GET /_framework/Microsoft.JSInterop.wasm
+12-06 18:15:21.934 I/FC      ( 8373): t=30203ms servidor: req#23 GET /_framework/System.Collections.Concurrent.wasm
+12-06 18:15:22.004 I/FC      ( 8373): t=30273ms servidor: req#24 GET /_framework/Microsoft.JSInterop.WebAssembly.wasm
+12-06 18:15:22.088 I/FC      ( 8373): t=30313ms servidor: req#26 GET /_framework/Microsoft.Extensions.Primitives.wasm
+12-06 18:15:22.091 I/FC      ( 8373): t=30315ms servidor: req#25 GET /_framework/Microsoft.Extensions.Logging.Abstractions.wasm
+12-06 18:15:22.122 I/FC      ( 8373): t=30391ms servidor: req#30 GET /_framework/System.Collections.wasm
+12-06 18:15:22.133 I/FC      ( 8373): t=30397ms servidor: req#29 GET /_framework/System.ComponentModel.wasm
+12-06 18:15:22.138 I/FC      ( 8373): t=30398ms servidor: req#28 GET /_framework/System.Collections.Immutable.wasm
+12-06 18:15:22.173 I/FC      ( 8373): t=30442ms servidor: req#20 GET /_framework/Microsoft.Extensions.DependencyInjection.Abstractions.wasm
+12-06 18:15:22.197 I/FC      ( 8373): t=30458ms servidor: req#31 GET /_framework/System.Console.wasm
+12-06 18:15:22.198 I/FC      ( 8373): t=30467ms servidor: req#33 GET /_framework/System.IO.Compression.ZipFile.wasm
+12-06 18:15:22.200 I/FC      ( 8373): t=30470ms servidor: req#32 GET /_framework/System.Diagnostics.DiagnosticSource.wasm
+12-06 18:15:22.212 I/FC      ( 8373): t=30477ms servidor: req#35 GET /_framework/System.IO.Pipelines.wasm
+12-06 18:15:22.222 I/FC      ( 8373): t=30465ms servidor: req#27 GET /_framework/Microsoft.Extensions.Logging.wasm
+12-06 18:15:22.225 I/FC      ( 8373): t=30469ms servidor: req#34 GET /_framework/System.IO.Compression.wasm
+12-06 18:15:22.293 I/FC      ( 8373): t=30562ms servidor: req#36 GET /_framework/System.Private.Uri.wasm
+12-06 18:15:22.318 I/FC      ( 8373): t=30587ms servidor: req#38 GET /_framework/System.Runtime.wasm
+12-06 18:15:22.319 I/FC      ( 8373): t=30588ms servidor: req#39 GET /_framework/System.Memory.wasm
+12-06 18:15:22.321 I/FC      ( 8373): t=30590ms servidor: req#41 GET /_framework/System.Threading.wasm
+12-06 18:15:22.322 I/FC      ( 8373): t=30591ms servidor: req#37 GET /_framework/System.Security.Cryptography.wasm
+12-06 18:15:22.328 I/FC      ( 8373): t=30597ms servidor: req#42 GET /_framework/UICascaron.Content.wasm
+12-06 18:15:22.330 I/FC      ( 8373): t=30595ms servidor: req#40 GET /_framework/System.Text.Encodings.Web.wasm
+12-06 18:15:22.330 I/FC      ( 8373): t=30600ms servidor: req#45 GET /_framework/System.Text.Json.wasm
+12-06 18:15:22.375 I/FC      ( 8373): t=30644ms servidor: req#44 GET /_framework/UICascaron.Core.wasm
+12-06 18:15:22.379 I/FC      ( 8373): t=30646ms servidor: req#43 GET /_framework/System.Text.RegularExpressions.wasm
+12-06 18:15:22.381 I/FC      ( 8373): t=30650ms servidor: req#46 GET /_framework/icudt_EFIGS.dat
+12-06 18:15:22.389 I/FC      ( 8373): t=30658ms servidor: req#47 GET /_framework/System.Linq.wasm
+12-06 18:15:22.916 I/FC      ( 8373): t=31185ms canal: GET dev/puente-1/definiciones/encuesta-movilidad/v2.json
+12-06 18:15:23.577 I/FC      ( 8373): t=31846ms consulta (ArranqueEnFrio): Preparado Ninguno — contenido: 1.1.0+daf8b9a preparada; se activa en el próximo arranque en frío; definición encuesta-movilidad v2: guardada; rige desde la próxima encuesta
+12-06 18:15:24.466 I/chromium( 8373): [INFO:CONSOLE:84] "FC-MARCA primer-render contenido=1.0.0+daf8b9a perf.now=9871ms", source: https://0.0.0.1/js/puente.js (84)
+12-06 18:15:24.547 I/FC      ( 8373): t=32816ms puente Listo(1.0.0+daf8b9a)
+12-06 18:15:24.606 I/FC      ( 8373): t=32876ms FC-MARCA primer-render contenido=1.0.0+daf8b9a tpr=32735ms (leída por el cascarón)
