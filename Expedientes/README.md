@@ -2,6 +2,14 @@
 
 Los expedientes nuevos del framework van en esta carpeta, numerados.
 
+## Nuevos
+
+| Expediente | Qué | Estado |
+|---|---|---|
+| [0002](0002-Publicacion-Del-Framework.md) | Publicación del framework y sus PoC: pedido del PO, barrido de la fase 1039, su respuesta y la publicación (fase 1045) | cerrado el 2026-12-06 |
+
+El 0001 es el heredado de Lab-Documentos (abajo).
+
 ## Heredados de Lab-Documentos
 
 Lo que se hizo mientras el framework era Framework-Concept queda donde está: en `hdcm-dev/Lab-Documentos.Documentacion`, carpeta `PROMPTs/Concepts/01-Framework-Concept/`. No se mueve. Este índice lo apunta.
