@@ -1,0 +1,21 @@
+# Verificar de UICascaron.Documentacion: los enlaces relativos de los .md resuelven (tools/verificar-enlaces.py).
+# Repo público: corre en un runner de GitHub (ubuntu-24.04), nunca en el runner propio de la organización.
+name: Verificar
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enlaces relativos de los .md
+        run: python3 tools/verificar-enlaces.py
