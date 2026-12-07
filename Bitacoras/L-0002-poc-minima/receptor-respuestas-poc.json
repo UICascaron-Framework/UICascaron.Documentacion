@@ -1,0 +1,30 @@
+[
+  {
+    "clave": "27a6b0a479214a8d80374bc57d41d8df",
+    "version": 1,
+    "estado": "aceptada",
+    "recibidaEn": "2026-12-07T12:28:08.8315786+00:00",
+    "reenvios": 0,
+    "envio": {
+      "claveIdempotencia": "27a6b0a479214a8d80374bc57d41d8df",
+      "encuestaId": "poc-formulario",
+      "versionDefinicion": 1,
+      "versionContenido": "1.0.0+6406e0a",
+      "registradaEn": "2026-12-07T12:21:47.25+00:00",
+      "valores": {
+        "nombre": "Ana",
+        "edad": 34,
+        "medida": 12.5,
+        "motivo": "prueba",
+        "etiquetas": [
+          "a",
+          "c"
+        ]
+      },
+      "definicion": {
+        "encuestaId": "poc-formulario",
+        "versionDefinicion": 1
+      }
+    }
+  }
+]

@@ -43,4 +43,6 @@ E02 es anterior a `307a9f1`. El renombre de la T1-3 no cambió nada de esto: la 
 
 ## Lo que queda
 
-Las consultas precompiladas sólo se ejercitan en el dispositivo. Una prueba del cascarón que lea una fila de cada tabla con el modelo compilado lo cubriría mejor que la comparación de textos. Va con la PoC mínima (T1-5) o como reporte propio, si se decide.
+Las consultas precompiladas sólo se ejercitan en el dispositivo.
+- **Hecho en la T1-5 (PR #6 de UICascaron):** la autoprueba de datos del cascarón (`Data/AutopruebaDeDatos.cs`, `guion.sh autoprueba`). Llama en el teléfono a cada método de lectura de `IDb` y exige filas. `AutopruebaDeDatosTests` vigila que no quede afuera ninguno.
+- **Primera corrida (L-0002):** encontró otra falla de la misma familia, [R-0005](R-0005-consulta-precompilada-con-null.md).
