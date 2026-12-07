@@ -2,7 +2,7 @@
 
 - **Lo abrió:** la línea de base con E02 (tarea 81, fase 534, T1-4), no un ejemplo.
 - **Versión:** repo UICascaron, rama `t1-4/linea-de-base-e02` sobre `daf8b9a`; todavía no hay paquetes.
-- **Estado:** abierto.
+- **Estado:** abierto en parte. `guion.sh` ya tiene `FC_PUBLICAR_EN` (servir publica en esa IP y en 127.0.0.1, para la espera de salud y `respuestas`) y `FC_TLS_DNS` (nombres en el certificado, regla 10) desde la T1-5 (PR #6 de UICascaron). Faltan `keycloak.sh levantar`, `tunel` y la imagen de Keycloak por etiqueta verificada.
 
 ## Caso
 

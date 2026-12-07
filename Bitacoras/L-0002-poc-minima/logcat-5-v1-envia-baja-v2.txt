@@ -1,0 +1,73 @@
+12-07 12:28:06.261 I/FC      ( 6220): t=2249ms arranque: pantalla visible
+12-07 12:28:06.594 I/FC      ( 6220): t=2588ms db: esquema 1 comprobado
+12-07 12:28:06.667 I/FC      ( 6220): t=2661ms red: RedSinServidor (señal SistemaConRed; sistema con internet)
+12-07 12:28:06.931 I/FC      ( 6220): t=2925ms claves: demo-2026 cargada
+12-07 12:28:07.086 I/FC      ( 6220): t=3079ms actualizador: semilla: ya revisada para esta instalación del cascarón; no se carga
+12-07 12:28:07.087 I/FC      ( 6220): t=3081ms arranque: ContenidoListo 1.0.0+6406e0a
+12-07 12:28:07.921 I/FC      ( 6220): t=3916ms contenido: hybridwebview agregado (1.0.0+6406e0a)
+12-07 12:28:08.038 I/FC      ( 6220): t=4033ms red: salud ok (HTTP 200)
+12-07 12:28:08.043 I/FC      ( 6220): t=4037ms red: EnLinea (señal SaludOk; sistema con internet)
+12-07 12:28:08.045 I/FC      ( 6220): t=4039ms outbox: volvió el servidor; se envía lo pendiente
+12-07 12:28:08.102 I/FC      ( 6220): t=4097ms acciones: documentos.guardar=sí, formulario.enviar=sí, outbox.enviarAhora=sí, sesion.ingresar=no
+12-07 12:28:09.432 I/FC      ( 6220): t=5426ms outbox: 27a6b0a479214a8d80374bc57d41d8df intento 1 → Enviada (HTTP 201 {
+12-07 12:28:09.432 I/FC      ( 6220):   "clave": "27a6b0a479214a8d80374bc57d41d8df",
+12-07 12:28:09.432 I/FC      ( 6220):   "estado": "aceptada",
+12-07 12:28:09.432 I/FC      ( 6220):   "version": 1,
+12-07 12:28:09.432 I/FC      ( 6220):   "duplicada": false
+12-07 12:28:09.432 I/FC      ( 6220): })
+12-07 12:28:10.718 I/FC      ( 6220): t=6713ms servidor: req#1 GET /index.html
+12-07 12:28:10.834 I/FC      ( 6220): t=6828ms servidor: req#2 GET /css/app.css
+12-07 12:28:10.906 I/FC      ( 6220): t=6900ms servidor: req#4 GET /js/puente.js
+12-07 12:28:11.523 I/FC      ( 6220): t=7517ms servidor: req#5 GET /_framework/blazor.webassembly.js
+12-07 12:28:11.681 I/FC      ( 6220): t=7675ms servidor: req#6 GET /_framework/dotnet.js
+12-07 12:28:11.686 I/FC      ( 6220): t=7680ms contenido: carga iniciada (1.0.0+6406e0a)
+12-07 12:28:11.694 I/FC      ( 6220): t=7688ms servidor: req#7 GET /favicon.ico → sin manejar
+12-07 12:28:11.722 I/FC      ( 6220): t=7712ms servidor: req#8 GET /_framework/dotnet.runtime.js
+12-07 12:28:11.724 I/FC      ( 6220): t=7713ms servidor: req#9 GET /_framework/dotnet.native.js
+12-07 12:28:11.731 I/FC      ( 6220): t=7715ms servidor: req#10 GET /_framework/dotnet.native.wasm
+12-07 12:28:11.795 I/FC      ( 6220): t=7789ms servidor: req#11 GET /_framework/System.Private.CoreLib.wasm
+12-07 12:28:11.798 I/FC      ( 6220): t=7792ms servidor: req#12 GET /_framework/System.Runtime.InteropServices.JavaScript.wasm
+12-07 12:28:11.801 I/FC      ( 6220): t=7796ms servidor: req#13 GET /_framework/Microsoft.AspNetCore.Components.Web.wasm
+12-07 12:28:11.830 I/FC      ( 6220): t=7824ms servidor: req#14 GET /_framework/Microsoft.AspNetCore.Components.WebAssembly.wasm
+12-07 12:28:11.837 I/FC      ( 6220): t=7831ms servidor: req#15 GET /_framework/Microsoft.Extensions.Configuration.Abstractions.wasm
+12-07 12:28:11.846 I/FC      ( 6220): t=7836ms servidor: req#17 GET /_framework/Microsoft.Extensions.Configuration.wasm
+12-07 12:28:11.850 I/FC      ( 6220): t=7844ms servidor: req#20 GET /_framework/Microsoft.AspNetCore.Components.wasm
+12-07 12:28:11.860 I/FC      ( 6220): t=7855ms servidor: req#18 GET /_framework/Microsoft.Extensions.DependencyInjection.Abstractions.wasm
+12-07 12:28:11.863 I/FC      ( 6220): t=7855ms servidor: req#16 GET /_framework/Microsoft.Extensions.Configuration.Json.wasm
+12-07 12:28:11.865 I/FC      ( 6220): t=7859ms servidor: req#19 GET /_framework/Microsoft.Extensions.DependencyInjection.wasm
+12-07 12:28:11.868 I/FC      ( 6220): t=7862ms servidor: req#21 GET /_framework/Microsoft.Extensions.Logging.wasm
+12-07 12:28:11.873 I/FC      ( 6220): t=7867ms servidor: req#27 GET /_framework/System.Collections.Concurrent.wasm
+12-07 12:28:11.873 I/FC      ( 6220): t=7864ms servidor: req#22 GET /_framework/Microsoft.Extensions.Logging.Abstractions.wasm
+12-07 12:28:11.875 I/FC      ( 6220): t=7869ms servidor: req#28 GET /_framework/System.Collections.Immutable.wasm
+12-07 12:28:11.877 I/FC      ( 6220): t=7864ms servidor: req#25 GET /_framework/Microsoft.JSInterop.wasm
+12-07 12:28:11.880 I/FC      ( 6220): t=7874ms servidor: req#30 GET /_framework/System.ComponentModel.wasm
+12-07 12:28:11.882 I/FC      ( 6220): t=7865ms servidor: req#26 GET /_framework/Microsoft.Extensions.Primitives.wasm
+12-07 12:28:11.884 I/FC      ( 6220): t=7878ms servidor: req#32 GET /_framework/System.Diagnostics.DiagnosticSource.wasm
+12-07 12:28:11.886 I/FC      ( 6220): t=7880ms servidor: req#33 GET /_framework/System.IO.Compression.ZipFile.wasm
+12-07 12:28:11.892 I/FC      ( 6220): t=7871ms servidor: req#23 GET /_framework/Microsoft.Extensions.Options.wasm
+12-07 12:28:11.892 I/FC      ( 6220): t=7862ms servidor: req#24 GET /_framework/Microsoft.JSInterop.WebAssembly.wasm
+12-07 12:28:11.894 I/FC      ( 6220): t=7888ms servidor: req#35 GET /_framework/System.IO.Pipelines.wasm
+12-07 12:28:11.896 I/FC      ( 6220): t=7871ms servidor: req#29 GET /_framework/System.Collections.wasm
+12-07 12:28:11.897 I/FC      ( 6220): t=7889ms servidor: req#36 GET /_framework/System.Linq.wasm
+12-07 12:28:11.899 I/FC      ( 6220): t=7893ms servidor: req#37 GET /_framework/System.Memory.wasm
+12-07 12:28:11.904 I/FC      ( 6220): t=7895ms servidor: req#38 GET /_framework/System.Runtime.wasm
+12-07 12:28:11.904 I/FC      ( 6220): t=7876ms servidor: req#31 GET /_framework/System.Console.wasm
+12-07 12:28:11.906 I/FC      ( 6220): t=7900ms servidor: req#41 GET /_framework/System.Text.Encodings.Web.wasm
+12-07 12:28:11.911 I/FC      ( 6220): t=7886ms servidor: req#34 GET /_framework/System.IO.Compression.wasm
+12-07 12:28:11.913 I/FC      ( 6220): t=7897ms servidor: req#39 GET /_framework/System.Private.Uri.wasm
+12-07 12:28:11.914 I/FC      ( 6220): t=7901ms servidor: req#42 GET /_framework/System.Text.Json.wasm
+12-07 12:28:11.914 I/FC      ( 6220): t=7898ms servidor: req#40 GET /_framework/System.Security.Cryptography.wasm
+12-07 12:28:11.923 I/FC      ( 6220): t=7902ms servidor: req#43 GET /_framework/System.Text.RegularExpressions.wasm
+12-07 12:28:11.963 I/FC      ( 6220): t=7958ms servidor: req#44 GET /_framework/System.Threading.wasm
+12-07 12:28:11.973 I/FC      ( 6220): t=7961ms servidor: req#45 GET /_framework/UICascaron.Core.wasm
+12-07 12:28:11.975 I/FC      ( 6220): t=7969ms servidor: req#47 GET /_framework/icudt_EFIGS.dat
+12-07 12:28:11.978 I/FC      ( 6220): t=7964ms servidor: req#46 GET /_framework/UICascaron.Content.wasm
+12-07 12:28:14.064 I/FC      ( 6220): t=10057ms puente Listo(1.0.0+6406e0a)
+12-07 12:28:14.068 I/FC      ( 6220): t=10062ms contenido: consulta del arranque en frío (tras Listo)
+12-07 12:28:14.078 I/FC      ( 6220): t=10072ms canal: GET dev/puente-1/indice.json
+12-07 12:28:14.118 I/FC      ( 6220): t=10112ms canal: GET dev/puente-1/indice.json.sig
+12-07 12:28:14.122 I/FC      ( 6220): t=10116ms FC-MARCA primer-render contenido=1.0.0+6406e0a tpr=10026ms (leída por el cascarón)
+12-07 12:28:14.259 I/FC      ( 6220): t=10253ms canal: GET dev/puente-1/paquetes/contenido-1.1.0.zip
+12-07 12:28:15.540 I/FC      ( 6220): t=11534ms canal: GET dev/puente-1/definiciones/poc-formulario/v2.json
+12-07 12:28:15.610 I/FC      ( 6220): t=11604ms consulta (ArranqueEnFrio): Preparado Ninguno — contenido: 1.1.0+f60936b preparada; se activa en el próximo arranque en frío; definición poc-formulario v2: guardada; rige desde la próxima encuesta
+12-07 12:29:08.134 I/FC      ( 6220): t=64128ms red: salud ok (HTTP 200)
