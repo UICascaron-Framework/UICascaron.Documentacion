@@ -33,7 +33,7 @@ Los datos del formulario son de prueba.
 
 ## Lo que no se hizo
 
-- **El recorrido en navegador** (`probar-en-navegador.sh`) está adaptado pero no se corrió. En i9dev falta el volumen `fc-npm` con playwright-core 1.62.1.
+- **El recorrido en navegador** (`probar-en-navegador.sh`) no se corrió en esta bitácora. Desde el 2026-12-08 corre en la CI de GitHub (workflow «Navegador», UICascaron PR #10): 97 comprobaciones en verde, después de arreglar la falla que encontró en su primera corrida ([R-0006](../Reportes/R-0006-bloquear-sin-desbloqueo-activado.md)).
 - **El ingreso con OIDC en el emulador** no es parte de este recorrido, igual que en L-0001.
 - **Repetir el recorrido con el nombre corto «i9dev»** no hace falta. Medido el 8/12: Android no aplica dominios de búsqueda, así que en el emulador el nombre corto no va a resolver nunca. En emuladores y apps móviles va el nombre completo, que es el que usó este recorrido, y éste queda como el válido.
 
