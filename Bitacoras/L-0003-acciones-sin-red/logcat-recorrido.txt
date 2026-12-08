@@ -1,0 +1,13 @@
+# Líneas I/FC del recorrido de Actas (emulador Android 13, hora del emulador en UTC). Recortadas a lo que muestra cada paso.
+12-08 22:53:47.927 I/FC ( 4191): t=280283ms referencias: «plan» v1 bajado
+12-08 22:53:47.940 I/FC ( 4191): t=280296ms acciones: documentos.guardar=sí, formulario.enviar=sí, outbox.enviarAhora=sí, sesion.ingresar=no, referencias.actualizar=sí, actas.alta=sí, actas.altaConPlan=sí, jornada.terminar=sí
+12-08 22:56:45.283 I/FC ( 4191): t=457640ms acciones: actas.alta 3fc4938d-e2ef-4780-bc93-42e6c569c354 → Aceptada (HTTP 201)
+12-08 22:57:08.253 I/FC ( 4191): t=480610ms referencias: «plan» v1 bajado
+12-08 22:57:54.371 I/FC ( 4191): t=526727ms acciones: actas.altaConPlan encolada c0a6e8f6-b14a-4b20-bdf0-2ace2190b048 (plan v1)
+12-08 23:02:46.980 I/FC ( 4191): t=819336ms acciones: documentos.guardar=sí, formulario.enviar=pendiente, outbox.enviarAhora=no, sesion.ingresar=no, referencias.actualizar=no, actas.alta=no, actas.altaConPlan=no, jornada.terminar=no
+12-08 23:04:02.205 I/FC ( 4191): t=894561ms acciones: jornada.terminar 6222dee0-0daa-44b5-9e52-2c10c6cac9a3 → Aceptada (HTTP 201)
+
+# Lo que recibió el receptor (GET /acciones): acción, clave, versiones de referencia, observación
+actas.alta        3fc4938d  {}           sin observación
+actas.altaConPlan c0a6e8f6  {plan: 1}    sin observación
+jornada.terminar  6222dee0  {}           sin observación

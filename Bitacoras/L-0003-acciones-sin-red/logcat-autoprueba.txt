@@ -1,0 +1,12 @@
+12-08 23:04:26.416 I/FC      ( 7876): t=5407ms autoprueba: ObtenerDocumentoAsync ok (1 filas)
+12-08 23:04:26.430 I/FC      ( 7876): t=5421ms autoprueba: ListarDocumentosAsync ok (1 filas)
+12-08 23:04:26.437 I/FC      ( 7876): t=5428ms autoprueba: ListarOutboxSinEnviarAsync FALLA: 0 filas (sin filas no se materializa nada)
+12-08 23:04:26.441 I/FC      ( 7876): t=5432ms autoprueba: ContarOutboxAsync FALLA: 0 filas (sin filas no se materializa nada)
+12-08 23:04:26.446 I/FC      ( 7876): t=5437ms autoprueba: ContarOutboxDeAsync sin cubrir: hace falta una fila del outbox con dueño
+12-08 23:04:26.446 I/FC      ( 7876): t=5437ms autoprueba: ContarOutboxDeAsync FALLA: 0 filas (sin filas no se materializa nada)
+12-08 23:04:26.519 I/FC      ( 7876): t=5510ms autoprueba: ListarDefinicionesAsync ok (1 filas)
+12-08 23:04:26.540 I/FC      ( 7876): t=5531ms autoprueba: ListarDefinicionesAsync(id) ok (1 filas)
+12-08 23:04:26.631 I/FC      ( 7876): t=5622ms autoprueba: ObtenerDefinicionAsync ok (1 filas)
+12-08 23:04:26.813 I/FC      ( 7876): t=5805ms autoprueba: UltimosEventosDeContenidoAsync ok (3 filas)
+12-08 23:04:26.828 I/FC      ( 7876): t=5820ms autoprueba: LeerConfiguracionAsync ok (1 filas)
+12-08 23:04:26.851 I/FC      ( 7876): t=5842ms autoprueba: FALLA (7 de 10 métodos de lectura con filas)
