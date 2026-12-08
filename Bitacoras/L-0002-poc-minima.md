@@ -12,7 +12,7 @@
 | Emulador | `fc-android-emu-hpdev`, Android 13 API 33 x86_64, con emu-slot. Densidad bajada a 240 durante el recorrido para ver más pantalla, y vuelta a 420 al terminar |
 | WebView | 155.0.8059.43 |
 | APK | Debug android-x64 `com.uicascaron.demo`, compilado en i9dev con turno, con la imagen `fc-demo-build:f327f6144f9b` |
-| Receptor | `https://i9dev:8099`, por la regla 10. El emulador no resuelve el nombre corto y se usó el nombre completo del tailnet. Escucha sólo en la interfaz del tailnet de i9dev, con la CA de demostración regenerada con los nombres en el SAN (`FC_TLS_DNS`) |
+| Receptor | En i9dev, puerto 8099 (`https://i9dev:8099`). El emulador entra con el nombre completo del tailnet, porque Android no aplica dominios de búsqueda y el nombre corto no le resuelve. Escucha sólo en la interfaz del tailnet de i9dev, con la CA de demostración regenerada con los dos nombres, el corto y el completo, en el SAN (`FC_TLS_DNS`) |
 | Modo de ingreso | A3, sin OIDC, como E02 y L-0001 |
 
 ## Recorrido
@@ -35,7 +35,7 @@ Los datos del formulario son de prueba.
 
 - **El recorrido en navegador** (`probar-en-navegador.sh`) está adaptado pero no se corrió. En i9dev falta el volumen `fc-npm` con playwright-core 1.62.1.
 - **El ingreso con OIDC en el emulador** no es parte de este recorrido, igual que en L-0001.
-- **El nombre corto «i9dev» en el emulador** depende de la F4 de la tarea 183 (INFRA). El recorrido con ese nombre se repite cuando esté.
+- **Repetir el recorrido con el nombre corto «i9dev»** no hace falta. Medido el 8/12: Android no aplica dominios de búsqueda, así que en el emulador el nombre corto no va a resolver nunca. En emuladores y apps móviles va el nombre completo, que es el que usó este recorrido, y éste queda como el válido.
 
 ## Fricciones de la casa (declaradas)
 
