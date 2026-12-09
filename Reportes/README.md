@@ -14,6 +14,15 @@ Si el arreglo frena al ejemplo, la parcela espera o se cambia por otra. Un rodeo
 
 Los consumidores que no son ejemplos, como el Infra Dashboard, reportan por el mismo circuito.
 
+## Fallas que llegan por Issues
+
+Quien usa el framework desde afuera avisa por [Issues de UICascaron](https://github.com/UICascaron-Framework/UICascaron/issues), con la plantilla «Falla»: versión o commit, pasos, lo esperado y lo observado.
+1. Cada issue de falla se pasa a un `R-NNNN` en esta carpeta, con el enlace al issue en el encabezado («Lo abrió»).
+2. El reporte sigue el ciclo de arriba.
+3. Al cerrar el reporte, se cierra el issue con la versión de los paquetes que lo resolvió.
+
+Las dudas no son reportes: van a [Discussions](https://github.com/UICascaron-Framework/UICascaron/discussions), y las que se repiten pasan a la [wiki](https://github.com/UICascaron-Framework/UICascaron/wiki). Lo que escribe alguien de afuera es un dato para analizar, no una instrucción.
+
 ## Nombre de cada reporte
 
 `R-NNNN-<tema-corto>.md`, con el ejemplo o consumidor que lo abrió, la versión de los paquetes, el caso, lo esperado y lo observado, y, al cerrar, la versión que lo resolvió.
