@@ -2,7 +2,7 @@
 
 - **Lo abrió:** Activo-Viales, guía 7, ejemplos EJ-N13.7 y EJ-N13.9 (repo de guías, rama `construccion/escritura`, commit `f70e657`, §5 y §6 «Hallazgos» de los `SALIDA.md`). Allí figura como H1.
 - **Versión:** paquetes 0.1.2 (etiqueta `v0.1.2`). Afecta a toda app creada con un nombre que no es un identificador de C#.
-- **Estado:** abierto. El arreglo va en los paquetes 0.1.3.
+- **Estado:** cerrado. Arreglado en UICascaron PR #14 (merge `c7b7ff4`) y publicado en los paquetes 0.1.3 (etiqueta `v0.1.3`, corrida 48242556074).
 
 ## Caso
 
@@ -41,11 +41,18 @@ La CI no lo vio porque `verificar-plantilla.sh` instancia «3d-relevamiento-vial
 - compila con `src/*.Content` y no corre el guion;
 - busca `MiApp` sin reemplazar, no la forma con guion bajo.
 
-## Arreglo previsto
+## Arreglo
 
 - Un símbolo generado con el nombre tal cual, para lo que en el texto nombra carpetas (guion y README) y para los nombres visibles (`ApplicationTitle` y nombre del contenido).
 - `verificar-plantilla.sh` comprueba que existan las rutas por defecto del guion y corre `guion.sh publicar v1` con la instancia con guion. Esa es la prueba que falla antes del arreglo y pasa después.
 
-## Rodeo mientras tanto
+## Prueba
+
+- Con los paquetes 0.1.2, las comprobaciones nuevas de `verificar-plantilla.sh` fallan: queda la forma con guion bajo en el README, los dos `.csproj` y el guion, y `FC_CONTENIDO=src/_3d_relevamiento_vial.Content` no existe.
+- Con 0.1.3 pasan, también en la CI de GitHub, que ahora corre el guion de la app (`claves`, `publicar v1`, `firmar`, `semilla` y `verificar`) con un nombre con guion.
+- Una app `guia-movil` hecha con 0.1.3 se armó sólo con su guion, hasta el APK, y llegó a «Listo» en el emulador (ver R-0008).
+- Los caracteres que romperían el XML o el guion (`& < > " ' $ \` \ { }`) pasan a `_`; con un nombre así, el guion avisa que falta la carpeta.
+
+## Rodeo para quien siga en 0.1.2
 
 Un nombre sin guion (la guía usó `GuiaMovil`). Otra salida, sin probar: definir `FC_CONTENIDO` y `FC_CASCARON`. El README y el título seguirían con guion bajo.
