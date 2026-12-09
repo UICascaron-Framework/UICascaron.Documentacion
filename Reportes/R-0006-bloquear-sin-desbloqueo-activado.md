@@ -2,7 +2,7 @@
 
 - **Lo abrió:** la primera corrida del recorrido en navegador en la CI de GitHub (workflow «Navegador», UICascaron PR #10), no un ejemplo.
 - **Versión:** repo UICascaron, `main` en `b5a215a` (paquetes 0.1.0). Venía del login tradicional del 2026-10-30 (`13e6c9a`).
-- **Estado:** arreglado en el commit `1ccb818` del PR #10. Se cierra cuando salga la próxima versión de los paquetes que lo incluya.
+- **Estado:** cerrado. Arreglado en el commit `1ccb818` del PR #10 y publicado en los paquetes 0.1.1 (etiqueta `v0.1.1`).
 
 ## Caso
 
