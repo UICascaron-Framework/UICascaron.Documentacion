@@ -1,0 +1,48 @@
+/* Tokens de la propuesta móvil de la PoC (estética del panel NgPushDispatch).
+   Ver ../Propuesta-Diseno-Movil.md. Se cargan una vez en la hoja global del contenido. */
+:root {
+  /* Superficies */
+  --bg: #eef3f1;
+  --surface: #ffffff;
+  --surface-header: #fcfdfd;
+  --border: #e3eae7;
+  --shadow-card: 0 1px 2px rgba(13, 38, 34, 0.04);
+
+  /* Texto */
+  --text: #0d2622;
+  --text-muted: #465c58;
+  --field-border: #9aaba7;
+
+  /* Marca */
+  --primary: #1d5e84;
+  --primary-strong: #154a6a;
+  --primary-tint: #e3eef5;
+  --focus-ring: #cfe1ec;
+  --brand-gradient: linear-gradient(180deg, #216794, #185474);
+
+  /* Estados */
+  --ok: #16a34a;
+  --ok-bg: #d0f4dd;
+  --ok-text: #166534;
+  --warn: #c27c0e;
+  --warn-bg: #fff4e0;
+  --warn-text: #7a4a00;
+  --danger: #b3261e;
+  --toast-bg: #0d2622;
+
+  /* Forma y medida */
+  --radius-card: 16px;
+  --radius-control: 12px;
+  --radius-pill: 999px;
+  --tap-min: 48px;
+  --control-h: 52px;
+  --topbar-h: 60px;
+  --bottomnav-h: 72px;
+  --rail-w: 88px;
+
+  /* Tipografía */
+  --font: 'Figtree', system-ui, sans-serif;
+  --font-mono: 'Roboto Mono', ui-monospace, monospace;
+}
+
+/* Puntos de quiebre: < 600 px navegación inferior; 600–839 px riel lateral; >= 840 px riel + dos columnas. */

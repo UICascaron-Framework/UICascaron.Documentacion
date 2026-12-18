@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Maqueta estática de la propuesta móvil. Generada del lienzo de diseño; ver ../Propuesta-Diseno-Movil.md -->
+<title>Ingreso</title>
+</head>
+<body>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Roboto+Mono:wght@400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#dfe6e3;display:flex;justify-content:center;padding:24px 0;min-height:100vh;box-sizing:border-box}
+*{box-sizing:border-box}
+a{color:#1d5e84}a:hover{color:#154a6a}
+input:focus{outline:3px solid #cfe1ec;border-color:#1d5e84}
+</style>
+<div style="width: 360px; height: 800px; display: flex; flex-direction: column; background: #eef3f1; font-family: Figtree, system-ui, sans-serif; color: #0d2622; overflow: hidden">
+  <div style="padding: 48px 24px 24px; display: flex; flex-direction: column; align-items: center; gap: 12px">
+    <div style="width: 64px; height: 64px; border-radius: 18px; background: linear-gradient(180deg, #216794, #185474); box-shadow: 0 4px 12px rgba(24,84,116,0.3); display: flex; align-items: center; justify-content: center">
+      <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>
+    </div>
+    <div style="text-align: center"><div style="font-size: 20px; font-weight: 700; color: #0d2622">UICascaron PoC</div><div style="font-size: 13px; color: #465c58">Formulario de prueba del framework</div></div>
+  </div>
+  <form style="margin: 0 16px; background: #fff; border: 1px solid #e3eae7; border-radius: 20px; padding: 24px 20px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 1px 2px rgba(13,38,34,0.04)">
+    <div>
+      <h1 style="margin: 0 0 4px; font-size: 24px; line-height: 1.25; font-weight: 700">Ingresá con tu cuenta</h1>
+      <p style="margin: 0; font-size: 15px; line-height: 1.4; color: #465c58">Usá el usuario y la clave que te dio el municipio.</p>
+    </div>
+    <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Usuario
+      <input type="text" value="po" autocomplete="username" style="height: 52px; border: 1px solid #9aaba7; border-radius: 12px; padding: 0 14px; font: inherit; font-size: 16px; font-weight: 400">
+    </label>
+    <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Clave
+      <div style="display: flex; align-items: center; border: 1px solid #9aaba7; border-radius: 12px; height: 52px; padding-left: 14px">
+        <input type="password" value="1234" autocomplete="current-password" style="flex: 1; min-width: 0; border: 0; outline: 0; font: inherit; font-size: 16px; font-weight: 400; background: transparent">
+        <button type="button" aria-label="Mostrar la clave" style="width: 48px; height: 48px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#465c58" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+        </button>
+      </div>
+    </label>
+    <button type="submit" style="height: 52px; border: 0; border-radius: 12px; background: #1d5e84; color: #fff; font: inherit; font-size: 16px; font-weight: 500">Ingresar</button>
+  </form>
+  <div style="flex: 1"></div>
+  <div style="padding: 16px 24px 24px; display: flex; flex-direction: column; align-items: center; gap: 8px">
+    <span style="display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: #166534; background: #d0f4dd; border-radius: 999px; padding: 6px 12px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #16a34a"></span>En línea</span>
+    <span style="font-family: 'Roboto Mono', monospace; font-size: 12px; color: #5f5f66; overflow-wrap: anywhere; text-align: center">contenido 1.0.0+0dfdc67</span>
+  </div>
+</div>
+</body>
+</html>

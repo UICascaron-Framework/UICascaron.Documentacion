@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Maqueta estática de la propuesta móvil. Generada del lienzo de diseño; ver ../Propuesta-Diseno-Movil.md -->
+<title>Formulario, paso 2 sin servidor</title>
+</head>
+<body>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Roboto+Mono:wght@400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#dfe6e3;display:flex;justify-content:center;padding:24px 0;min-height:100vh;box-sizing:border-box}
+*{box-sizing:border-box}
+a{color:#1d5e84}a:hover{color:#154a6a}
+input:focus{outline:3px solid #cfe1ec;border-color:#1d5e84}
+</style>
+<div style="width: 360px; height: 800px; display: flex; flex-direction: column; background: #eef3f1; font-family: Figtree, system-ui, sans-serif; color: #0d2622; overflow: hidden">
+  <header style="height: 60px; flex: none; background: #fcfdfd; border-bottom: 1px solid #e3eae7; display: flex; align-items: center; gap: 8px; padding: 0 0 0 12px">
+    <div style="width: 36px; height: 36px; flex: none; border-radius: 10px; background: linear-gradient(180deg, #216794, #185474); display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 3px rgba(13,38,34,0.2)"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg></div>
+    <div style="flex: 1; min-width: 0; font-size: 16px; font-weight: 700; color: #0d2622; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">UICascaron PoC</div>
+    <span style="display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; color: #7a4a00; background: #fff1d6; border-radius: 999px; padding: 6px 8px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #c27c0e"></span>Sin servidor</span>
+    <button aria-label="Más opciones: Diagnóstico, Versiones, Cerrar sesión" style="width: 48px; height: 48px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="#465c58"><circle cx="12" cy="5" r="1.8"></circle><circle cx="12" cy="12" r="1.8"></circle><circle cx="12" cy="19" r="1.8"></circle></svg>
+    </button>
+  </header>
+  <main style="flex: 1; min-height: 0; overflow: auto; padding: 16px; display: flex; flex-direction: column; gap: 16px">
+    <div style="display: flex; flex-direction: column; gap: 8px">
+      <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px">
+        <h1 style="margin: 0; font-size: 20px; font-weight: 700">Paso 2 de 2 · Elección</h1>
+        <span style="font-size: 12px; color: #465c58; white-space: nowrap">definición v1</span>
+      </div>
+      <div role="progressbar" aria-label="Avance del formulario" aria-valuemin="1" aria-valuemax="2" aria-valuenow="2" style="height: 6px; border-radius: 3px; background: #dde7ec; overflow: hidden"><div style="width: 100%; height: 100%; background: #1d5e84"></div></div>
+    </div>
+    <div role="status" style="display: flex; gap: 12px; align-items: flex-start; background: #fff4e0; color: #4d3200; border-radius: 12px; padding: 12px 14px">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8a5300" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 1px"><path d="M2 8.8a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"></path><path d="M3 3l18 18"></path></svg>
+      <div style="font-size: 14px; line-height: 1.4"><strong style="font-weight: 700">Sin acceso al servidor.</strong> Lo que registres queda guardado en el teléfono y sale solo cuando vuelva.</div>
+    </div>
+    <section style="background: #fff; border: 1px solid #e3eae7; box-shadow: 0 1px 2px rgba(13,38,34,0.04); border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 20px">
+      <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Motivo
+        <select style="height: 52px; width: 100%; border: 1px solid #9aaba7; border-radius: 12px; padding: 0 12px; font: inherit; font-size: 16px; font-weight: 400; background: #fff; color: #0d2622"><option>Opción 2</option></select>
+      </label>
+      <fieldset style="margin: 0; padding: 0; border: 0; display: flex; flex-direction: column; gap: 8px">
+        <legend style="padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 500">Etiquetas <span style="font-weight: 400; color: #465c58">· al menos una</span></legend>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px"><button type="button" aria-pressed="true" style="height: 48px; min-width: 64px; padding: 0 16px; border-radius: 12px; background: #e3eef5; border: 2px solid #1d5e84; color: #154a6a; font-weight: 500; font: inherit; font-size: 15px; display: inline-flex; align-items: center; justify-content: center; gap: 6px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1d5e84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>A</button><button type="button" aria-pressed="false" style="height: 48px; min-width: 64px; padding: 0 16px; border-radius: 12px; background: #fff; border: 1px solid #9aaba7; color: #0d2622; font: inherit; font-size: 15px; display: inline-flex; align-items: center; justify-content: center; gap: 6px">B</button><button type="button" aria-pressed="true" style="height: 48px; min-width: 64px; padding: 0 16px; border-radius: 12px; background: #e3eef5; border: 2px solid #1d5e84; color: #154a6a; font-weight: 500; font: inherit; font-size: 15px; display: inline-flex; align-items: center; justify-content: center; gap: 6px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1d5e84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>C</button></div>
+      </fieldset>
+      <div style="display: flex; gap: 12px; align-items: center; border: 1px dashed #b8c7c3; border-radius: 12px; padding: 12px 14px">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#465c58" stroke-width="1.8" stroke-linejoin="round" style="flex: none"><path d="M4 8h3l2-3h6l2 3h3v11H4z"></path><circle cx="12" cy="13" r="3.5"></circle></svg>
+        <div style="font-size: 14px; line-height: 1.35"><div style="font-weight: 500">Foto (opcional)</div><div style="color: #465c58">Llega en una próxima versión de la app.</div></div>
+      </div>
+    </section>
+  </main>
+  <div style="flex: none; background: #fff; border-top: 1px solid #e3eae7; padding: 12px 16px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 8px">
+    <a href="03-formulario-paso1.html" style="height: 52px; border-radius: 12px; background: #e3eef5; color: #154a6a; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 16px; font-weight: 500">Atrás</a>
+    <a href="05-actas.html" style="height: 52px; border-radius: 12px; background: #1d5e84; color: #fff; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 16px; font-weight: 500">Registrar</a>
+  </div>
+  <nav aria-label="Secciones" style="height: 72px; flex: none; background: #fff; border-top: 1px solid #e3eae7; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr))">
+    <a href="02-inicio.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #465c58; font-size: 12px; font-weight: 400">
+      <span style="position: relative; width: 56px; height: 30px; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#465c58" stroke-width="2" stroke-linejoin="round"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"></path></svg></span>Inicio</a>
+    <a href="03-formulario-paso1.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #0d2622; font-size: 12px; font-weight: 700">
+      <span style="position: relative; width: 56px; height: 30px; border-radius: 999px; background: #e3eef5; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1d5e84" stroke-width="2" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"></path><path d="M9 12h7M9 16h5"></path></svg></span>Formulario</a>
+    <a href="05-actas.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #465c58; font-size: 12px; font-weight: 400">
+      <span style="position: relative; width: 56px; height: 30px; border-radius: 999px; background: transparent; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#465c58" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v4H4zM5 9v10h14V9M10 13h4"></path></svg></span>Actas</a>
+  </nav>
+</div>
+</body>
+</html>
