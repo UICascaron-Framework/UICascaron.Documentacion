@@ -1,0 +1,3 @@
+Defecto visto en la captura: en el bloque de versiones, el valor «1.0.0+0dfdc67» se parte de a un carácter por renglón en este ancho de pantalla. Queda anotado para la fase de pantallas.
+
+UICascaron 0.3.0 (contenido 1.0.0+0dfdc67), moto g42, 18/12/2026. Variante de captura: ingreso Api y FcDesbloqueo=Ninguno (sin FLAG_SECURE); la demo que usó el PO lleva FcDesbloqueo=Sistema, cuyas pantallas Android no deja capturar. Servidor: el receptor didáctico de UICascaron por adb reverse. Sin barra de estado.
