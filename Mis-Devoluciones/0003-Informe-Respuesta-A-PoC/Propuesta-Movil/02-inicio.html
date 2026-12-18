@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Maqueta estática de la propuesta móvil. Generada del lienzo de diseño; ver ../Propuesta-Diseno-Movil.md -->
+<title>Inicio</title>
+</head>
+<body>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Roboto+Mono:wght@400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#dfe6e3;display:flex;justify-content:center;padding:24px 0;min-height:100vh;box-sizing:border-box}
+*{box-sizing:border-box}
+a{color:#1d5e84}a:hover{color:#154a6a}
+</style>
+<div style="width: 360px; height: 800px; display: flex; flex-direction: column; background: #eef3f1; font-family: Figtree, system-ui, sans-serif; color: #0d2622; overflow: hidden">
+  <header style="height: 60px; flex: none; background: #fcfdfd; border-bottom: 1px solid #e3eae7; display: flex; align-items: center; gap: 8px; padding: 0 0 0 12px">
+    <div style="width: 36px; height: 36px; flex: none; border-radius: 10px; background: linear-gradient(180deg, #216794, #185474); display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 3px rgba(13,38,34,0.2)"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg></div>
+    <div style="flex: 1; min-width: 0; font-size: 16px; font-weight: 700; color: #0d2622; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">UICascaron PoC</div>
+    <span style="display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; color: #166534; background: #d0f4dd; border-radius: 999px; padding: 6px 10px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #16a34a"></span>En línea</span>
+    <button aria-label="Más opciones: Diagnóstico, Versiones, Cerrar sesión" style="width: 48px; height: 48px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="#465c58"><circle cx="12" cy="5" r="1.8"></circle><circle cx="12" cy="12" r="1.8"></circle><circle cx="12" cy="19" r="1.8"></circle></svg>
+    </button>
+  </header>
+  <main style="flex: 1; min-height: 0; overflow: auto; padding: 16px; display: flex; flex-direction: column; gap: 12px">
+    <section style="background: #fff; border: 1px solid #e3eae7; box-shadow: 0 1px 2px rgba(13,38,34,0.04); border-radius: 16px; padding: 16px; display: flex; align-items: center; gap: 12px">
+      <div style="width: 44px; height: 44px; flex: none; border-radius: 50%; background: #e3eef5; color: #1d5e84; display: flex; align-items: center; justify-content: center; font-weight: 700">PO</div>
+      <div style="flex: 1; min-width: 0">
+        <h1 style="margin: 0; font-size: 20px; font-weight: 700">Hola, PO</h1>
+        <div style="font-size: 14px; color: #465c58">Sesión abierta en este teléfono</div>
+      </div>
+    </section>
+    <section style="background: #fff; border: 1px solid #e3eae7; box-shadow: 0 1px 2px rgba(13,38,34,0.04); border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 12px">
+      <div style="display: flex; align-items: center; gap: 12px">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>
+        <div style="flex: 1">
+          <div style="font-size: 16px; font-weight: 500">Todo enviado</div>
+          <div style="font-size: 14px; color: #465c58">No quedan formularios por enviar.</div>
+        </div>
+      </div>
+      <a href="03-formulario-paso1.html" style="height: 48px; border-radius: 12px; background: #1d5e84; color: #fff; display: flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; font-size: 16px; font-weight: 500">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg>Nuevo formulario</a>
+    </section>
+    <section style="background: #fff; border: 1px solid #e3eae7; box-shadow: 0 1px 2px rgba(13,38,34,0.04); border-radius: 16px; padding: 16px">
+      <h2 style="margin: 0 0 8px; font-size: 16px; font-weight: 500">Versiones</h2>
+      <dl style="margin: 0; display: flex; flex-direction: column">
+        <div style="padding: 10px 0; border-top: 1px solid #e3eae7">
+          <dt style="font-size: 13px; color: #465c58">Contenido (estas pantallas)</dt>
+          <dd style="margin: 2px 0 0; font-family: 'Roboto Mono', monospace; font-size: 15px; overflow-wrap: anywhere">1.0.0+0dfdc67</dd>
+        </div>
+        <div style="padding: 10px 0; border-top: 1px solid #e3eae7">
+          <dt style="font-size: 13px; color: #465c58">Cascarón</dt>
+          <dd style="margin: 2px 0 0; font-family: 'Roboto Mono', monospace; font-size: 15px; overflow-wrap: anywhere">0.3.0</dd>
+        </div>
+        <div style="padding: 10px 0; border-top: 1px solid #e3eae7">
+          <dt style="font-size: 13px; color: #465c58">Puente</dt>
+          <dd style="margin: 2px 0 0; font-family: 'Roboto Mono', monospace; font-size: 15px; overflow-wrap: anywhere">2.1.0</dd>
+        </div>
+        <div style="padding: 10px 0; border-top: 1px solid #e3eae7">
+          <dt style="font-size: 13px; color: #465c58">Definición del formulario</dt>
+          <dd style="margin: 2px 0 0; font-family: 'Roboto Mono', monospace; font-size: 15px; overflow-wrap: anywhere">v1</dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+  <nav aria-label="Secciones" style="height: 72px; flex: none; background: #fff; border-top: 1px solid #e3eae7; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr))">
+    <a href="02-inicio.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #0d2622; font-size: 12px; font-weight: 700">
+      <span style="width: 56px; height: 30px; border-radius: 999px; background: #e3eef5; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1d5e84" stroke-width="2" stroke-linejoin="round"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"></path></svg></span>Inicio</a>
+    <a href="03-formulario-paso1.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #465c58; font-size: 12px">
+      <span style="width: 56px; height: 30px; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#465c58" stroke-width="2" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"></path><path d="M9 12h7M9 16h5"></path></svg></span>Formulario</a>
+    <a href="05-actas.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #465c58; font-size: 12px">
+      <span style="width: 56px; height: 30px; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#465c58" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v4H4zM5 9v10h14V9M10 13h4"></path></svg></span>Actas</a>
+  </nav>
+</div>
+</body>
+</html>
