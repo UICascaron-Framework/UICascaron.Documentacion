@@ -207,11 +207,11 @@ Estado de cada pregunta. Las que dicen «pendiente» se tratan con el PO de a un
 | 2 | Consentimiento: ¿cubre también la participación? ¿Se registra el rechazo o el abandono a mitad? | **Decidida por el PO** (20/12, 00:24): va la propuesta | El consentimiento tiene dos partes: participar, obligatoria para empezar, y los datos personales, opcionales (teléfono, nombre y DNI, decisión del 9/12). Si la persona no acepta, se registra sólo eso, con encuestador, fecha y hora, sin ningún dato suyo: sirve para la tasa de respuesta. Si abandona, se registra «abandonada en el paso N», sin las respuestas, y no entra en la estadística. |
 | 3 | Nombres: «fuera de rango» para un dato inválido y «fuera de regla» sólo para lo que llega con el período cerrado; botón «Por enviar: 3» | **Decidida por el PO** (20/12, de 10:02 a 10:19) | Un nombre por situación, la sincronización que sube y baja con su comprobante, el dato no válido marcado en su control y la configuración en dos capas. Ver abajo. |
 | 4 | Qué mide el cuestionario: hábitos de movilidad o viajes con origen y destino | **Decidida por el PO** (20/12, de 10:24 a 10:38) | Hábitos, con el viaje habitual de dónde a dónde. Ver abajo. |
-| 5 | Tema oscuro, o sólo claro por ahora | Pendiente, encaminada por la 3 | El tema pasa a ser un ajuste del usuario que el administrador puede fijar (configuración en dos capas, pregunta 3). Falta decidir si el tema oscuro entra en esta versión. |
-| 6 | Después del desbloqueo, ¿vuelve a donde estaba o al inicio? | Pendiente | |
+| 5 | Tema oscuro, o sólo claro por ahora | **Decidida por el PO** (20/12, 10:58) | El tema es un ajuste del usuario, por accesibilidad. El administrador elige el tema base con el que arrancan todas, pero no lo puede fijar. El oscuro entra en esta versión. Ver abajo. |
+| 6 | Después del desbloqueo, ¿vuelve a donde estaba o al inicio? | **Decidida por el PO** (20/12, 10:58) | Vuelve a donde estaba, con todo lo cargado. El borrador se guarda con cada dato. Ver abajo. |
 | 7 | ¿Cómo le llega la clave provisoria al encuestador nuevo? | Pendiente | |
 | 8 | En el resumen, ¿se corrige dato por dato o se vuelve al paso? | Pendiente | |
-| 9 | ¿La versión del cuestionario se ve durante los pasos o sólo al guardar? | Pendiente | |
+| 9 | ¿La versión del cuestionario se ve durante los pasos o sólo al guardar? | **Decidida por el PO** (20/12, 10:58) | Siempre, en un pie chico de cada pantalla, para que salga en las capturas. Ver abajo. |
 | 10 | ¿Qué preguntas van en cada uno de los tres pasos? | **Decidida por el PO** (20/12, de 10:24 a 10:38) | La persona, el viaje habitual y cómo viaja, con el contacto opcional al final. Ver abajo. |
 | 11 | ¿Cuál es el texto de la pregunta filtro del inicio? | **Decidida por el PO** (20/12, 10:43) | «Buen día. Antes de empezar: ¿ya le hicieron esta encuesta sobre cómo viaja en la ciudad?», antes del consentimiento. Ver abajo. |
 | P | Proceso: si la mesa encuentra sólo un parche chico, ¿puede aprobar con el parche aplicado sin volver a mostrarlo? | Pendiente | |
@@ -270,7 +270,7 @@ En esta versión, el teléfono muestra lo que sabe al sincronizar. Las decisione
   - **sugerido**, que es el valor inicial y el usuario puede cambiar.
 - **La del usuario** es lo que el administrador no fijó.
 - **Sin señal,** el teléfono usa la última configuración que recibió.
-- **Ajustes de Trayecto:** la sincronización automática y con qué red, el tema (pregunta 5) y el tamaño de letra.
+- **Ajustes de Trayecto:** la sincronización automática y con qué red, el tema y el tamaño de letra. El tema es de accesibilidad: el administrador elige el tema base, pero no lo puede fijar (pregunta 5).
 - **Precedentes que verifica la investigación (#750):**
   - los routers de las empresas de internet, que se configuran en forma remota (el ejemplo del PO);
   - las políticas obligatorias y recomendadas de Chrome;
@@ -327,9 +327,32 @@ El PO la aprobó el domingo 20/12/2026 a las 10:43: «sí, va».
 
 En la tabla de la pregunta 3 se suma una situación: «Ya había respondido», con el mismo nombre en el teléfono y en el panel. No cuenta, pero sirve para la tasa de respuesta.
 
+### Preguntas 5, 6 y 9, decididas por el PO
+
+El PO las contestó el domingo 20/12/2026 a las 10:51, y a las 10:58 aceptó los detalles de Mi-Claudia: «sí, van así».
+
+**Pregunta 5: el tema es del usuario.**
+- **El usuario elige claro u oscuro.** El PO: «tal vez el usuario tenga problemas visuales y le vaya mejor el tema oscuro, o a la inversa. Eso al admin no le importa».
+- **El administrador elige el tema base,** que es con el que arrancan todas las apps. Después cada usuario lo cambia a su gusto.
+- **El administrador no lo puede fijar.** Como es accesibilidad, el usuario siempre lo puede cambiar. Corrige lo que decía la pregunta 3.
+- **El tema oscuro entra en esta versión.** Hoy UICascaron sólo tiene el claro (`UICascaron/Decisiones/ADR-0003-Estilo-Por-Defecto-Y-Reemplazable.md`; el lugar para el oscuro, `html[data-theme="dark"]`, está reservado). El oscuro se construye en el framework, para todas las apps.
+
+**Pregunta 6: al desbloquear, vuelve a donde estaba.**
+- **El caso del PO:** «el tipo estaba […] encuetando […] con su formulario, y se puso hablar de la vida, el movil se bloqueo, la aplicación se bloqueo, terminan de hablar de la vida y siguen para cerrar la encuesta, - al desbloquear perdieron el formulario - este es chiquito pero podría ser uno mas extenso». Eso no puede pasar.
+- **El borrador se guarda solo con cada dato que se carga.** Al desbloquear, vuelve al mismo paso y al mismo campo, con todo lo cargado.
+- **Si Android cerró la app mientras estaba bloqueada,** por ejemplo porque faltaba memoria, al volver a abrirla retoma el borrador y avisa: «Recuperamos la encuesta en el paso 2».
+- **El framework ya lo está construyendo:** la fase 1967 de UICascaron guarda el borrador y lo recupera después del desbloqueo.
+- **Si la persona se fue durante la charla,** el encuestador la marca «abandonada en el paso N» (pregunta 2).
+
+**Pregunta 9: la versión, siempre a la vista.**
+- **Un pie chico en cada pantalla de la encuesta,** por ejemplo «Formulario v3 · a1b2c3 · App 1.2.0». El PO: «con un identificador de alguna clase se deberia ver, principalmente para cuando unn usuario haga capturas de apntallas reportando problemas».
+- **El detalle completo,** en Diagnóstico.
+
 ## 6. Fuentes
 
 **Palabra del PO**
+- Domingo 20/12/2026, 10:58, en la consola de Mi-Claudia (mensaje `8f894d9e`), sobre los detalles de las preguntas 5, 6 y 9: «sí, van así, seguí con la 7».
+- Domingo 20/12/2026, 10:51, en la consola de Mi-Claudia (mensaje `f38e969a`): «sobre  5. el tema oscuro, configurable, podría ser una configuración para el usuario - tal vez el usuario tenga problemas visuales y le vaya mejor el tema oscuro, o a la inversa. Eso al admin no le importa,  Pero estaria bien que el admin configure un tema base para que todas las aplicaciones inicien con esa configuración, luego el usuario personaliza para su configuracion personal - sobre la 6. que buena pregunta esa. imaginate que el tipo estaba relevando o encuetando en este caso - con su formulario, y se puso hablar de la vida, el movil se bloqueo, la aplicación se bloqueo, terminan de hablar de la vida y siguen para cerrar la encuesta, - al desbloquear perdieron el formulario - este es chiquito pero podría ser uno mas extenso. l - sobre la 7. a version del formulario, con un identificador de alguna clase se deberia ver , principalmente para cuando unn usuario haga capturas de apntallas reportando problemas». La que llamó «7» es la pregunta 9.
 - Domingo 20/12/2026, 10:43, en la consola de Mi-Claudia (mensaje `948417f9`), sobre la propuesta de la pregunta 11: «sí, va, seguí con la 5».
 - Domingo 20/12/2026, 10:38, en la consola de Mi-Claudia (mensaje `d866441f`): «sí, van las tres, seguí con la 11».
 - Domingo 20/12/2026, 10:31, en la consola de Mi-Claudia (mensaje `e25d42db`): «me gusto, el encuestador para una persona en la calle!, poco tiempo , poca paciencia - el encuestado dara datos generales, no te va rendir cuentas que hizo cada dia, te dice, viajo al trabajo de luis pasteur 128 a almafuerte 1033 todos los dias . es obvio que lo hace 5 dia a la semana - a no ser que diga. Voy a ese lugar de trabajo dos dias a las semanas porque doy clases de Programación. […] nacio en 1983 - ya esta, que el sistema despues calcule la edad. nombre, telefono y email - y luego, señor! o señorita! - en que va al trabajo? te dice, mayor mente en bicicleta y a veces en auto. y termina la encuesta. […] tenemos la edad , es super importante de lo social. tenemos la ruta y la zona en que se mueve. la encuesta no quiere la frecuencia de uso del transporte, la puede requerir, si es así, tendria que tener por cada medio una valoración de frecuencia, si es poco, mucho, casual. es breve , rapido y no hay mas - puede pedir algo mas, podría pedir una foto, no se de que pero puede pedir, - podria ser del transporte para el caso si fuera un transporte no convesional».
