@@ -56,9 +56,9 @@ Lo que sigue es la historia que contó el PO, ordenada en pasos. Las palabras de
 
 1. **Armar la plantilla.** En el panel de control, el administrador da de alta a los encuestadores.
 2. **Abrir.** En el panel se da de alta la encuesta: su formulario, su período de vigencia y los encuestadores de la plantilla que trabajan en ella (§3.2).
-3. **Bajar.** El encuestador ingresa una vez, con señal. La app baja el formulario de la encuesta a la que está asignado. Ese formulario vale para el período, desde que abre hasta que cierra.
+3. **Bajar.** El encuestador entra la primera vez, con señal, con el código de alta de un solo uso o con la cuenta de su teléfono (pregunta 7). Después abre la app con el bloqueo del teléfono. La app baja el formulario de la encuesta a la que está asignado. Ese formulario vale para el período, desde que abre hasta que cierra.
 4. **Encuestar.** El encuestador toma encuestas en la calle, con o sin señal, durante meses si hace falta.
-5. **Enviar.** Cuando hay señal, la app manda lo pendiente. El encuestador ve siempre «Por enviar: N» y puede forzar el envío.
+5. **Sincronizar.** Con señal, la app sube lo pendiente y baja lo que cambió: el formulario corregido, el período y la asignación. Lo hace sola, según la configuración, o cuando el encuestador toca «Sincronizar». Al terminar, muestra el comprobante «Datos sincronizados» (pregunta 3).
 6. **Cerrar.** El período cierra en la fecha fijada, que el administrador puede extender. El encuestador sin señal sigue tomando encuestas hasta que sincroniza (§3.3).
 7. **Procesar.** El administrador procesa la encuesta. Son válidas las respuestas tomadas dentro del período (§3.4). Las demás quedan marcadas «fuera de período», y el administrador decide si acepta cada paquete. Lo que no acepta no entra en los cálculos, pero puede figurar en el informe. Una vez procesada, la encuesta ya no cambia, salvo que el administrador la reprocese.
 8. **Publicar.** Los resultados salen por cortes, sin que se pueda reconocer a nadie.
@@ -172,7 +172,13 @@ Con la historia cerrada (§3.1 a §3.4), se corrigen dos documentos.
 - §10: sale el riesgo «[MC] la hora de llegada decide el período», porque el PO eligió la hora de toma.
 - §4: se suman procesar y reprocesar como actos del administrador.
 
-**La idea inicial reutilizable** (la del laboratorio de ideas iniciales) suma la plantilla y la asignación, los pasos «Abrir» y «Cerrar» y la regla del período. El PO pidió el 9/12 que la regla del período quedara ahí «para que sea reutilizado por otros», y no se hizo (§4).
+Además, el pedido inicial suma lo que el PO decidió en §5:
+- el cuestionario: qué mide, qué va en cada paso y la pregunta filtro (preguntas 4, 10 y 11);
+- los datos personales: entra el email y sale el DNI, y la dirección se anota con calle y altura si la persona no da datos personales. Esto cambia la decisión del 9/12;
+- los nombres de cada situación, la sincronización con su comprobante y la configuración en dos capas (pregunta 3);
+- el tema (5), el desbloqueo sin perder lo cargado (6), las dos formas de entrar y el reseteo (7), la anulación (8), la versión a la vista (9) y la regla del parche chico de la mesa (P).
+
+**La idea inicial reutilizable** (la del laboratorio de ideas iniciales) suma la plantilla y la asignación, los pasos «Abrir» y «Cerrar», la regla del período y el cuestionario de la calle, con la edad calculada a partir del año de nacimiento. El PO pidió el 9/12 que la regla del período quedara ahí «para que sea reutilizado por otros», y no se hizo (§4). La escribe Mi-Claudia como idea V2, para que sirva también a otros proyectos.
 
 ## 4. Por qué la historia no estaba cerrada
 
@@ -200,7 +206,7 @@ Las preguntas que un agente tendría que hacerse para tejer una idea así, escri
 
 ## 5. Las preguntas de la maqueta, una por una
 
-Estado de cada pregunta. Las que dicen «pendiente» se tratan con el PO de a una.
+Estado de cada pregunta. El PO las decidió todas, de a una, entre el sábado 19/12 a la noche y el domingo 20/12 a las 11:49. Las que necesitan detalle tienen su sección debajo de la tabla.
 
 | N.º | Pregunta | Estado | Respuesta o propuesta |
 |---|---|---|---|
