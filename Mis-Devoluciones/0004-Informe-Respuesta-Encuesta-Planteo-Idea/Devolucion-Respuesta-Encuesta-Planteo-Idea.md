@@ -43,7 +43,8 @@ Varias de esas preguntas nacen de un mismo hueco: nunca se escribió la historia
 | **Cierre** | El fin del período, en la fecha que se fija al abrir la encuesta. El administrador la puede extender (§3.3). |
 | **Fuera de período** | La marca de una respuesta que no cumple la regla del período. Queda a la espera de lo que decida el administrador: si acepta el paquete, entra en la estadística; si no, se guarda para auditoría y puede figurar en el informe, pero no entra en ningún cálculo ni en lo publicado (§3.3). |
 | **Paquete** | Las entregas de un encuestador que llegan juntas en una sincronización. |
-| **Procesar** | Calcular los resultados con las respuestas válidas y publicarlos por cortes. |
+| **Procesar** | Calcular los resultados con las respuestas válidas. Lo ejecuta el administrador, y lo procesado ya no cambia. |
+| **Reprocesar** | Volver a calcular una encuesta ya procesada, por ejemplo para sumar un paquete tardío aceptado. Lo ejecuta sólo el administrador, a pedido, y queda registrado (§3.4). |
 | **Mesa UX** | La mesa de experiencia de usuario de relevamiento de campo. El PO le delegó la firma de la primera maqueta, con un experto en encuestas de movilidad sumado. |
 
 ## 3. La historia de la encuesta
@@ -58,7 +59,7 @@ Lo que sigue es la historia que contó el PO, ordenada en pasos. Las palabras de
 4. **Encuestar.** El encuestador toma encuestas en la calle, con o sin señal, durante meses si hace falta.
 5. **Enviar.** Cuando hay señal, la app manda lo pendiente. El encuestador ve siempre «Por enviar: N» y puede forzar el envío.
 6. **Cerrar.** El período cierra en la fecha fijada, que el administrador puede extender. El encuestador sin señal sigue tomando encuestas hasta que sincroniza (§3.3).
-7. **Procesar.** El administrador procesa la encuesta. Son válidas las respuestas que cumplen la regla del período (§3.4). Las demás quedan marcadas «fuera de período», y el administrador decide si acepta cada paquete. Lo que no acepta no entra en los cálculos, pero puede figurar en el informe.
+7. **Procesar.** El administrador procesa la encuesta. Son válidas las respuestas tomadas dentro del período (§3.4). Las demás quedan marcadas «fuera de período», y el administrador decide si acepta cada paquete. Lo que no acepta no entra en los cálculos, pero puede figurar en el informe. Una vez procesada, la encuesta ya no cambia, salvo que el administrador la reprocese.
 8. **Publicar.** Los resultados salen por cortes, sin que se pueda reconocer a nadie.
 
 **Consecuencia para el cuestionario.** Como el formulario vale para su período, no cambia en medio de la encuesta. Se admiten sólo correcciones que no cambian el sentido. Un cuestionario nuevo es una encuesta nueva, con su propio período. Si el encuestador tiene una encuesta a medio hacer cuando llega una corrección, la termina con lo que tenía. Así se cumple el criterio de éxito «una encuesta empezada con la v1 termina con la v1».
@@ -146,17 +147,29 @@ Hoy el pedido inicial dice que decide la hora de llegada. Es un supuesto de Mi-C
 
 Con la decisión de §3.3, el riesgo de que alguien cambie el reloj del teléfono queda acotado: lo dudoso no se descarta solo, lo revisa el administrador.
 
-> **Elección del PO:** pendiente.
+**El caso que lo decidió:** el encuestador de la isla toma 10 encuestas antes del cierre y 5 después, y sincroniza un mes más tarde. Con la hora de llegada, las 15 quedan fuera de período y el administrador tiene que revisar también las 10 que estaban bien. Con la hora de toma, las 10 entran solas y al administrador le llegan sólo las 5 tardías.
+
+**Decisión del PO (20/12, 00:15): cuenta la hora en que se tomó. El teléfono fiscaliza.** Y la encuesta se cierra del todo al procesarla:
+- **Procesar es un acto del administrador, y lo procesado no vuelve atrás.** Si un paquete llega dos años después, ya no tiene sentido sumarlo: queda para auditoría y para el informe.
+- **Reprocesar** es la única forma de cambiar una encuesta procesada, y lo ejecuta el administrador.
+
+**Lectura de Mi-Claudia, para que la historia cierre:**
+- **Antes de procesar,** el administrador acepta o no los paquetes fuera de período (§3.3) y rechaza entregas mal tomadas (§3.2, H-3).
+- **Después de procesar,** todo lo que llega queda marcado «llegó después de procesar». Se ve en el seguimiento y en la auditoría, pero no cambia nada.
+- **Al reprocesar,** el administrador elige qué suma y escribe el motivo. El resultado anterior se conserva: lo ya publicado queda como salió, y el reproceso sale como un corte nuevo que dice qué cambió.
+- **El control del reloj** sigue: si la hora de toma es posterior a la de llegada, el servidor la marca para revisar.
+- Se retira el supuesto [MC] de la hora de llegada.
 
 ### 3.5 Qué cambia en el pedido inicial y en la idea inicial
 
-Cuando el PO elija, se corrigen dos documentos.
+Con la historia cerrada (§3.1 a §3.4), se corrigen dos documentos.
 
 **El pedido inicial de Trayecto** pasa a una versión nueva, que vuelve al PO para un «sí» explícito, porque cambia una regla del problema:
 - §2: se saca «el cuestionario puede cambiar en curso, y el encuestador tiene que pasar a la versión nueva sin dejar de encuestar». Se reemplaza por la historia de §3.1.
 - §3 y §4: se suman la plantilla de encuestadores y su asignación a cada encuesta (§3.2).
 - §4: la regla del período pasa a decir cómo cierra, qué hace la app al cerrar (§3.3) y qué reloj decide (§3.4).
-- §10: sale el riesgo «[MC] la hora de llegada decide el período», si el PO elige la hora de toma.
+- §10: sale el riesgo «[MC] la hora de llegada decide el período», porque el PO eligió la hora de toma.
+- §4: se suman procesar y reprocesar como actos del administrador.
 
 **La idea inicial reutilizable** (la del laboratorio de ideas iniciales) suma la plantilla y la asignación, los pasos «Abrir» y «Cerrar» y la regla del período. El PO pidió el 9/12 que la regla del período quedara ahí «para que sea reutilizado por otros», y no se hizo (§4).
 
@@ -206,6 +219,7 @@ Estado de cada pregunta. Las que dicen «pendiente» se tratan con el PO de a un
 ## 6. Fuentes
 
 **Palabra del PO**
+- Domingo 20/12/2026, 00:15, en la consola de Mi-Claudia (mensaje `b9628a2e`): «la hora en que se tomo es la cuenta - el telefono fiscaliza - eso lo logico! - claro si pasaron dos años , que sentido tiene? - la cuenta se procesa y una procesa ya no se vuelve atras a no ser que se reprocese - y eso deberia ejecutarlo el administrador, que te parece?».
 - Sábado 19/12/2026, 23:36, en la consola de Mi-Claudia (mensaje `d50b969a`): «imaginate que el encuetador esta en un isla moviendose en una situación dificil, - va tomando las encuestas - el periodo cerro, hasta que no sincronice diria que siga tomando - que sucede? - llega a sincronizar y al administrador le parece que esta fuera periodo esa entrega, el administrador decide si acepta ese paquete de entregas - puede tener una causa justificada, - puede ser porque sea un senso poblacional, tenes un periodo de cierre, - pero en la practica se puede extender las entregas».
 - Sábado 19/12/2026, 23:28, en la consola de Mi-Claudia (mensaje `6aad949a`): «me gusta tu propuesta, me confundis porq ue dos reoles, tenemos el administrador raiz y luego los encuestadores, obviamente los encuestadores no va acceder a las funciones del administrador».
 - Sábado 19/12/2026, 23:21, en la consola de Mi-Claudia (mensaje `57f87821`): «sí, va tu propuesta, sabes lo que el administrador pueda ver las entregas por usuario y las pueda rechazar - que pasa un encuetador resultó que hizo mal el procedimiento , todo desde el adminsitador? seguí con la H-2».
