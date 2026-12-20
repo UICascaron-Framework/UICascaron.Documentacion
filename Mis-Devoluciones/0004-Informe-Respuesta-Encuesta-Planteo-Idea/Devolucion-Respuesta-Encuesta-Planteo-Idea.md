@@ -1,7 +1,6 @@
 # Devolución: la historia de la encuesta y las preguntas de la maqueta de Trayecto
 
-> Borrador de Mi-Claudia con el PO, sábado 19/12/2026, a partir de las 22:05. Está para UICascaron.
-> **Cerrada el domingo 20/12/2026 a las 11:49:** el PO decidió todas las preguntas de §5.
+> La redactó Mi-Claudia con el PO, desde el sábado 19/12/2026 a las 22:05 hasta el domingo 20/12/2026 a las 11:49, cuando el PO decidió la última pregunta de §5. Es para UICascaron.
 > Responde las preguntas que la mesa de experiencia de usuario dejó sobre la maqueta de Trayecto (fila #735). Antes de responderlas, cierra la historia de la encuesta, que el pedido inicial dejó abierta.
 > Se lee solo, sin otros documentos. Las fuentes están al final.
 
@@ -127,7 +126,7 @@ Mi-Claudia había propuesto la A, con el cierre manual como excepción, para no 
 - **El período se puede extender:** el administrador puede correr la fecha de cierre, y los teléfonos se enteran en la próxima sincronización.
 - **Después de sincronizar con el período cerrado,** el teléfono ya sabe que la encuesta cerró: deja de ofrecer «Encuestar» y sólo envía.
 
-**Propuesta de Mi-Claudia para el detalle** (se acepta si el PO no la corrige):
+**Propuesta de Mi-Claudia para el detalle** (aceptada: el PO no la corrigió):
 - **Aviso sin freno:** si pasó la fecha de cierre que el teléfono conoce y no hay señal, la app sigue dejando encuestar, pero muestra «El período terminó el 31/03. Lo que tomes queda para que el administrador decida». El encuestador sabe que esas encuestas pueden no contar.
 - **Aceptar el paquete:** funciona igual que el rechazo de la H-3, pero al revés. El administrador ve el paquete fuera de período por encuestador y fechas, lo acepta entero o en parte y escribe el motivo. Todo queda registrado, y lo aceptado entra desde el corte siguiente.
 
@@ -200,7 +199,7 @@ El PO preguntó por qué no se cerró la historia al redactar la idea inicial, c
 - **Las excepciones tienen dueño humano.** El PO no busca una regla automática que resuelva todo: deja que el administrador decida lo dudoso (rechazar, aceptar un paquete tardío, extender el período). Los agentes tendieron a cerrar cada caso con una regla del servidor, aceptar o descartar, como el supuesto de la hora de llegada.
 - **Las respuestas se vuelven a poner en la historia.** Las rondas de preguntas de la Fase Previa llegaron como listas sueltas, y cada respuesta del PO se guardó como una regla aislada. Su respuesta del 9/12 era un pedazo de historia y se archivó como una regla del servidor.
 
-**Qué se corrige para adelante (propuesta):** que la revisión del pedido inicial en IA.CDD incluya una prueba de historia cerrada. La prueba consiste en contar el ciclo completo del objeto principal (abrir, usar, cerrar, procesar), con sus personas, y ver que cada paso tenga dueño y regla. Además, cada regla lleva el caso que la justifica, y cada excepción, la persona que la decide. La fila para proponerlo a CDD se abre cuando el PO apruebe este documento.
+**Qué se corrige para adelante (propuesta):** que la revisión del pedido inicial en IA.CDD incluya una prueba de historia cerrada. La prueba consiste en contar el ciclo completo del objeto principal (abrir, usar, cerrar, procesar), con sus personas, y ver que cada paso tenga dueño y regla. Además, cada regla lleva el caso que la justifica, y cada excepción, la persona que la decide. Va como la parte E3 del caso «tejer la idea» (fila #744), que conduce CDD.
 
 Las preguntas que un agente tendría que hacerse para tejer una idea así, escritas en general para usarlas en otros contextos, están en el [anexo de preguntas](Anexo-Preguntas-Para-Tejer-Una-Idea.md).
 
@@ -211,7 +210,7 @@ Estado de cada pregunta. El PO las decidió todas, de a una, entre el sábado 19
 | N.º | Pregunta | Estado | Respuesta o propuesta |
 |---|---|---|---|
 | 1 | Cambio de versión del cuestionario con una encuesta empezada: ¿se muestra o se saca? | Respondida por la historia | No hay cambio de cuestionario en medio de una encuesta (§3.1). Una corrección que llega con una encuesta a medio hacer se aplica a la siguiente. La maqueta no necesita una pantalla de «versión nueva» en medio del recorrido. Sí necesita, por el cierre (§3.3), el aviso «El período terminó: lo que tomes queda para que el administrador decida» y la pantalla «La encuesta cerró: sólo enviar». |
-| 2 | Consentimiento: ¿cubre también la participación? ¿Se registra el rechazo o el abandono a mitad? | **Decidida por el PO** (20/12, 00:24): va la propuesta | El consentimiento tiene dos partes: participar, obligatoria para empezar, y los datos personales, opcionales (teléfono, nombre y DNI, decisión del 9/12). Si la persona no acepta, se registra sólo eso, con encuestador, fecha y hora, sin ningún dato suyo: sirve para la tasa de respuesta. Si abandona, se registra «abandonada en el paso N», sin las respuestas, y no entra en la estadística. |
+| 2 | Consentimiento: ¿cubre también la participación? ¿Se registra el rechazo o el abandono a mitad? | **Decidida por el PO** (20/12, 00:24): va la propuesta | El consentimiento tiene dos partes: participar, obligatoria para empezar, y los datos personales, opcionales (nombre, teléfono y email; la pregunta 4 reemplazó el DNI del 9/12 por el email). Si la persona no acepta, se registra sólo eso, con encuestador, fecha y hora, sin ningún dato suyo: sirve para la tasa de respuesta. Si abandona, se registra «abandonada en el paso N», sin las respuestas, y no entra en la estadística. |
 | 3 | Nombres: «fuera de rango» para un dato inválido y «fuera de regla» sólo para lo que llega con el período cerrado; botón «Por enviar: 3» | **Decidida por el PO** (20/12, de 10:02 a 10:19) | Un nombre por situación, la sincronización que sube y baja con su comprobante, el dato no válido marcado en su control y la configuración en dos capas. Ver abajo. |
 | 4 | Qué mide el cuestionario: hábitos de movilidad o viajes con origen y destino | **Decidida por el PO** (20/12, de 10:24 a 10:38) | Hábitos, con el viaje habitual de dónde a dónde. Ver abajo. |
 | 5 | Tema oscuro, o sólo claro por ahora | **Decidida por el PO** (20/12, 10:58) | El tema es un ajuste del usuario, por accesibilidad. El administrador elige el tema base con el que arrancan todas, pero no lo puede fijar. El oscuro entra en esta versión. Ver abajo. |
@@ -225,7 +224,7 @@ Estado de cada pregunta. El PO las decidió todas, de a una, entre el sábado 19
 
 ### Pregunta 3, decidida por el PO
 
-El PO la cerró el domingo 20/12/2026, de 10:02 a 10:19: aceptó la tabla y los dos ajustes («lo demas puede ser»), cambió el momento de enviar por el de sincronizar y pidió que un dato no válido diga cuál es. Al final dijo «sí, va así».
+El PO la cerró el domingo 20/12/2026, de 10:02 a 10:19: aceptó la tabla y los dos ajustes («lo demás puede ser»), cambió el momento de enviar por el de sincronizar y pidió que un dato no válido diga cuál es. Al final dijo «sí, va así».
 
 **Un nombre por situación, que diga qué pasó y quién actuó.**
 - «Rechazada» queda sólo para lo que decide una persona, el administrador. Lo que clasifica el servidor solo lleva una marca.
@@ -246,6 +245,8 @@ El PO la cerró el domingo 20/12/2026, de 10:02 a 10:19: aceptó la tabla y los 
 | Llegó después de procesar | Enviada | Llegó después de procesar | No |
 | La persona no aceptó | No aceptó | No aceptó | No (sirve para la tasa de respuesta) |
 | La persona dejó a la mitad | Abandonada en el paso N | Abandonada | No |
+| La persona ya había respondido (pregunta 11) | Ya había respondido | Ya había respondido | No (sirve para la tasa de respuesta) |
+| El encuestador la anuló (pregunta 8) | Anulada, con el motivo | Anulada por el encuestador, con el motivo y la que la reemplaza | No |
 
 En esta versión, el teléfono muestra lo que sabe al sincronizar. Las decisiones del administrador se ven en el panel.
 
@@ -264,12 +265,12 @@ En esta versión, el teléfono muestra lo que sabe al sincronizar. Las decisione
 - **Manual siempre,** con «Sincronizar ahora», porque a veces el usuario tiene que insistir.
 - **Automática y configurable:** apagada, sólo con wifi, o con wifi y datos.
 - **Cada encuesta lleva una clave única.** Con la red inestable, el servidor puede recibir una encuesta y cortarse antes de confirmarla. El teléfono la vuelve a mandar, y el servidor la cuenta una sola vez.
-- **Lo que define la investigación (fila #750):** cómo se sincroniza sola con la app cerrada o el teléfono bloqueado, cómo se aguantan los cambios de red, y cómo sube un archivo grande. El PO lo pidió así: «sicronización es un tema - habria que investigar que se hace en este tipo de aplicaciones». UICascaron ya tiene la bandeja de salida en SQLite, con clave única y reintentos (`UICascaron/07-Red-Y-Autenticacion.md` §2.6 y §2.7).
+- **Lo que define la investigación (fila #750):** cómo se sincroniza sola con la app cerrada o el teléfono bloqueado, cómo se aguantan los cambios de red, y cómo sube un archivo grande. El PO lo pidió así: «la sincronización es un tema: habría que investigar qué se hace en este tipo de aplicaciones». UICascaron ya tiene la bandeja de salida en SQLite, con clave única y reintentos (`UICascaron/07-Red-Y-Autenticacion.md` §2.6 y §2.7).
 
 **El dato no válido.** Se controla al cargarlo, con la persona enfrente.
 - **El control lo dice en su lugar.** El campo se marca y dice qué dato y por qué, por ejemplo «Fecha no válida: el 31/02 no existe».
-- **La edad no tiene tope.** Se calcula con la fecha de nacimiento. De la fecha se valida sólo que exista y no sea posterior a hoy. El PO: «te toco dracula, y tenes que incluirlo, sino me demanda por discriminación , mientras tenga un dni que acredite su identidad, estamos bien».
-- **Un dato real que una regla deja afuera.** El encuestador lo confirma, y la encuesta llega «Observada: confirmado por el encuestador»; lo decide el administrador. Mi-Claudia lo propuso con el ejemplo de la edad, y el PO aceptó la idea y corrigió el ejemplo: «se entiende el punto, pero con la edad?».
+- **La edad no tiene tope.** Se calcula con la fecha de nacimiento. De la fecha se valida sólo que exista y no sea posterior a hoy. El PO: «te tocó Drácula y tenés que incluirlo; si no, me demanda por discriminación. Mientras tenga un DNI que acredite su identidad, estamos bien».
+- **Un dato real que una regla deja afuera.** El encuestador lo confirma, y la encuesta llega «Observada: confirmado por el encuestador»; lo decide el administrador. Mi-Claudia lo propuso con el ejemplo de la edad, y el PO aceptó la idea y corrigió el ejemplo: «se entiende el punto, pero ¿con la edad?».
 
 **La configuración, en dos capas** (propuesta del PO, 10:14).
 - **La del administrador** se fija en el panel y baja con cada sincronización. Cada ajuste es:
@@ -287,14 +288,14 @@ En esta versión, el teléfono muestra lo que sabe al sincronizar. Las decisione
 
 ### Preguntas 4 y 10, decididas por el PO
 
-El PO las cerró el domingo 20/12/2026, de 10:24 a 10:38, contando la encuesta en la calle: «el encuestador para una persona en la calle!, poco tiempo , poca paciencia - el encuestado dara datos generales, no te va rendir cuentas que hizo cada dia». Al final dijo «es breve , rapido y no hay mas».
+El PO las cerró el domingo 20/12/2026, de 10:24 a 10:38, contando la encuesta en la calle: «el encuestador para a una persona en la calle: poco tiempo, poca paciencia. El encuestado dará datos generales; no te va a rendir cuentas de qué hizo cada día». Al final dijo «es breve, rápido y no hay más».
 
 **Qué mide.** Hábitos de movilidad, no el diario de todos los viajes del día anterior. Ese diario es lo que usan las encuestas de origen y destino que se hacen en la casa, y en la calle no da el tiempo. El origen y el destino entran con el viaje habitual.
 
 **El cuestionario, en el orden en que pasa en la calle:**
 
 0. **Antes de empezar:** la pregunta filtro (pregunta 11) y el consentimiento en dos partes (pregunta 2).
-1. **La persona:** el año de nacimiento («nacio en 1983 - ya esta, que el sistema despues calcule la edad»). Se valida sólo que el año exista y que la persona tenga la edad mínima para participar.
+1. **La persona:** el año de nacimiento («nació en 1983, ya está: que el sistema después calcule la edad»). Se valida sólo que el año exista y que la persona tenga la edad mínima para participar.
 2. **El viaje habitual:**
    - de dónde a dónde, con calle y número, por ejemplo «de Luis Pasteur 128 a Almafuerte 1033»;
    - para qué: trabajo, estudio u otro. Para quien no trabaja, por ejemplo un jubilado o un estudiante, la pregunta es «¿cuál es el viaje que más hace?»;
@@ -305,7 +306,7 @@ El PO las cerró el domingo 20/12/2026, de 10:24 a 10:38, contando la encuesta e
    - una foto, sólo si la encuesta la pide, por ejemplo de un transporte no convencional.
 4. **Contacto, opcional:** nombre, teléfono y email. Va al final a propósito: si la persona se cansa y se va, lo principal ya está.
 
-**Lo que calcula el sistema después:** la edad, a partir del año de nacimiento; la distancia y la ruta entre las dos direcciones, y la zona en que se mueve la persona. El PO: «tenemos la edad , es super importante de lo social. tenemos la ruta y la zona en que se mueve».
+**Lo que calcula el sistema después:** la edad, a partir del año de nacimiento; la distancia y la ruta entre las dos direcciones, y la zona en que se mueve la persona. El PO: «tenemos la edad, que es súper importante en lo social; tenemos la ruta y la zona en que se mueve».
 
 **Los datos personales.**
 - **Entra el email y sale el DNI.** Cambia la decisión del 9/12, que era teléfono, nombre y DNI, sin email.
@@ -315,7 +316,7 @@ El PO las cerró el domingo 20/12/2026, de 10:24 a 10:38, contando la encuesta e
 **Lo que sale respecto de la idea V1:**
 - las preguntas de distancia por día y de tiempo de viaje, porque el sistema las calcula o no hacen falta;
 - la frecuencia obligatoria, que pasa a ser opcional por encuesta;
-- la edad como número con un rango «de 16 a 110 años». Para la idea V2, la propuesta es que el 16 quede como edad mínima para participar y que salga el 110. El PO: «te toco dracula, y tenes que incluirlo».
+- la edad como número con un rango «de 16 a 110 años». Para la idea V2, la propuesta es que el 16 quede como edad mínima para participar y que salga el 110. El PO: «te tocó Drácula y tenés que incluirlo».
 
 ### Pregunta 11, decidida por el PO
 
@@ -332,7 +333,7 @@ El PO la aprobó el domingo 20/12/2026 a las 10:43: «sí, va».
 
 **El texto lo puede ajustar el administrador** en cada encuesta, por ejemplo para nombrar la ciudad o el período.
 
-En la tabla de la pregunta 3 se suma una situación: «Ya había respondido», con el mismo nombre en el teléfono y en el panel. No cuenta, pero sirve para la tasa de respuesta.
+La situación «Ya había respondido» figura en la tabla de la pregunta 3.
 
 ### Preguntas 5, 6 y 9, decididas por el PO
 
@@ -341,42 +342,42 @@ El PO las contestó el domingo 20/12/2026 a las 10:51, y a las 10:58 aceptó los
 **Pregunta 5: el tema es del usuario.**
 - **El usuario elige claro u oscuro.** El PO: «tal vez el usuario tenga problemas visuales y le vaya mejor el tema oscuro, o a la inversa. Eso al admin no le importa».
 - **El administrador elige el tema base,** que es con el que arrancan todas las apps. Después cada usuario lo cambia a su gusto.
-- **El administrador no lo puede fijar.** Como es accesibilidad, el usuario siempre lo puede cambiar. Corrige lo que decía la pregunta 3.
+- **El administrador no lo puede fijar.** Como es accesibilidad, el usuario siempre lo puede cambiar. Así figura también en la configuración de la pregunta 3.
 - **El tema oscuro entra en esta versión.** Hoy UICascaron sólo tiene el claro (`UICascaron/Decisiones/ADR-0003-Estilo-Por-Defecto-Y-Reemplazable.md`; el lugar para el oscuro, `html[data-theme="dark"]`, está reservado). El oscuro se construye en el framework, para todas las apps.
 
 **Pregunta 6: al desbloquear, vuelve a donde estaba.**
-- **El caso del PO:** «el tipo estaba […] encuetando […] con su formulario, y se puso hablar de la vida, el movil se bloqueo, la aplicación se bloqueo, terminan de hablar de la vida y siguen para cerrar la encuesta, - al desbloquear perdieron el formulario - este es chiquito pero podría ser uno mas extenso». Eso no puede pasar.
+- **El caso del PO:** «el tipo estaba […] encuestando […] con su formulario y se puso a hablar de la vida; el móvil se bloqueó y la aplicación se bloqueó. Terminan de hablar de la vida y siguen para cerrar la encuesta, y al desbloquear perdieron el formulario. Este es chiquito, pero podría ser uno más extenso». Eso no puede pasar.
 - **El borrador se guarda solo con cada dato que se carga.** Al desbloquear, vuelve al mismo paso y al mismo campo, con todo lo cargado.
 - **Si Android cerró la app mientras estaba bloqueada,** por ejemplo porque faltaba memoria, al volver a abrirla retoma el borrador y avisa: «Recuperamos la encuesta en el paso 2».
 - **El framework ya lo está construyendo:** la fase 1967 de UICascaron guarda el borrador y lo recupera después del desbloqueo.
 - **Si la persona se fue durante la charla,** el encuestador la marca «abandonada en el paso N» (pregunta 2).
 
 **Pregunta 9: la versión, siempre a la vista.**
-- **Un pie chico en cada pantalla de la encuesta,** por ejemplo «Formulario v3 · a1b2c3 · App 1.2.0». El PO: «con un identificador de alguna clase se deberia ver, principalmente para cuando unn usuario haga capturas de apntallas reportando problemas».
+- **Un pie chico en cada pantalla de la encuesta,** por ejemplo «Formulario v3 · a1b2c3 · App 1.2.0». El PO: «con un identificador de alguna clase se debería ver, principalmente para cuando un usuario haga capturas de pantalla reportando problemas».
 - **El detalle completo,** en Diagnóstico.
 
 ### Pregunta 7, decidida por el PO
 
-El PO la cerró el domingo 20/12/2026, de 11:06 a 11:13: «me gusto lo del codigo de solo uso, me gusto lo del qr», «me gustaria tener las dos opciones y que sean configurables desde el panel del administrador» y, sobre la propuesta de Mi-Claudia, «si».
+El PO la cerró el domingo 20/12/2026, de 11:06 a 11:13: «me gustó lo del código de un solo uso, me gustó lo del QR», «me gustaría tener las dos opciones y que sean configurables desde el panel del administrador» y, sobre la propuesta de Mi-Claudia, «sí».
 
 **No hay clave provisoria.** Hay dos formas de entrar la primera vez, y el administrador habilita una o las dos desde el panel.
 
 **A. El código de alta de un solo uso, con su QR.**
-- **Cómo se entrega:** el administrador genera el código en el panel y lo entrega como le convenga: en mano, por email o por carta certificada a quien está en otro lugar. La persona escanea el QR con la app y entra la primera vez. Para quien no puede escanearlo, el código también va en letras y números. El PO lo compara con WhatsApp, que hace algo parecido al revés: la app ya ingresada lee el QR que muestra el navegador.
+- **Cómo se entrega:** el administrador genera el código en el panel y lo entrega como le convenga: en mano, por email o por carta certificada a quien está en otro lugar. La persona escanea el QR con la app y entra la primera vez. Para quien no puede escanearlo, el código también va en letras y números. El PO lo compara con WhatsApp, que hace algo parecido al revés: la app, con la sesión ya iniciada, lee el QR que muestra el navegador de la computadora.
 - **Sirve una sola vez.** Al entrar, el encuestador elige su propia clave, que el administrador nunca conoce.
-- **El vencimiento es configurable,** con un valor por defecto. El PO: «pones default, y luego el administrador sabrá si la carta va a los elfos de papa noel».
+- **El vencimiento es configurable,** con un valor por defecto. El PO: «ponés un valor por defecto, y luego el administrador sabrá si la carta va a los elfos de Papá Noel».
 - **Si se pierde o vence,** el administrador genera otro y el anterior deja de servir.
 - **Es lo más práctico con teléfonos de la empresa,** como en RelevamientoVial, donde el teléfono le puede tocar a cualquiera.
 
 **B. La cuenta del teléfono propio.**
 - **Para cuando la encuesta se hace con el teléfono del encuestador.** El PO pone el ejemplo de un organismo que exija que sus encuestadores usen el teléfono personal, como podría ser el INDEC.
-- **Cómo entra:** el administrador carga el email del encuestador en la plantilla. El encuestador toca «Entrar con la cuenta del teléfono» y elige esa cuenta, que es el manejador de cuentas del sistema. Si el email coincide, entra sin ninguna clave.
+- **Cómo entra:** el administrador carga el email del encuestador en la plantilla. El encuestador toca «Entrar con la cuenta del teléfono» y elige esa cuenta en el manejador de cuentas del sistema. Si el email coincide, entra sin ninguna clave.
 - **Cuándo no sirve:** si su email no es una cuenta que el teléfono maneje, o si el teléfono es compartido. En esos casos va la A.
 
 **Cada organización elige.** No todas trabajan igual, y por eso el administrador elige qué formas habilita.
 
 **Si alguien pierde el acceso o se olvida la clave.**
-- El sistema no manda correos ni SMS. El encuestador se comunica personalmente con el administrador, y el administrador le resetea la cuenta desde el panel. El PO: «propongo que el admin pueda resetear la cuenta , que el usuario se comunique personalmente con el admin y este le resetea la cuenta».
+- El sistema no manda correos ni SMS. El encuestador se comunica personalmente con el administrador, y el administrador le resetea la cuenta desde el panel. El PO: «propongo que el admin pueda resetear la cuenta: que el usuario se comunique personalmente con el admin y este le resetee la cuenta».
 - **Detalles de Mi-Claudia, presentados al PO a las 11:1x:**
   - resetear genera un código de alta nuevo, como en la A, y deja sin efecto la clave y las sesiones anteriores;
   - si el teléfono tenía encuestas sin enviar, salen cuando el encuestador vuelve a entrar en ese mismo teléfono, así que nada de lo relevado se pierde por un reseteo;
@@ -394,16 +395,16 @@ El PO la cerró el domingo 20/12/2026, de 11:06 a 11:13: «me gusto lo del codig
 El PO la decidió el domingo 20/12/2026, de 11:38 a 11:41.
 
 **Antes de guardar, todo se puede corregir.**
-- **Por qué:** el encuestado, al escuchar el resumen, puede sugerir una corrección. El PO: «no le vas a hacer cargar todo de vuelta?».
+- **Por qué:** el encuestado, al escuchar el resumen, puede sugerir una corrección. El PO: «¿no le vas a hacer cargar todo de vuelta?».
 - **Cómo:** el dato que se toca en el resumen lleva a la página donde se cargó, con el foco en ese dato. Al terminar, vuelve al resumen, sin recorrer de nuevo los pasos.
-- **Por qué no se corrige en el mismo resumen:** el PO lo explicó así: «si esalgo georefernecial con mapas , volverlo a programar en el resumen es complejo». Cada dato se corrige con el mismo control con que se cargó, que avisa si el dato no es válido (pregunta 3).
+- **Por qué no se corrige en el mismo resumen:** el PO lo explicó así: «si es algo georreferenciado, con mapas, volverlo a programar en el resumen es complejo». Cada dato se corrige con el mismo control con que se cargó, que avisa si el dato no es válido (pregunta 3).
 
 **Una vez guardada, no se edita: se anula y se hace una nueva.**
-- **El modelo:** el PO lo compara con un acta de infracción: «como se hacen con las multas, una vez llenado el formulario, si esta mal se anula - pasaba lo mismo con los factureros a papel».
-- **La anulada no se borra.** Queda registrada con su motivo, como el talón anulado del facturero, y no cuenta. En el panel aparece «Anulada por el encuestador», con el motivo y un enlace a la que la reemplaza. Es una situación más de la tabla de la pregunta 3. Este detalle lo propuso Mi-Claudia y el PO no lo objetó.
-- **Anular no obliga a hacer una nueva.** El PO dio el caso a las 11:42: «podría ser porque el usaurio al final le dice que ya fue encuestado por otro encuestador despues de crar la encuesta». La persona pudo haber contestado «no» o «no me acuerdo» a la pregunta filtro (pregunta 11). El encuestador anula con el motivo «ya había respondido», y no hace una nueva. En el panel, esa anulación cuenta como «Ya había respondido» para la tasa de respuesta.
+- **El modelo:** el PO lo compara con un acta de infracción: «como se hace con las multas: una vez llenado el formulario, si está mal, se anula. Pasaba lo mismo con los factureros de papel».
+- **La anulada no se borra.** Queda registrada con su motivo, como el talón anulado del facturero, y no cuenta. En el panel aparece «Anulada por el encuestador», con el motivo y un enlace a la que la reemplaza (tabla de la pregunta 3). Este detalle lo propuso Mi-Claudia y el PO no lo objetó.
+- **Anular no obliga a hacer una nueva.** El PO dio el caso a las 11:42: «podría ser porque el usuario, al final, le dice que ya fue encuestado por otro encuestador, después de crear la encuesta». La persona pudo haber contestado «no» o «no me acuerdo» a la pregunta filtro (pregunta 11). El encuestador anula con el motivo «ya había respondido», y no hace una nueva. En el panel, esa anulación cuenta como «Ya había respondido» para la tasa de respuesta.
 - **Si la anula porque algo estaba mal cargado,** la app puede abrir la nueva con los datos de la anulada ya cargados, para no empezar de cero.
-- **El sistema no controla si la persona sigue presente: no tiene cómo saberlo.** Mi-Claudia había propuesto permitir la nueva sólo con la persona presente, y el PO lo corrigió: «eso de la persona presente no lo sabes!, por eso cuando se reclutan a los encuestadores tomas personal calificado y con responsabilidades, no tenes un sensor de presencia». La responsabilidad es del encuestador. El sistema deja la traza (quién anuló, cuándo, con qué motivo y qué la reemplazó) para que el administrador la pueda revisar.
+- **El sistema no controla si la persona sigue presente: no tiene cómo saberlo.** Mi-Claudia había propuesto permitir la nueva sólo con la persona presente, y el PO lo corrigió: «¡eso de la persona presente no lo sabés! Por eso, cuando se reclutan los encuestadores, tomás personal calificado y con responsabilidades: no tenés un sensor de presencia». La responsabilidad es del encuestador. El sistema deja la traza (quién anuló, cuándo, con qué motivo y qué la reemplazó) para que el administrador la pueda revisar.
 
 ### Pregunta P, decidida por el PO
 
@@ -419,6 +420,8 @@ El PO la aprobó el domingo 20/12/2026 a las 11:49: «sí, va».
 **Por qué.** Otra vuelta completa por un botón con poco contraste demora un día sin cambiar nada de lo decidido. Pero un «parche chico» que cambie un texto decidido por el PO no puede pasar sin él.
 
 ## 6. Fuentes
+
+Las palabras del PO van acá textuales, sin corregir, para poder cotejarlas con el registro de la consola. En el cuerpo del documento, las mismas citas van con la ortografía corregida.
 
 **Palabra del PO**
 - Domingo 20/12/2026, 11:49, en la consola de Mi-Claudia (mensaje `332a9d34`), sobre la propuesta de la pregunta P: «sí, va, seguí con las de RelevamientoVial».
