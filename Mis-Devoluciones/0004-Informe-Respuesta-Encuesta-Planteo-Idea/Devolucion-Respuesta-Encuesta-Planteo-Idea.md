@@ -205,9 +205,9 @@ Estado de cada pregunta. Las que dicen «pendiente» se tratan con el PO de a un
 |---|---|---|---|
 | 1 | Cambio de versión del cuestionario con una encuesta empezada: ¿se muestra o se saca? | Respondida por la historia | No hay cambio de cuestionario en medio de una encuesta (§3.1). Una corrección que llega con una encuesta a medio hacer se aplica a la siguiente. La maqueta no necesita una pantalla de «versión nueva» en medio del recorrido. Sí necesita, por el cierre (§3.3), el aviso «El período terminó: lo que tomes queda para que el administrador decida» y la pantalla «La encuesta cerró: sólo enviar». |
 | 2 | Consentimiento: ¿cubre también la participación? ¿Se registra el rechazo o el abandono a mitad? | **Decidida por el PO** (20/12, 00:24): va la propuesta | El consentimiento tiene dos partes: participar, obligatoria para empezar, y los datos personales, opcionales (teléfono, nombre y DNI, decisión del 9/12). Si la persona no acepta, se registra sólo eso, con encuestador, fecha y hora, sin ningún dato suyo: sirve para la tasa de respuesta. Si abandona, se registra «abandonada en el paso N», sin las respuestas, y no entra en la estadística. |
-| 3 | Nombres: «fuera de rango» para un dato inválido y «fuera de regla» sólo para lo que llega con el período cerrado; botón «Por enviar: 3» | Pendiente: propuesta presentada el 20/12 a las 00:2x, el PO la sigue mañana | Ver la tabla de abajo. |
+| 3 | Nombres: «fuera de rango» para un dato inválido y «fuera de regla» sólo para lo que llega con el período cerrado; botón «Por enviar: 3» | **Decidida por el PO** (20/12, de 10:02 a 10:19) | Un nombre por situación, la sincronización que sube y baja con su comprobante, el dato no válido marcado en su control y la configuración en dos capas. Ver abajo. |
 | 4 | Qué mide el cuestionario: hábitos de movilidad o viajes con origen y destino | Pendiente | |
-| 5 | Tema oscuro, o sólo claro por ahora | Pendiente | |
+| 5 | Tema oscuro, o sólo claro por ahora | Pendiente, encaminada por la 3 | El tema pasa a ser un ajuste del usuario que el administrador puede fijar (configuración en dos capas, pregunta 3). Falta decidir si el tema oscuro entra en esta versión. |
 | 6 | Después del desbloqueo, ¿vuelve a donde estaba o al inicio? | Pendiente | |
 | 7 | ¿Cómo le llega la clave provisoria al encuestador nuevo? | Pendiente | |
 | 8 | En el resumen, ¿se corrige dato por dato o se vuelve al paso? | Pendiente | |
@@ -216,27 +216,75 @@ Estado de cada pregunta. Las que dicen «pendiente» se tratan con el PO de a un
 | 11 | ¿Cuál es el texto de la pregunta filtro del inicio? | Pendiente | |
 | P | Proceso: si la mesa encuentra sólo un parche chico, ¿puede aprobar con el parche aplicado sin volver a mostrarlo? | Pendiente | |
 
-**Propuesta para la pregunta 3: un nombre por situación, que diga qué pasó y quién actuó.** La palabra «rechazada» queda sólo para lo que decide una persona, el administrador. Lo que clasifica el servidor solo lleva una marca. «Fuera de regla» pasa a ser «fuera de período», como en la historia (§3.3).
+### Pregunta 3, decidida por el PO
+
+El PO la cerró el domingo 20/12/2026, de 10:02 a 10:19: aceptó la tabla y los dos ajustes («lo demas puede ser»), cambió el momento de enviar por el de sincronizar y pidió que un dato no válido diga cuál es. Al final dijo «sí, va así».
+
+**Un nombre por situación, que diga qué pasó y quién actuó.**
+- «Rechazada» queda sólo para lo que decide una persona, el administrador. Lo que clasifica el servidor solo lleva una marca.
+- «Fuera de regla» pasa a ser «fuera de período», como en la historia (§3.3).
+- Lo dudoso no se descarta solo: queda guardado y lo decide el administrador.
 
 | Situación | En el teléfono | En el panel | ¿Cuenta? |
 |---|---|---|---|
-| Esperando señal | Botón «Por enviar: 3» | — | — |
-| Llegó bien | Enviada | Aceptada | Sí |
-| Datos fuera de las reglas de su versión | Fuera de rango, con el motivo (hoy dice «Rechazada») | Observada: fuera de rango | No |
-| Ilegible o de otro usuario | Con error, visible en Diagnóstico | No se guarda | No |
+| Esperando señal | Botón «Sincronizar · 3 por enviar» | — | — |
+| Sincronizó bien | «Datos sincronizados», con el comprobante; cada encuesta queda «Enviada» | Aceptada | Sí |
+| Dato no válido al cargarlo | El control del dato se marca y dice cuál y por qué | — (no sale hasta corregirlo o confirmarlo) | — |
+| Dato que no cumple una regla y llegó igual | Enviada | Observada, con la pregunta y el valor | Lo decide el administrador |
+| Ilegible o de otro usuario | Con error, visible en Diagnóstico | Guardada aparte, «con error», para que el administrador la vea | No |
 | Tomada después del cierre | Enviada | Fuera de período, hasta que el administrador la acepte o no | Lo decide el administrador |
 | Hora de toma imposible | Enviada | Fecha dudosa, para revisar | Lo revisa el administrador |
-| Persona que ya respondió | Enviada | Posible repetida | Una sola vez |
+| Persona que ya respondió | Enviada | Posible repetida | Una sola vez; cuál, lo decide el administrador |
 | El administrador la rechaza | — | Rechazada por el administrador, con el motivo | No |
 | Llegó después de procesar | Enviada | Llegó después de procesar | No |
 | La persona no aceptó | No aceptó | No aceptó | No (sirve para la tasa de respuesta) |
 | La persona dejó a la mitad | Abandonada en el paso N | Abandonada | No |
 
-En esta versión, el teléfono muestra sólo lo que sabe al enviar. Las decisiones del administrador se ven en el panel.
+En esta versión, el teléfono muestra lo que sabe al sincronizar. Las decisiones del administrador se ven en el panel.
+
+**La sincronización.** El encuestador encuesta sin señal y sabe que tiene que conectarse para mandar su paquete. Para él, el momento importante no es cada encuesta: es sincronizar. Y sincronizar no es sólo subir: también baja lo que cambió para él.
+- **Sube** el paquete de encuestas.
+- **Baja** el formulario corregido (se usa desde la próxima encuesta, pregunta 1), los cambios del período (extendido o cerrado, §3.3), los cambios de su asignación (§3.2) y las encuestas nuevas que le asignaron.
+- **Termina con un comprobante:**
+
+  > **Datos sincronizados · hoy 18:42**
+  > 12 encuestas enviadas · ninguna por enviar
+  > Formulario actualizado a la versión 3: se usa desde la próxima encuesta
+  > La encuesta se extendió hasta el 30/12
+
+- **Si se corta a mitad:** «Sincronización incompleta: se enviaron 8 de 12. Las 4 que faltan se envían cuando vuelva la señal». No se pierde nada, y la próxima vez sigue desde donde quedó.
+- **Siempre a la vista:** «Última sincronización: hoy 18:42», en el teléfono y en el panel. En el caso de la isla, el administrador sabe hace cuánto que no sincroniza cada encuestador.
+- **Manual siempre,** con «Sincronizar ahora», porque a veces el usuario tiene que insistir.
+- **Automática y configurable:** apagada, sólo con wifi, o con wifi y datos.
+- **Cada encuesta lleva una clave única.** Con la red inestable, el servidor puede recibir una encuesta y cortarse antes de confirmarla. El teléfono la vuelve a mandar, y el servidor la cuenta una sola vez.
+- **Lo que define la investigación (fila #750):** cómo se sincroniza sola con la app cerrada o el teléfono bloqueado, cómo se aguantan los cambios de red, y cómo sube un archivo grande. El PO lo pidió así: «sicronización es un tema - habria que investigar que se hace en este tipo de aplicaciones». UICascaron ya tiene la bandeja de salida en SQLite, con clave única y reintentos (`UICascaron/07-Red-Y-Autenticacion.md` §2.6 y §2.7).
+
+**El dato no válido.** Se controla al cargarlo, con la persona enfrente.
+- **El control lo dice en su lugar.** El campo se marca y dice qué dato y por qué, por ejemplo «Fecha no válida: el 31/02 no existe».
+- **La edad no tiene tope.** Se calcula con la fecha de nacimiento. De la fecha se valida sólo que exista y no sea posterior a hoy. El PO: «te toco dracula, y tenes que incluirlo, sino me demanda por discriminación , mientras tenga un dni que acredite su identidad, estamos bien».
+- **Un dato real que una regla deja afuera.** El encuestador lo confirma, y la encuesta llega «Observada: confirmado por el encuestador»; lo decide el administrador. Mi-Claudia lo propuso con el ejemplo de la edad, y el PO aceptó la idea y corrigió el ejemplo: «se entiende el punto, pero con la edad?».
+
+**La configuración, en dos capas** (propuesta del PO, 10:14).
+- **La del administrador** se fija en el panel y baja con cada sincronización. Cada ajuste es:
+  - **fijo**, que bloquea al usuario: lo ve con un candado y «lo definió el administrador»;
+  - **sugerido**, que es el valor inicial y el usuario puede cambiar.
+- **La del usuario** es lo que el administrador no fijó.
+- **Sin señal,** el teléfono usa la última configuración que recibió.
+- **Ajustes de Trayecto:** la sincronización automática y con qué red, el tema (pregunta 5) y el tamaño de letra.
+- **Precedentes que verifica la investigación (#750):**
+  - los routers de las empresas de internet, que se configuran en forma remota (el ejemplo del PO);
+  - las políticas obligatorias y recomendadas de Chrome;
+  - las configuraciones gestionadas de Android e iOS;
+  - los ajustes protegidos de ODK Collect.
+- **Es una capacidad del framework,** no sólo de Trayecto.
 
 ## 6. Fuentes
 
 **Palabra del PO**
+- Domingo 20/12/2026, 10:19, en la consola de Mi-Claudia (mensaje `7eb392a8`): «sí, va así, armá el caso de la investigación».
+- Domingo 20/12/2026, 10:18, en la consola de Mi-Claudia (mensaje `1983c8ac`): «y que es mejor una cola o una tabla local que luego vuelca los datos o envia los datos, tipo bandeja ? - como eso se hace con sqlite».
+- Domingo 20/12/2026, 10:14, en la consola de Mi-Claudia (mensaje `fba3d722`): «se entiende el punto, pero con la edad? se calcula con la fecha - te toco dracula, y tenes que incluirlo, sino me demanda por discriminación , mientras tenga un dni que acredite su identidad, estamos bien - el tema es que no meta una fecha negativa, o no valida - che bueno, - sicronización es un tema - habria que investigar que se hace en este tipo de aplicaciones […] pero deberia poder autosincronizarse, al menos e deberia poder configurar en la app, para el caso de que la red este disponible , y tenga conflictos - es mas te voy a proponer algo? - me gustaria tener una configuración que se pueda sincronizar desde el panel de control por el admin - y  otra configuración propia del usuario - y esa configuración del admin, deberia darte la posibildiad de bloquear esa configuración del usuario. […] porque por ejemplo los routers hogareños de las empresas de internet la configuración se hace remota».
+- Domingo 20/12/2026, 10:02, en la consola de Mi-Claudia (mensaje `62c6c8d6`): «vos sabes ese `llego bien`, porque no algo mas significativo, me imagino que el encuestador esta cargando encuesta sin conexión y sabe que tiene que conectar el equipo a internet para poder enviar su paquete de información, el mensaje deberia ser algo como datos sincronizados! - no solamente es subir datos sino bajar formlarios o actualizaciones me imagino […] datos fuera de regla, con el `Dato No Valido. Fuera de rango` esta bien, que dato? - a no ser que eso lo marques en el control o caja de texto que se carga el dato. lo demas puede ser».
 - Domingo 20/12/2026, 00:15, en la consola de Mi-Claudia (mensaje `b9628a2e`): «la hora en que se tomo es la cuenta - el telefono fiscaliza - eso lo logico! - claro si pasaron dos años , que sentido tiene? - la cuenta se procesa y una procesa ya no se vuelve atras a no ser que se reprocese - y eso deberia ejecutarlo el administrador, que te parece?».
 - Sábado 19/12/2026, 23:36, en la consola de Mi-Claudia (mensaje `d50b969a`): «imaginate que el encuetador esta en un isla moviendose en una situación dificil, - va tomando las encuestas - el periodo cerro, hasta que no sincronice diria que siga tomando - que sucede? - llega a sincronizar y al administrador le parece que esta fuera periodo esa entrega, el administrador decide si acepta ese paquete de entregas - puede tener una causa justificada, - puede ser porque sea un senso poblacional, tenes un periodo de cierre, - pero en la practica se puede extender las entregas».
 - Sábado 19/12/2026, 23:28, en la consola de Mi-Claudia (mensaje `6aad949a`): «me gusta tu propuesta, me confundis porq ue dos reoles, tenemos el administrador raiz y luego los encuestadores, obviamente los encuestadores no va acceder a las funciones del administrador».
@@ -251,3 +299,4 @@ En esta versión, el teléfono muestra sólo lo que sabe al enviar. Las decision
 - Ronda 01, agente en rol de PO: `PROMPTs/00-Fase-Previa/01-Relevamiento/INPUTs/01-respuestas.md` (P1).
 - Ronda 07, testimonio del PO: `PROMPTs/00-Fase-Previa/01-Relevamiento/OUTPUTs/07-respuestas.md`.
 - Preguntas de la mesa UX: fila #735 de la base de gestión.
+- Investigación de sincronización y configuración: fila #750 y su caso en la gestión de INFRA (`Planes/sincronizacion-y-configuracion/`).
