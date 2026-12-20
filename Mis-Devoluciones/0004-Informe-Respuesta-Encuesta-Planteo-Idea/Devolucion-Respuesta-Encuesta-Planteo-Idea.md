@@ -185,7 +185,7 @@ El PO preguntó por qué no se cerró la historia al redactar la idea inicial, c
    - no se preguntó qué hace la app cuando el período cierra, que es la diferencia entre las dos variantes de §3.3;
    - la idea inicial reutilizable no se tocó: hoy sigue sin la palabra «período».
 5. **Mi-Claudia completó con un supuesto en vez de preguntar.** Agregó el supuesto de que decide la hora de llegada, y no verificó que el pedido del PO sobre la idea inicial se hubiera cumplido. Ese supuesto, además, choca con la meta principal del producto (§3.4).
-6. **Nadie revisó que la historia cerrara.** Las mesas que firmaron el pedido inicial revisaron que cada frase tuviera su cita, pero no que la historia tuviera principio y fin. La primera maqueta lo hizo visible: al dibujar las pantallas aparecieron preguntas que la historia tendría que haber respondido.
+6. **Nadie revisó que la historia cerrara, y cuando el hueco apareció, se descartó.** Las mesas que firmaron el pedido inicial revisaron que cada frase tuviera su cita, pero no que la historia tuviera principio y fin. La mesa T1-11, que dictaminó antes del pedido inicial, llegó a ver el hueco: una de sus comisiones propuso observar lo tomado después del cierre. La mesa lo descartó con este argumento: «La PoC no tiene “cierre de la edición”: la idea no lo tiene, y un encuestador sin señal no podría enterarse del cierre». Tomó la falta de la idea como una decisión, y el caso del encuestador sin señal como un motivo para no cerrar, cuando era el caso que había que resolver. La primera maqueta lo hizo visible: al dibujar las pantallas aparecieron preguntas que la historia tendría que haber respondido.
 
 **Cómo tejió la idea el PO en esta devolución, y por qué los agentes no lo hicieron así.**
 - **El PO parte de la historia de las personas,** no de las piezas del sistema: el administrador da de alta a los encuestadores, abre la encuesta, los encuestadores salen a la calle, el período cierra. Los agentes partieron de documentos: el ejemplo base del laboratorio y lo que el framework necesitaba demostrar. Describieron qué tiene el sistema (piezas, entidades, pasos sueltos), no qué le pasa a quién y cuándo.
@@ -204,8 +204,8 @@ Estado de cada pregunta. Las que dicen «pendiente» se tratan con el PO de a un
 | N.º | Pregunta | Estado | Respuesta o propuesta |
 |---|---|---|---|
 | 1 | Cambio de versión del cuestionario con una encuesta empezada: ¿se muestra o se saca? | Respondida por la historia | No hay cambio de cuestionario en medio de una encuesta (§3.1). Una corrección que llega con una encuesta a medio hacer se aplica a la siguiente. La maqueta no necesita una pantalla de «versión nueva» en medio del recorrido. Sí necesita, por el cierre (§3.3), el aviso «El período terminó: lo que tomes queda para que el administrador decida» y la pantalla «La encuesta cerró: sólo enviar». |
-| 2 | Consentimiento: ¿cubre también la participación? ¿Se registra el rechazo o el abandono a mitad? | Pendiente | |
-| 3 | Nombres: «fuera de rango» para un dato inválido y «fuera de regla» sólo para lo que llega con el período cerrado; botón «Por enviar: 3» | Pendiente | |
+| 2 | Consentimiento: ¿cubre también la participación? ¿Se registra el rechazo o el abandono a mitad? | **Decidida por el PO** (20/12, 00:24): va la propuesta | El consentimiento tiene dos partes: participar, obligatoria para empezar, y los datos personales, opcionales (teléfono, nombre y DNI, decisión del 9/12). Si la persona no acepta, se registra sólo eso, con encuestador, fecha y hora, sin ningún dato suyo: sirve para la tasa de respuesta. Si abandona, se registra «abandonada en el paso N», sin las respuestas, y no entra en la estadística. |
+| 3 | Nombres: «fuera de rango» para un dato inválido y «fuera de regla» sólo para lo que llega con el período cerrado; botón «Por enviar: 3» | Pendiente: propuesta presentada el 20/12 a las 00:2x, el PO la sigue mañana | Ver la tabla de abajo. |
 | 4 | Qué mide el cuestionario: hábitos de movilidad o viajes con origen y destino | Pendiente | |
 | 5 | Tema oscuro, o sólo claro por ahora | Pendiente | |
 | 6 | Después del desbloqueo, ¿vuelve a donde estaba o al inicio? | Pendiente | |
@@ -215,6 +215,24 @@ Estado de cada pregunta. Las que dicen «pendiente» se tratan con el PO de a un
 | 10 | ¿Qué preguntas van en cada uno de los tres pasos? | Pendiente | |
 | 11 | ¿Cuál es el texto de la pregunta filtro del inicio? | Pendiente | |
 | P | Proceso: si la mesa encuentra sólo un parche chico, ¿puede aprobar con el parche aplicado sin volver a mostrarlo? | Pendiente | |
+
+**Propuesta para la pregunta 3: un nombre por situación, que diga qué pasó y quién actuó.** La palabra «rechazada» queda sólo para lo que decide una persona, el administrador. Lo que clasifica el servidor solo lleva una marca. «Fuera de regla» pasa a ser «fuera de período», como en la historia (§3.3).
+
+| Situación | En el teléfono | En el panel | ¿Cuenta? |
+|---|---|---|---|
+| Esperando señal | Botón «Por enviar: 3» | — | — |
+| Llegó bien | Enviada | Aceptada | Sí |
+| Datos fuera de las reglas de su versión | Fuera de rango, con el motivo (hoy dice «Rechazada») | Observada: fuera de rango | No |
+| Ilegible o de otro usuario | Con error, visible en Diagnóstico | No se guarda | No |
+| Tomada después del cierre | Enviada | Fuera de período, hasta que el administrador la acepte o no | Lo decide el administrador |
+| Hora de toma imposible | Enviada | Fecha dudosa, para revisar | Lo revisa el administrador |
+| Persona que ya respondió | Enviada | Posible repetida | Una sola vez |
+| El administrador la rechaza | — | Rechazada por el administrador, con el motivo | No |
+| Llegó después de procesar | Enviada | Llegó después de procesar | No |
+| La persona no aceptó | No aceptó | No aceptó | No (sirve para la tasa de respuesta) |
+| La persona dejó a la mitad | Abandonada en el paso N | Abandonada | No |
+
+En esta versión, el teléfono muestra sólo lo que sabe al enviar. Las decisiones del administrador se ven en el panel.
 
 ## 6. Fuentes
 
