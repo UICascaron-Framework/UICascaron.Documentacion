@@ -182,6 +182,8 @@ El PO preguntó por qué no se cerró la historia al redactar la idea inicial, c
 
 **Qué se corrige para adelante (propuesta):** que la revisión del pedido inicial en IA.CDD incluya una prueba de historia cerrada. La prueba consiste en contar el ciclo completo del objeto principal (abrir, usar, cerrar, procesar), con sus personas, y ver que cada paso tenga dueño y regla. Además, cada regla lleva el caso que la justifica, y cada excepción, la persona que la decide. La fila para proponerlo a CDD se abre cuando el PO apruebe este documento.
 
+Las preguntas que un agente tendría que hacerse para tejer una idea así, escritas en general para usarlas en otros contextos, están en el [anexo de preguntas](Anexo-Preguntas-Para-Tejer-Una-Idea.md).
+
 ## 5. Las preguntas de la maqueta, una por una
 
 Estado de cada pregunta. Las que dicen «pendiente» se tratan con el PO de a una.
