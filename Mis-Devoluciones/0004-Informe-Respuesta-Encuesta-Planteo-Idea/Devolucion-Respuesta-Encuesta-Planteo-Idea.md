@@ -213,7 +213,7 @@ Estado de cada pregunta. Las que dicen «pendiente» se tratan con el PO de a un
 | 8 | En el resumen, ¿se corrige dato por dato o se vuelve al paso? | Pendiente | |
 | 9 | ¿La versión del cuestionario se ve durante los pasos o sólo al guardar? | Pendiente | |
 | 10 | ¿Qué preguntas van en cada uno de los tres pasos? | **Decidida por el PO** (20/12, de 10:24 a 10:38) | La persona, el viaje habitual y cómo viaja, con el contacto opcional al final. Ver abajo. |
-| 11 | ¿Cuál es el texto de la pregunta filtro del inicio? | Pendiente | |
+| 11 | ¿Cuál es el texto de la pregunta filtro del inicio? | **Decidida por el PO** (20/12, 10:43) | «Buen día. Antes de empezar: ¿ya le hicieron esta encuesta sobre cómo viaja en la ciudad?», antes del consentimiento. Ver abajo. |
 | P | Proceso: si la mesa encuentra sólo un parche chico, ¿puede aprobar con el parche aplicado sin volver a mostrarlo? | Pendiente | |
 
 ### Pregunta 3, decidida por el PO
@@ -310,9 +310,27 @@ El PO las cerró el domingo 20/12/2026, de 10:24 a 10:38, contando la encuesta e
 - la frecuencia obligatoria, que pasa a ser opcional por encuesta;
 - la edad como número con un rango «de 16 a 110 años». Para la idea V2, la propuesta es que el 16 quede como edad mínima para participar y que salga el 110. El PO: «te toco dracula, y tenes que incluirlo».
 
+### Pregunta 11, decidida por el PO
+
+El PO la aprobó el domingo 20/12/2026 a las 10:43: «sí, va».
+
+**Para qué sirve.** Es la pregunta filtro que el PO decidió el 9/12: que no se cuente dos veces a la misma persona. Puede pasar que ayer otro encuestador la haya parado en otra esquina. Como la pregunta va primero, el encuestador se entera enseguida y nadie pierde tiempo. Va antes del consentimiento porque todavía no pide ningún dato personal.
+
+**El texto:** «Buen día. Antes de empezar: ¿ya le hicieron esta encuesta sobre cómo viaja en la ciudad?». Usa «usted», como en el «¡señor! o ¡señorita!» del PO.
+
+**Las respuestas:**
+- **Sí:** «Gracias, su respuesta ya está contada». La encuesta termina y queda registrada como «ya había respondido», sin ningún dato. Igual que «no aceptó», sirve para la tasa de respuesta.
+- **No:** sigue con el consentimiento.
+- **No me acuerdo:** sigue igual. Si resulta repetida, el control de repetidos la marca después por el teléfono o el email, y el administrador decide cuál cuenta (pregunta 3).
+
+**El texto lo puede ajustar el administrador** en cada encuesta, por ejemplo para nombrar la ciudad o el período.
+
+En la tabla de la pregunta 3 se suma una situación: «Ya había respondido», con el mismo nombre en el teléfono y en el panel. No cuenta, pero sirve para la tasa de respuesta.
+
 ## 6. Fuentes
 
 **Palabra del PO**
+- Domingo 20/12/2026, 10:43, en la consola de Mi-Claudia (mensaje `948417f9`), sobre la propuesta de la pregunta 11: «sí, va, seguí con la 5».
 - Domingo 20/12/2026, 10:38, en la consola de Mi-Claudia (mensaje `d866441f`): «sí, van las tres, seguí con la 11».
 - Domingo 20/12/2026, 10:31, en la consola de Mi-Claudia (mensaje `e25d42db`): «me gusto, el encuestador para una persona en la calle!, poco tiempo , poca paciencia - el encuestado dara datos generales, no te va rendir cuentas que hizo cada dia, te dice, viajo al trabajo de luis pasteur 128 a almafuerte 1033 todos los dias . es obvio que lo hace 5 dia a la semana - a no ser que diga. Voy a ese lugar de trabajo dos dias a las semanas porque doy clases de Programación. […] nacio en 1983 - ya esta, que el sistema despues calcule la edad. nombre, telefono y email - y luego, señor! o señorita! - en que va al trabajo? te dice, mayor mente en bicicleta y a veces en auto. y termina la encuesta. […] tenemos la edad , es super importante de lo social. tenemos la ruta y la zona en que se mueve. la encuesta no quiere la frecuencia de uso del transporte, la puede requerir, si es así, tendria que tener por cada medio una valoración de frecuencia, si es poco, mucho, casual. es breve , rapido y no hay mas - puede pedir algo mas, podría pedir una foto, no se de que pero puede pedir, - podria ser del transporte para el caso si fuera un transporte no convesional».
 - Domingo 20/12/2026, 10:24, en la consola de Mi-Claudia (mensaje `d1ca483f`): «la edad sale de la fecha de nacimiento - es de muy mal gusto para una mujer preguntarle la edad».
