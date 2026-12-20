@@ -206,14 +206,14 @@ Estado de cada pregunta. Las que dicen «pendiente» se tratan con el PO de a un
 | 1 | Cambio de versión del cuestionario con una encuesta empezada: ¿se muestra o se saca? | Respondida por la historia | No hay cambio de cuestionario en medio de una encuesta (§3.1). Una corrección que llega con una encuesta a medio hacer se aplica a la siguiente. La maqueta no necesita una pantalla de «versión nueva» en medio del recorrido. Sí necesita, por el cierre (§3.3), el aviso «El período terminó: lo que tomes queda para que el administrador decida» y la pantalla «La encuesta cerró: sólo enviar». |
 | 2 | Consentimiento: ¿cubre también la participación? ¿Se registra el rechazo o el abandono a mitad? | **Decidida por el PO** (20/12, 00:24): va la propuesta | El consentimiento tiene dos partes: participar, obligatoria para empezar, y los datos personales, opcionales (teléfono, nombre y DNI, decisión del 9/12). Si la persona no acepta, se registra sólo eso, con encuestador, fecha y hora, sin ningún dato suyo: sirve para la tasa de respuesta. Si abandona, se registra «abandonada en el paso N», sin las respuestas, y no entra en la estadística. |
 | 3 | Nombres: «fuera de rango» para un dato inválido y «fuera de regla» sólo para lo que llega con el período cerrado; botón «Por enviar: 3» | **Decidida por el PO** (20/12, de 10:02 a 10:19) | Un nombre por situación, la sincronización que sube y baja con su comprobante, el dato no válido marcado en su control y la configuración en dos capas. Ver abajo. |
-| 4 | Qué mide el cuestionario: hábitos de movilidad o viajes con origen y destino | Pendiente | |
+| 4 | Qué mide el cuestionario: hábitos de movilidad o viajes con origen y destino | **Decidida por el PO** (20/12, de 10:24 a 10:38) | Hábitos, con el viaje habitual de dónde a dónde. Ver abajo. |
 | 5 | Tema oscuro, o sólo claro por ahora | Pendiente, encaminada por la 3 | El tema pasa a ser un ajuste del usuario que el administrador puede fijar (configuración en dos capas, pregunta 3). Falta decidir si el tema oscuro entra en esta versión. |
 | 6 | Después del desbloqueo, ¿vuelve a donde estaba o al inicio? | Pendiente | |
 | 7 | ¿Cómo le llega la clave provisoria al encuestador nuevo? | Pendiente | |
 | 8 | En el resumen, ¿se corrige dato por dato o se vuelve al paso? | Pendiente | |
 | 9 | ¿La versión del cuestionario se ve durante los pasos o sólo al guardar? | Pendiente | |
-| 10 | ¿Qué preguntas van en cada uno de los tres pasos? | Pendiente | |
-| 11 | ¿Cuál es el texto de la pregunta filtro del inicio? | Pendiente | |
+| 10 | ¿Qué preguntas van en cada uno de los tres pasos? | **Decidida por el PO** (20/12, de 10:24 a 10:38) | La persona, el viaje habitual y cómo viaja, con el contacto opcional al final. Ver abajo. |
+| 11 | ¿Cuál es el texto de la pregunta filtro del inicio? | **Decidida por el PO** (20/12, 10:43) | «Buen día. Antes de empezar: ¿ya le hicieron esta encuesta sobre cómo viaja en la ciudad?», antes del consentimiento. Ver abajo. |
 | P | Proceso: si la mesa encuentra sólo un parche chico, ¿puede aprobar con el parche aplicado sin volver a mostrarlo? | Pendiente | |
 
 ### Pregunta 3, decidida por el PO
@@ -278,9 +278,62 @@ En esta versión, el teléfono muestra lo que sabe al sincronizar. Las decisione
   - los ajustes protegidos de ODK Collect.
 - **Es una capacidad del framework,** no sólo de Trayecto.
 
+### Preguntas 4 y 10, decididas por el PO
+
+El PO las cerró el domingo 20/12/2026, de 10:24 a 10:38, contando la encuesta en la calle: «el encuestador para una persona en la calle!, poco tiempo , poca paciencia - el encuestado dara datos generales, no te va rendir cuentas que hizo cada dia». Al final dijo «es breve , rapido y no hay mas».
+
+**Qué mide.** Hábitos de movilidad, no el diario de todos los viajes del día anterior. Ese diario es lo que usan las encuestas de origen y destino que se hacen en la casa, y en la calle no da el tiempo. El origen y el destino entran con el viaje habitual.
+
+**El cuestionario, en el orden en que pasa en la calle:**
+
+0. **Antes de empezar:** la pregunta filtro (pregunta 11) y el consentimiento en dos partes (pregunta 2).
+1. **La persona:** el año de nacimiento («nacio en 1983 - ya esta, que el sistema despues calcule la edad»). Se valida sólo que el año exista y que la persona tenga la edad mínima para participar.
+2. **El viaje habitual:**
+   - de dónde a dónde, con calle y número, por ejemplo «de Luis Pasteur 128 a Almafuerte 1033»;
+   - para qué: trabajo, estudio u otro. Para quien no trabaja, por ejemplo un jubilado o un estudiante, la pregunta es «¿cuál es el viaje que más hace?»;
+   - cuántos días por semana, con un atajo para «todos los días», que son 5. Si es menos, se pone el número, como en «dos días a la semana, porque doy clases».
+3. **Cómo viaja:**
+   - los medios, el principal primero, por ejemplo «mayormente en bicicleta y a veces en auto»;
+   - la frecuencia de cada medio (mucho, poco o casual), sólo si la encuesta la pide. Por defecto no se pide;
+   - una foto, sólo si la encuesta la pide, por ejemplo de un transporte no convencional.
+4. **Contacto, opcional:** nombre, teléfono y email. Va al final a propósito: si la persona se cansa y se va, lo principal ya está.
+
+**Lo que calcula el sistema después:** la edad, a partir del año de nacimiento; la distancia y la ruta entre las dos direcciones, y la zona en que se mueve la persona. El PO: «tenemos la edad , es super importante de lo social. tenemos la ruta y la zona en que se mueve».
+
+**Los datos personales.**
+- **Entra el email y sale el DNI.** Cambia la decisión del 9/12, que era teléfono, nombre y DNI, sin email.
+- **La dirección exacta también identifica a la persona** y dice dónde vive. Si la persona no acepta dar datos personales, el viaje se anota sólo con calle y altura, por ejemplo «Luis Pasteur al 100». Alcanza para la zona y la distancia.
+- **El control de repetidos** usa el teléfono o el email de quien los da (pregunta 3, «Posible repetida»).
+
+**Lo que sale respecto de la idea V1:**
+- las preguntas de distancia por día y de tiempo de viaje, porque el sistema las calcula o no hacen falta;
+- la frecuencia obligatoria, que pasa a ser opcional por encuesta;
+- la edad como número con un rango «de 16 a 110 años». Para la idea V2, la propuesta es que el 16 quede como edad mínima para participar y que salga el 110. El PO: «te toco dracula, y tenes que incluirlo».
+
+### Pregunta 11, decidida por el PO
+
+El PO la aprobó el domingo 20/12/2026 a las 10:43: «sí, va».
+
+**Para qué sirve.** Es la pregunta filtro que el PO decidió el 9/12: que no se cuente dos veces a la misma persona. Puede pasar que ayer otro encuestador la haya parado en otra esquina. Como la pregunta va primero, el encuestador se entera enseguida y nadie pierde tiempo. Va antes del consentimiento porque todavía no pide ningún dato personal.
+
+**El texto:** «Buen día. Antes de empezar: ¿ya le hicieron esta encuesta sobre cómo viaja en la ciudad?». Usa «usted», como en el «¡señor! o ¡señorita!» del PO.
+
+**Las respuestas:**
+- **Sí:** «Gracias, su respuesta ya está contada». La encuesta termina y queda registrada como «ya había respondido», sin ningún dato. Igual que «no aceptó», sirve para la tasa de respuesta.
+- **No:** sigue con el consentimiento.
+- **No me acuerdo:** sigue igual. Si resulta repetida, el control de repetidos la marca después por el teléfono o el email, y el administrador decide cuál cuenta (pregunta 3).
+
+**El texto lo puede ajustar el administrador** en cada encuesta, por ejemplo para nombrar la ciudad o el período.
+
+En la tabla de la pregunta 3 se suma una situación: «Ya había respondido», con el mismo nombre en el teléfono y en el panel. No cuenta, pero sirve para la tasa de respuesta.
+
 ## 6. Fuentes
 
 **Palabra del PO**
+- Domingo 20/12/2026, 10:43, en la consola de Mi-Claudia (mensaje `948417f9`), sobre la propuesta de la pregunta 11: «sí, va, seguí con la 5».
+- Domingo 20/12/2026, 10:38, en la consola de Mi-Claudia (mensaje `d866441f`): «sí, van las tres, seguí con la 11».
+- Domingo 20/12/2026, 10:31, en la consola de Mi-Claudia (mensaje `e25d42db`): «me gusto, el encuestador para una persona en la calle!, poco tiempo , poca paciencia - el encuestado dara datos generales, no te va rendir cuentas que hizo cada dia, te dice, viajo al trabajo de luis pasteur 128 a almafuerte 1033 todos los dias . es obvio que lo hace 5 dia a la semana - a no ser que diga. Voy a ese lugar de trabajo dos dias a las semanas porque doy clases de Programación. […] nacio en 1983 - ya esta, que el sistema despues calcule la edad. nombre, telefono y email - y luego, señor! o señorita! - en que va al trabajo? te dice, mayor mente en bicicleta y a veces en auto. y termina la encuesta. […] tenemos la edad , es super importante de lo social. tenemos la ruta y la zona en que se mueve. la encuesta no quiere la frecuencia de uso del transporte, la puede requerir, si es así, tendria que tener por cada medio una valoración de frecuencia, si es poco, mucho, casual. es breve , rapido y no hay mas - puede pedir algo mas, podría pedir una foto, no se de que pero puede pedir, - podria ser del transporte para el caso si fuera un transporte no convesional».
+- Domingo 20/12/2026, 10:24, en la consola de Mi-Claudia (mensaje `d1ca483f`): «la edad sale de la fecha de nacimiento - es de muy mal gusto para una mujer preguntarle la edad».
 - Domingo 20/12/2026, 10:19, en la consola de Mi-Claudia (mensaje `7eb392a8`): «sí, va así, armá el caso de la investigación».
 - Domingo 20/12/2026, 10:18, en la consola de Mi-Claudia (mensaje `1983c8ac`): «y que es mejor una cola o una tabla local que luego vuelca los datos o envia los datos, tipo bandeja ? - como eso se hace con sqlite».
 - Domingo 20/12/2026, 10:14, en la consola de Mi-Claudia (mensaje `fba3d722`): «se entiende el punto, pero con la edad? se calcula con la fecha - te toco dracula, y tenes que incluirlo, sino me demanda por discriminación , mientras tenga un dni que acredite su identidad, estamos bien - el tema es que no meta una fecha negativa, o no valida - che bueno, - sicronización es un tema - habria que investigar que se hace en este tipo de aplicaciones […] pero deberia poder autosincronizarse, al menos e deberia poder configurar en la app, para el caso de que la red este disponible , y tenga conflictos - es mas te voy a proponer algo? - me gustaria tener una configuración que se pueda sincronizar desde el panel de control por el admin - y  otra configuración propia del usuario - y esa configuración del admin, deberia darte la posibildiad de bloquear esa configuración del usuario. […] porque por ejemplo los routers hogareños de las empresas de internet la configuración se hace remota».
