@@ -81,8 +81,21 @@ Hay dos casos reales, y el sistema tiene que servir para los dos:
 
 | N.º | Pregunta | Propuesta de Mi-Claudia | Estado |
 |---|---|---|---|
-| H-1 | ¿Se puede sumar o sacar un encuestador con la encuesta en curso? | Sí, las dos cosas. Al sacarlo, lo que ya tomó cuenta según la regla del período y lo pendiente se puede seguir enviando, pero no puede tomar encuestas nuevas. El teléfono se entera en la próxima sincronización. | Pendiente |
-| H-2 | ¿Quién asigna: el administrador que arma la plantilla o coordinación, que abre la encuesta? | Quien abre la encuesta asigna a sus encuestadores. En la PoC los dos roles están en el mismo panel. | Pendiente |
+| H-1 | ¿Se puede sumar o sacar un encuestador con la encuesta en curso? | Sí, las dos cosas. Al sacarlo, lo que ya tomó cuenta según la regla del período y lo pendiente se puede seguir enviando, pero no puede tomar encuestas nuevas. El teléfono se entera en la próxima sincronización. | **Decidida por el PO** (19/12, 23:21): va la propuesta |
+| H-2 | ¿Quién maneja el panel: un administrador que arma la plantilla y otro rol, coordinación, que abre la encuesta? | En la PoC hay un solo rol, el administrador, que hace todo desde el panel: la plantilla, la encuesta, la asignación, el seguimiento, el rechazo de entregas y la publicación. Separar roles queda para una versión siguiente. | Pendiente |
+| H-3 | ¿Qué pasa si un encuestador hizo mal el procedimiento? | Ver abajo. | **Decidida por el PO** (19/12, 23:21); el detalle, a confirmar |
+
+**H-3: ver y rechazar las entregas de un encuestador.**
+
+**Decisión del PO:** el administrador ve las entregas de cada encuestador y las puede rechazar, todo desde el panel. El caso típico es un encuestador que hizo mal el procedimiento.
+
+**Propuesta de Mi-Claudia para el detalle:**
+- **Ver:** el seguimiento se puede filtrar por encuestador. Muestra cuántas entregas tiene, de qué días y en qué estado está cada una.
+- **Rechazar:** se puede rechazar una entrega suelta o todas las de un encuestador entre dos fechas. El administrador escribe el motivo.
+- **Qué pasa con lo rechazado:** no se borra. Queda marcado «rechazada por coordinación», con el motivo y quién lo hizo. No entra en los cálculos, igual que lo que queda fuera de período, pero se ve en la auditoría y puede figurar en el informe.
+- **Se puede deshacer:** si fue un error, el administrador la vuelve a aceptar.
+- **Lo ya publicado no cambia:** un corte publicado queda como salió. El rechazo cuenta desde el corte siguiente, y ese corte dice cuántas entregas se rechazaron.
+- **Nombre:** hoy la maqueta llama «Rechazada» a lo que rechaza el servidor. Con esto hay dos rechazos distintos, y se nombran en la pregunta 3 de §5.
 
 ### 3.3 Las dos variantes del cierre
 
@@ -177,6 +190,7 @@ Estado de cada pregunta. Las que dicen «pendiente» se tratan con el PO de a un
 ## 6. Fuentes
 
 **Palabra del PO**
+- Sábado 19/12/2026, 23:21, en la consola de Mi-Claudia (mensaje `57f87821`): «sí, va tu propuesta, sabes lo que el administrador pueda ver las entregas por usuario y las pueda rechazar - que pasa un encuetador resultó que hizo mal el procedimiento , todo desde el adminsitador? seguí con la H-2».
 - Sábado 19/12/2026, 22:19, en la consola de Mi-Claudia (mensaje `a1495f9e`): «hay panel de control, se da de alta por un admin usuarios que son encuestadores, se da de alta una encuesta , tiene un periodo de vigencia, y dudrante ese periodo de vigencia los encuestadores trabajan con el formulario que se descargan - pero ahi la historia, en el panel de control se tiene que dar de alta a los usuarios y el formulario. y surjen preguntas - esos usuarios se dan de alta por cada formulario?- yo diria que sí, porque por ejemplo el senso nacional, los encuestadores son vigentes durante el periodo de la encuesta. ahora me decis que no, porque puede ser una empresa de opinion publica - bueno te tomo ese concepto .- y se dan de alta los usuarios, y cuando se da alta el formulario se asignan los usuarios que se encuentren cargados en la plantilla».
 - Sábado 19/12/2026, 22:02, en la consola de Mi-Claudia (mensaje `60fc9650`): «abris la encuesta - los encuestadores salen a encuestar y luego en algun momento se cierra el periodo de la encuesta - los formularios que se bajan con la app, son durante el periodo de la encuesta , desde que inicia hasta que cierra, - que pasa?, el encuestador toma las encuestas mientras el formulario este activo, y sin conexión, toma hasta que el formulario diga se termino el periodo, es una posibilidad - la otra es que el encuestador tome y tome indefenidamente y cuando sincronice mande todo - o con internet siga mandando aunque cerro manualmente el periodo de la encuesta - es decir con cierre manual - ahora cuando se procese la encuesta, los datos validos son durante el periodo activo del proceso del encuestado - los datos quedan como fuera del periodo y no se incluyen pueden ser parte del informe».
 - Miércoles 9/12/2026, 15:15, ronda 07 (mensaje `99850d92`): «la idea es cuando se inicia la encuesta en un periodo , ese periodo es el activo durante el ciclo de encuesta que se defina , si un encuetador se va al amazonas, y vuelve dieza años despues, los datos encuestados serán rechazados porque el periodo encuestado se cerro , mientras este en el peroido valido al que corresponde el fomulario va a ser aceptada la sincronización - de ultima se aceptan los datos para tener auditoria luego, pero no forman parte de los calculos estadisticos- esto deberia estar en el documento de idea inicial para que sea reutilizado por otros».
