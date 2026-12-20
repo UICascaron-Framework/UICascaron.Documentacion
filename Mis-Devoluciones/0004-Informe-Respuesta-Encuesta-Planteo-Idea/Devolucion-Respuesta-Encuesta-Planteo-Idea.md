@@ -209,7 +209,7 @@ Estado de cada pregunta. Las que dicen «pendiente» se tratan con el PO de a un
 | 4 | Qué mide el cuestionario: hábitos de movilidad o viajes con origen y destino | **Decidida por el PO** (20/12, de 10:24 a 10:38) | Hábitos, con el viaje habitual de dónde a dónde. Ver abajo. |
 | 5 | Tema oscuro, o sólo claro por ahora | **Decidida por el PO** (20/12, 10:58) | El tema es un ajuste del usuario, por accesibilidad. El administrador elige el tema base con el que arrancan todas, pero no lo puede fijar. El oscuro entra en esta versión. Ver abajo. |
 | 6 | Después del desbloqueo, ¿vuelve a donde estaba o al inicio? | **Decidida por el PO** (20/12, 10:58) | Vuelve a donde estaba, con todo lo cargado. El borrador se guarda con cada dato. Ver abajo. |
-| 7 | ¿Cómo le llega la clave provisoria al encuestador nuevo? | Pendiente | |
+| 7 | ¿Cómo le llega la clave provisoria al encuestador nuevo? | **Decidida por el PO** (20/12, de 11:06 a 11:13) | No hay clave provisoria. Hay dos formas de entrar la primera vez, y el administrador habilita una o las dos: el código de alta de un solo uso con su QR, o la cuenta del teléfono propio. Si alguien pierde el acceso, el administrador le resetea la cuenta. Ver abajo. |
 | 8 | En el resumen, ¿se corrige dato por dato o se vuelve al paso? | Pendiente | |
 | 9 | ¿La versión del cuestionario se ve durante los pasos o sólo al guardar? | **Decidida por el PO** (20/12, 10:58) | Siempre, en un pie chico de cada pantalla, para que salga en las capturas. Ver abajo. |
 | 10 | ¿Qué preguntas van en cada uno de los tres pasos? | **Decidida por el PO** (20/12, de 10:24 a 10:38) | La persona, el viaje habitual y cómo viaja, con el contacto opcional al final. Ver abajo. |
@@ -348,9 +348,45 @@ El PO las contestó el domingo 20/12/2026 a las 10:51, y a las 10:58 aceptó los
 - **Un pie chico en cada pantalla de la encuesta,** por ejemplo «Formulario v3 · a1b2c3 · App 1.2.0». El PO: «con un identificador de alguna clase se deberia ver, principalmente para cuando unn usuario haga capturas de apntallas reportando problemas».
 - **El detalle completo,** en Diagnóstico.
 
+### Pregunta 7, decidida por el PO
+
+El PO la cerró el domingo 20/12/2026, de 11:06 a 11:13: «me gusto lo del codigo de solo uso, me gusto lo del qr», «me gustaria tener las dos opciones y que sean configurables desde el panel del administrador» y, sobre la propuesta de Mi-Claudia, «si».
+
+**No hay clave provisoria.** Hay dos formas de entrar la primera vez, y el administrador habilita una o las dos desde el panel.
+
+**A. El código de alta de un solo uso, con su QR.**
+- **Cómo se entrega:** el administrador genera el código en el panel y lo entrega como le convenga: en mano, por email o por carta certificada a quien está en otro lugar. La persona escanea el QR con la app y entra la primera vez. Para quien no puede escanearlo, el código también va en letras y números. El PO lo compara con WhatsApp, que hace algo parecido al revés: la app ya ingresada lee el QR que muestra el navegador.
+- **Sirve una sola vez.** Al entrar, el encuestador elige su propia clave, que el administrador nunca conoce.
+- **El vencimiento es configurable,** con un valor por defecto. El PO: «pones default, y luego el administrador sabrá si la carta va a los elfos de papa noel».
+- **Si se pierde o vence,** el administrador genera otro y el anterior deja de servir.
+- **Es lo más práctico con teléfonos de la empresa,** como en RelevamientoVial, donde el teléfono le puede tocar a cualquiera.
+
+**B. La cuenta del teléfono propio.**
+- **Para cuando la encuesta se hace con el teléfono del encuestador.** El PO pone el ejemplo de un organismo que exija que sus encuestadores usen el teléfono personal, como podría ser el INDEC.
+- **Cómo entra:** el administrador carga el email del encuestador en la plantilla. El encuestador toca «Entrar con la cuenta del teléfono» y elige esa cuenta, que es el manejador de cuentas del sistema. Si el email coincide, entra sin ninguna clave.
+- **Cuándo no sirve:** si su email no es una cuenta que el teléfono maneje, o si el teléfono es compartido. En esos casos va la A.
+
+**Cada organización elige.** No todas trabajan igual, y por eso el administrador elige qué formas habilita.
+
+**Si alguien pierde el acceso o se olvida la clave.**
+- El sistema no manda correos ni SMS. El encuestador se comunica personalmente con el administrador, y el administrador le resetea la cuenta desde el panel. El PO: «propongo que el admin pueda resetear la cuenta , que el usuario se comunique personalmente con el admin y este le resetea la cuenta».
+- **Detalles de Mi-Claudia, presentados al PO a las 11:1x:**
+  - resetear genera un código de alta nuevo, como en la A, y deja sin efecto la clave y las sesiones anteriores;
+  - si el teléfono tenía encuestas sin enviar, salen cuando el encuestador vuelve a entrar en ese mismo teléfono, así que nada de lo relevado se pierde por un reseteo;
+  - con la B no hay clave que resetear: si cambia de teléfono, entra con su cuenta en el nuevo, y el administrador puede revocar el anterior.
+
+**En el panel,** para cada encuestador se ve con qué forma entró, cuándo y desde qué equipo, y se puede revocar.
+
+**Lo que implica para el framework:**
+- La B figura en UICascaron como idea, sin construir: es la pieza C del `UICascaron/Decisiones/ADR-0002-Autenticacion-Por-Piezas.md` (Credential Manager en Android y AuthenticationServices en iOS). En iOS todavía no se puede probar.
+- Hoy las piezas de ingreso se eligen al compilar la app. Para que el administrador las habilite desde el panel, la app tiene que traer las dos y la configuración en dos capas decide cuál se ofrece.
+- Se suma a la investigación de sincronización y configuración (fila #750).
+
 ## 6. Fuentes
 
 **Palabra del PO**
+- Domingo 20/12/2026, 11:13, en la consola de Mi-Claudia (mensaje `c891035a`): «si, pone un tiempo de vencimiento configurable - pones default, y luego el administrador sabrá si la carta va a los elfos de papa noel. no se. la opción b, seria para el caso de que la encuesta se haga con el telefono del encuestador hay que considerar la experiencia de usuario en que necesite que le reseteen la clave o quiera recuperar la clave - como no tenemos posibilidad de enviar correo, o mandar sms, propongo que el admin pueda resetear la cuenta , que el usuario se comunique personalmente con el admin y este le resetea la cuenta creo que la aplicación de trazas viales , como es el telefono de la empresa puede que el mecanismo del qr sea lo mas practico,  ahora la encuesta, podría ser, no quiere decir que sea para todas las organizaciones - por ejemplo el indec, tal vez ellos, exijan que sus encuestadores usen los moviles personales, el email seria lo mas practico».
+- Domingo 20/12/2026, 11:06, en la consola de Mi-Claudia (mensaje `3a48928b`): «me gusto lo del codigo de solo uso, me gusto lo del qr, -ahi el adminitrador manda el email con el qr, o manda una carta certificada con el qr a la persona en otro lugar, esta abra y con el qr entra la primera vez - me gusto lo del qr porque whatasapp hace algo parecido, es al reves, porque apuntas con la app ya logueada, y el navegador te muestra el qr y cuando la app lo lee te autoriza a loguearse en el navegador del escritorio - tu propuesta me gusto - y  te digo - y que pasa si el administadores registran a los encuestadores , tiene su correo, cada administrador tiene su telefono, y ese telefono se puede loguearse con la cuenta de su correo, usando el manejador de cuentas del sistema nativo del telefono - me gustaria tener las dos opciones y que sean configurables desde el panel del administrador».
 - Domingo 20/12/2026, 10:58, en la consola de Mi-Claudia (mensaje `8f894d9e`), sobre los detalles de las preguntas 5, 6 y 9: «sí, van así, seguí con la 7».
 - Domingo 20/12/2026, 10:51, en la consola de Mi-Claudia (mensaje `f38e969a`): «sobre  5. el tema oscuro, configurable, podría ser una configuración para el usuario - tal vez el usuario tenga problemas visuales y le vaya mejor el tema oscuro, o a la inversa. Eso al admin no le importa,  Pero estaria bien que el admin configure un tema base para que todas las aplicaciones inicien con esa configuración, luego el usuario personaliza para su configuracion personal - sobre la 6. que buena pregunta esa. imaginate que el tipo estaba relevando o encuetando en este caso - con su formulario, y se puso hablar de la vida, el movil se bloqueo, la aplicación se bloqueo, terminan de hablar de la vida y siguen para cerrar la encuesta, - al desbloquear perdieron el formulario - este es chiquito pero podría ser uno mas extenso. l - sobre la 7. a version del formulario, con un identificador de alguna clase se deberia ver , principalmente para cuando unn usuario haga capturas de apntallas reportando problemas». La que llamó «7» es la pregunta 9.
 - Domingo 20/12/2026, 10:43, en la consola de Mi-Claudia (mensaje `948417f9`), sobre la propuesta de la pregunta 11: «sí, va, seguí con la 5».
