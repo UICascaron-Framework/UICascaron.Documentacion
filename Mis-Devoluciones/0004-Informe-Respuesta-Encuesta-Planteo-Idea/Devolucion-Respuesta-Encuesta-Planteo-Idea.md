@@ -1,6 +1,7 @@
 # Devolución: la historia de la encuesta y las preguntas de la maqueta de Trayecto
 
 > Borrador de Mi-Claudia con el PO, sábado 19/12/2026, a partir de las 22:05. Está para UICascaron.
+> **Cerrada el domingo 20/12/2026 a las 11:49:** el PO decidió todas las preguntas de §5.
 > Responde las preguntas que la mesa de experiencia de usuario dejó sobre la maqueta de Trayecto (fila #735). Antes de responderlas, cierra la historia de la encuesta, que el pedido inicial dejó abierta.
 > Se lee solo, sin otros documentos. Las fuentes están al final.
 
@@ -214,7 +215,7 @@ Estado de cada pregunta. Las que dicen «pendiente» se tratan con el PO de a un
 | 9 | ¿La versión del cuestionario se ve durante los pasos o sólo al guardar? | **Decidida por el PO** (20/12, 10:58) | Siempre, en un pie chico de cada pantalla, para que salga en las capturas. Ver abajo. |
 | 10 | ¿Qué preguntas van en cada uno de los tres pasos? | **Decidida por el PO** (20/12, de 10:24 a 10:38) | La persona, el viaje habitual y cómo viaja, con el contacto opcional al final. Ver abajo. |
 | 11 | ¿Cuál es el texto de la pregunta filtro del inicio? | **Decidida por el PO** (20/12, 10:43) | «Buen día. Antes de empezar: ¿ya le hicieron esta encuesta sobre cómo viaja en la ciudad?», antes del consentimiento. Ver abajo. |
-| P | Proceso: si la mesa encuentra sólo un parche chico, ¿puede aprobar con el parche aplicado sin volver a mostrarlo? | Pendiente | |
+| P | Proceso: si la mesa encuentra sólo un parche chico, ¿puede aprobar con el parche aplicado sin volver a mostrarlo? | **Decidida por el PO** (20/12, 11:49) | Sí, si el parche no toca nada de lo que decidió el PO. Queda en el acta de la firma con el antes y el después, y le llega al PO como aviso de regla 9. Si toca algo que decidió el PO, vuelve a él. Ver abajo. |
 
 ### Pregunta 3, decidida por el PO
 
@@ -398,9 +399,23 @@ El PO la decidió el domingo 20/12/2026, de 11:38 a 11:41.
 - **Si la anula porque algo estaba mal cargado,** la app puede abrir la nueva con los datos de la anulada ya cargados, para no empezar de cero.
 - **El sistema no controla si la persona sigue presente: no tiene cómo saberlo.** Mi-Claudia había propuesto permitir la nueva sólo con la persona presente, y el PO lo corrigió: «eso de la persona presente no lo sabes!, por eso cuando se reclutan a los encuestadores tomas personal calificado y con responsabilidades, no tenes un sensor de presencia». La responsabilidad es del encuestador. El sistema deja la traza (quién anuló, cuándo, con qué motivo y qué la reemplazó) para que el administrador la pueda revisar.
 
+### Pregunta P, decidida por el PO
+
+El PO la aprobó el domingo 20/12/2026 a las 11:49: «sí, va».
+
+**De qué se trata.** El PO delegó la firma de la maqueta en la mesa de experiencia de usuario de campo. Si la mesa encuentra sólo un detalle chico, como un texto cortado o un color con poco contraste, se pregunta si puede corregirlo y aprobar sin otra vuelta.
+
+**La regla:**
+- **La mesa puede corregir y aprobar** si el parche no toca nada de lo que decidió el PO: la historia, las reglas, los nombres de la pregunta 3, los textos de la 11 y lo demás de esta devolución.
+- **El parche queda en el acta de la firma,** con el antes y el después, y le llega al PO como aviso de regla 9. Si no le gusta, lo revierte.
+- **Si toca algo que decidió el PO, vuelve a él,** aunque sea chico.
+
+**Por qué.** Otra vuelta completa por un botón con poco contraste demora un día sin cambiar nada de lo decidido. Pero un «parche chico» que cambie un texto decidido por el PO no puede pasar sin él.
+
 ## 6. Fuentes
 
 **Palabra del PO**
+- Domingo 20/12/2026, 11:49, en la consola de Mi-Claudia (mensaje `332a9d34`), sobre la propuesta de la pregunta P: «sí, va, seguí con las de RelevamientoVial».
 - Domingo 20/12/2026, 11:42, en la consola de Mi-Claudia (mensaje `9825b5ca`): «no se puede porque podría anular - podría ser porque el usaurio al final le dice que ya fue encuestado por otro encuestador despues de crar la encuesta, ese es el caso que se meocurre ahora».
 - Domingo 20/12/2026, 11:41, en la consola de Mi-Claudia (mensaje `1dc0351e`): «desde el resumen, o se vuelve para atras a la pagina donde esta ese dato - si esalgo georefernecial con mapas , volverlo a programar en el resumen es complejo. - eso de la persona presente no lo sabes!, por eso cuando se reclutan a los encuestadores tomas personal calificado y con responsabilidades, no tenes un sensor de presencia».
 - Domingo 20/12/2026, 11:38, en la consola de Mi-Claudia (mensaje `506e28d4`): «lo de una vez guadarada no se edita esta muy bien - puede ser un acta de infracción, lo que podría hacer el encuestador es anularla y crear una nueva - como se hacen con las multas, una vez llenado el formulario, si esta mal se anula - pasaba lo mismo con los factureros a papel - lo de poder editar mientras no se confirmo el formulario del encuestado seria lo ideal , en especial luego haces un resumen de los datos y el encuestado sugiere una corrección, no le vas a hacer cargar todo de vuelta?».
