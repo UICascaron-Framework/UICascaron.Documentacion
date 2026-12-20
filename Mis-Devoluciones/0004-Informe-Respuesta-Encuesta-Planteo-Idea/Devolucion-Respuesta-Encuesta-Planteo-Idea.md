@@ -34,11 +34,13 @@ Varias de esas preguntas nacen de un mismo hueco: nunca se escribió la historia
 |---|---|
 | **Encuesta** | Un relevamiento con su formulario, su período de vigencia y sus encuestadores asignados. Por ejemplo, «movilidad de marzo». |
 | **Formulario** o **cuestionario** | Las preguntas que el encuestador le hace a la persona, en pasos. La app lo baja del servidor. |
+| **Administrador** | El único usuario del panel de control. Hace todo lo de la encuesta: plantilla, alta, asignación, seguimiento, rechazo de entregas y publicación. |
+| **Encuestador** | Usa sólo la app. No accede a ninguna función del administrador. |
 | **Plantilla** | Los encuestadores dados de alta en el panel de control. Existen aunque no haya ninguna encuesta abierta. |
 | **Asignación** | El vínculo entre un encuestador de la plantilla y una encuesta. Habilita al encuestador a trabajar en esa encuesta mientras dura su período. |
 | **Edición** | Cada versión del cuestionario. Una edición ya lanzada admite sólo correcciones que no cambian el sentido de las preguntas. |
 | **Período activo** | El tiempo entre la apertura y el cierre de la encuesta. Lo que se toma o llega dentro del período entra en la estadística, según la regla de §3.4. |
-| **Cierre** | El fin del período. Puede ser por fecha, fijada al abrir la encuesta, o manual, cuando coordinación lo decide (§3.3). |
+| **Cierre** | El fin del período. Puede ser por fecha, fijada al abrir la encuesta, o manual, cuando el administrador lo decide (§3.3). |
 | **Fuera de período** | La marca de una respuesta que no entra en la estadística porque no cumple la regla del período. Se guarda para auditoría y puede figurar en el informe, pero no entra en ningún cálculo ni en lo publicado. |
 | **Procesar** | Calcular los resultados con las respuestas válidas y publicarlos por cortes. |
 | **Mesa UX** | La mesa de experiencia de usuario de relevamiento de campo. El PO le delegó la firma de la primera maqueta, con un experto en encuestas de movilidad sumado. |
@@ -49,13 +51,13 @@ Varias de esas preguntas nacen de un mismo hueco: nunca se escribió la historia
 
 Lo que sigue es la historia que contó el PO, ordenada en pasos. Las palabras del PO están en §6.
 
-1. **Armar la plantilla.** En el panel de control, un administrador da de alta a los encuestadores.
+1. **Armar la plantilla.** En el panel de control, el administrador da de alta a los encuestadores.
 2. **Abrir.** En el panel se da de alta la encuesta: su formulario, su período de vigencia y los encuestadores de la plantilla que trabajan en ella (§3.2).
 3. **Bajar.** El encuestador ingresa una vez, con señal. La app baja el formulario de la encuesta a la que está asignado. Ese formulario vale para el período, desde que abre hasta que cierra.
 4. **Encuestar.** El encuestador toma encuestas en la calle, con o sin señal, durante meses si hace falta.
 5. **Enviar.** Cuando hay señal, la app manda lo pendiente. El encuestador ve siempre «Por enviar: N» y puede forzar el envío.
 6. **Cerrar.** En algún momento se cierra el período. Qué pasa en el teléfono cuando cierra depende de la variante (§3.3).
-7. **Procesar.** Coordinación procesa la encuesta. Son válidas las respuestas que cumplen la regla del período (§3.4). Las demás quedan marcadas «fuera de período»: no entran en los cálculos, pero pueden figurar en el informe.
+7. **Procesar.** El administrador procesa la encuesta. Son válidas las respuestas que cumplen la regla del período (§3.4). Las demás quedan marcadas «fuera de período»: no entran en los cálculos, pero pueden figurar en el informe.
 8. **Publicar.** Los resultados salen por cortes, sin que se pueda reconocer a nadie.
 
 **Consecuencia para el cuestionario.** Como el formulario vale para su período, no cambia en medio de la encuesta. Se admiten sólo correcciones que no cambian el sentido. Un cuestionario nuevo es una encuesta nueva, con su propio período. Si el encuestador tiene una encuesta a medio hacer cuando llega una corrección, la termina con lo que tenía. Así se cumple el criterio de éxito «una encuesta empezada con la v1 termina con la v1».
@@ -82,8 +84,8 @@ Hay dos casos reales, y el sistema tiene que servir para los dos:
 | N.º | Pregunta | Propuesta de Mi-Claudia | Estado |
 |---|---|---|---|
 | H-1 | ¿Se puede sumar o sacar un encuestador con la encuesta en curso? | Sí, las dos cosas. Al sacarlo, lo que ya tomó cuenta según la regla del período y lo pendiente se puede seguir enviando, pero no puede tomar encuestas nuevas. El teléfono se entera en la próxima sincronización. | **Decidida por el PO** (19/12, 23:21): va la propuesta |
-| H-2 | ¿Quién maneja el panel: un administrador que arma la plantilla y otro rol, coordinación, que abre la encuesta? | En la PoC hay un solo rol, el administrador, que hace todo desde el panel: la plantilla, la encuesta, la asignación, el seguimiento, el rechazo de entregas y la publicación. Separar roles queda para una versión siguiente. | Pendiente |
-| H-3 | ¿Qué pasa si un encuestador hizo mal el procedimiento? | Ver abajo. | **Decidida por el PO** (19/12, 23:21); el detalle, a confirmar |
+| H-2 | ¿Quién maneja el panel? El pedido inicial nombra a «coordinación» y a un «administrador» como si fueran dos roles del panel. | Hay dos clases de usuario. El **administrador** es el único que entra al panel y hace todo: la plantilla, la encuesta, la asignación, el seguimiento, el rechazo de entregas y la publicación. Los **encuestadores** usan sólo la app y no acceden a ninguna función del administrador. «Coordinación» deja de ser un rol aparte. | **Decidida por el PO** (19/12, 23:28) |
+| H-3 | ¿Qué pasa si un encuestador hizo mal el procedimiento? | Ver abajo. | **Decidida por el PO** (19/12, 23:21); el detalle, aceptado sin cambios (23:28) |
 
 **H-3: ver y rechazar las entregas de un encuestador.**
 
@@ -92,7 +94,7 @@ Hay dos casos reales, y el sistema tiene que servir para los dos:
 **Propuesta de Mi-Claudia para el detalle:**
 - **Ver:** el seguimiento se puede filtrar por encuestador. Muestra cuántas entregas tiene, de qué días y en qué estado está cada una.
 - **Rechazar:** se puede rechazar una entrega suelta o todas las de un encuestador entre dos fechas. El administrador escribe el motivo.
-- **Qué pasa con lo rechazado:** no se borra. Queda marcado «rechazada por coordinación», con el motivo y quién lo hizo. No entra en los cálculos, igual que lo que queda fuera de período, pero se ve en la auditoría y puede figurar en el informe.
+- **Qué pasa con lo rechazado:** no se borra. Queda marcado «rechazada por el administrador», con el motivo y quién lo hizo. No entra en los cálculos, igual que lo que queda fuera de período, pero se ve en la auditoría y puede figurar en el informe.
 - **Se puede deshacer:** si fue un error, el administrador la vuelve a aceptar.
 - **Lo ya publicado no cambia:** un corte publicado queda como salió. El rechazo cuenta desde el corte siguiente, y ese corte dice cuántas entregas se rechazaron.
 - **Nombre:** hoy la maqueta llama «Rechazada» a lo que rechaza el servidor. Con esto hay dos rechazos distintos, y se nombran en la pregunta 3 de §5.
@@ -103,18 +105,18 @@ El PO planteó dos variantes. Lo que cambia entre ellas es qué hace el teléfon
 
 | | **Variante A: el formulario sabe cuándo termina** | **Variante B: se toma sin límite y el cierre es manual** |
 |---|---|---|
-| Cómo cierra | Por fecha. El formulario baja con la fecha de cierre. | Coordinación lo cierra a mano, cuando decide. |
+| Cómo cierra | Por fecha. El formulario baja con la fecha de cierre. | El administrador lo cierra a mano, cuando decide. |
 | Qué hace la app al cerrar | Deja de ofrecer «Encuestar», aunque no tenga señal, y muestra «La encuesta cerró: sólo enviar». Lo pendiente se sigue enviando. | Nada. El encuestador sigue tomando y, cuando sincroniza, manda todo. Con señal, sigue mandando aunque el período ya esté cerrado. |
 | Qué ve el encuestador | «La encuesta cierra el 31/03» desde el primer día. | No sabe que cerró hasta que sincroniza. |
 | Qué pasa con lo tomado después del cierre | No se puede tomar. | Llega y queda «fuera de período». |
-| A favor | El encuestador no pierde trabajo en encuestas que no van a contar, y no se piden datos personales que no se van a usar (la ley pide no juntar datos de más). | Es la más simple de construir. Coordinación cierra cuando quiere, sin fijar fecha antes. |
-| En contra | La fecha la controla el reloj del teléfono, que se puede cambiar. Si coordinación quiere cerrar antes, el teléfono se entera recién al sincronizar. | Un encuestador sin señal puede pasar semanas tomando encuestas que no cuentan, con datos personales de gente que respondió para nada. |
+| A favor | El encuestador no pierde trabajo en encuestas que no van a contar, y no se piden datos personales que no se van a usar (la ley pide no juntar datos de más). | Es la más simple de construir. El administrador cierra cuando quiere, sin fijar fecha antes. |
+| En contra | La fecha la controla el reloj del teléfono, que se puede cambiar. Si el administrador quiere cerrar antes, el teléfono se entera recién al sincronizar. | Un encuestador sin señal puede pasar semanas tomando encuestas que no cuentan, con datos personales de gente que respondió para nada. |
 
 **Qué tomó el pedido inicial.** Tomó la B sin decirlo. El pedido dice que lo que llega con el período cerrado se guarda para auditoría y no entra en los cálculos, pero no dice qué hace la app al cerrar. Tampoco dice si el cierre es por fecha o manual: sólo que el período es «el ciclo que se define al lanzarla».
 
 **Propuesta de Mi-Claudia: la variante A, con el cierre manual como excepción.**
 - El formulario baja con su fecha de cierre, y la app deja de ofrecer «Encuestar» cuando la fecha pasa, aunque no tenga señal.
-- Si coordinación necesita cerrar antes, puede hacerlo. El teléfono se entera en la próxima sincronización, y lo que se haya tomado entre el cierre manual y esa sincronización queda «fuera de período».
+- Si el administrador necesita cerrar antes, puede hacerlo. El teléfono se entera en la próxima sincronización, y lo que se haya tomado entre el cierre manual y esa sincronización queda «fuera de período».
 - Lo pendiente se sigue enviando siempre, y el servidor aplica la regla de §3.4.
 
 Motivo: cierra la historia en las dos puntas, en el teléfono y en el servidor, y le ahorra trabajo inútil al encuestador. También evita juntar datos personales que no se van a usar. Para un ejercicio académico, el riesgo del reloj del teléfono es aceptable.
@@ -131,7 +133,7 @@ Hay dos relojes posibles:
 Hoy el pedido inicial dice que decide la hora de llegada. Es un supuesto de Mi-Claudia del 9/12, porque el reloj del teléfono no prueba cuándo se tomó la encuesta. Ese supuesto tiene un costo: una encuesta tomada dentro del período pero enviada después del cierre, por ejemplo por un encuestador que estuvo semanas sin señal, queda fuera de la estadística. Eso choca con la meta principal del producto, que es que toda encuesta tomada sin señal, aunque pasen meses, llegue al servidor sin perderse.
 
 **Propuesta de Mi-Claudia: decide la hora en que se tomó.**
-- Cuenta lo que se tomó dentro del período, llegue cuando llegue, hasta que coordinación procesa la encuesta.
+- Cuenta lo que se tomó dentro del período, llegue cuando llegue, hasta que el administrador procesa la encuesta.
 - Lo que llega después de procesar queda «fuera de período», para auditoría y para el informe.
 - El servidor descarta como hora de toma cualquier hora posterior a la de llegada, y la marca para revisar.
 - Se retira el supuesto [MC] de la hora de llegada.
@@ -190,6 +192,7 @@ Estado de cada pregunta. Las que dicen «pendiente» se tratan con el PO de a un
 ## 6. Fuentes
 
 **Palabra del PO**
+- Sábado 19/12/2026, 23:28, en la consola de Mi-Claudia (mensaje `6aad949a`): «me gusta tu propuesta, me confundis porq ue dos reoles, tenemos el administrador raiz y luego los encuestadores, obviamente los encuestadores no va acceder a las funciones del administrador».
 - Sábado 19/12/2026, 23:21, en la consola de Mi-Claudia (mensaje `57f87821`): «sí, va tu propuesta, sabes lo que el administrador pueda ver las entregas por usuario y las pueda rechazar - que pasa un encuetador resultó que hizo mal el procedimiento , todo desde el adminsitador? seguí con la H-2».
 - Sábado 19/12/2026, 22:19, en la consola de Mi-Claudia (mensaje `a1495f9e`): «hay panel de control, se da de alta por un admin usuarios que son encuestadores, se da de alta una encuesta , tiene un periodo de vigencia, y dudrante ese periodo de vigencia los encuestadores trabajan con el formulario que se descargan - pero ahi la historia, en el panel de control se tiene que dar de alta a los usuarios y el formulario. y surjen preguntas - esos usuarios se dan de alta por cada formulario?- yo diria que sí, porque por ejemplo el senso nacional, los encuestadores son vigentes durante el periodo de la encuesta. ahora me decis que no, porque puede ser una empresa de opinion publica - bueno te tomo ese concepto .- y se dan de alta los usuarios, y cuando se da alta el formulario se asignan los usuarios que se encuentren cargados en la plantilla».
 - Sábado 19/12/2026, 22:02, en la consola de Mi-Claudia (mensaje `60fc9650`): «abris la encuesta - los encuestadores salen a encuestar y luego en algun momento se cierra el periodo de la encuesta - los formularios que se bajan con la app, son durante el periodo de la encuesta , desde que inicia hasta que cierra, - que pasa?, el encuestador toma las encuestas mientras el formulario este activo, y sin conexión, toma hasta que el formulario diga se termino el periodo, es una posibilidad - la otra es que el encuestador tome y tome indefenidamente y cuando sincronice mande todo - o con internet siga mandando aunque cerro manualmente el periodo de la encuesta - es decir con cierre manual - ahora cuando se procese la encuesta, los datos validos son durante el periodo activo del proceso del encuestado - los datos quedan como fuera del periodo y no se incluyen pueden ser parte del informe».
