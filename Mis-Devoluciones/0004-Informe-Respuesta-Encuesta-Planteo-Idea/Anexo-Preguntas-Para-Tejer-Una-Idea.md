@@ -1,6 +1,6 @@
 # Anexo: las preguntas para tejer una idea
 
-> Borrador de Mi-Claudia, sábado 19/12/2026, a las 23:5x, a pedido del PO: «podes capturar las preguntas que se deberian hacer los agentes? ., la logica y razonamientos? […] genericamente para aplicarse a algo mas? en otro contexto […] tenemos libros y bibliografia de razonamientos».
+> Borrador de Mi-Claudia, sábado 19/12/2026, a las 23:4x, a pedido del PO: «podes capturar las preguntas que se deberian hacer los agentes? ., la logica y razonamientos? […] genericamente para aplicarse a algo mas? en otro contexto […] tenemos libros y bibliografia de razonamientos».
 > Sale de la devolución 0004 (Trayecto), donde el PO cerró en una hora una historia que los agentes habían dejado abierta durante dos semanas. Está escrito en general, para usarlo al armar cualquier idea, plan, política o diseño, no sólo una encuesta.
 > Es un borrador: falta que una mesa lo contraste con la bibliografía página por página y lo conforme como conocimiento de la base (§6).
 
