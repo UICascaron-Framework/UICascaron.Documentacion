@@ -7,6 +7,7 @@ Los expedientes nuevos del framework van en esta carpeta, numerados.
 | Expediente | Qué | Estado |
 |---|---|---|
 | [0002](0002-Publicacion-Del-Framework.md) | Publicación del framework y sus PoC: pedido del PO, barrido de la fase 1039, su respuesta y la publicación (fase 1045) | cerrado el 2026-12-06 |
+| [0003](0003-Sincronizacion-Resiliente/README.md) | Sincronización resiliente, tramo 1: cómo sincronizan los instrumentos de relevamiento, la red en el teléfono y el paquete completo; informe, propuesta, ADR-0004 en borrador e impacto en las apps | abierto: espera las respuestas del PO a las K3 y la prueba medida |
 
 El 0001 es el heredado de Lab-Documentos (abajo).
 
