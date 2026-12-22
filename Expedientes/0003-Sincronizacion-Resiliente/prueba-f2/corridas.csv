@@ -1,0 +1,55 @@
+escenario,variable,corrida,valida,m1,m2,m2_reenvios,m2_post_extra,m3,m4,m5,m6_put_sin_201,m6_put_20s,m6_fc,fotos_mal,nota
+E1,-,e1r1t114035,1,1.0,0,0,0,1.0,0.26,2.17,0,0,0,0,PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E1,-,e1r1t114058,1,1.0,0,0,0,1.0,0.17,2.32,0,0,0,0,PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E1,-,e1r2t114114,1,1.0,0,0,0,1.0,0.24,2.32,0,0,0,0,PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E1,-,e1r3t114130,1,1.0,0,0,0,1.0,0.25,1.97,0,0,0,0,PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E1,-,e1r4t114145,1,1.0,0,0,0,1.0,0.21,2.37,0,0,0,0,PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E3,D=0,e3d0r1t114201,1,1.0,0,0,0,1.0,6.15,1.08,0,0,0,0,m4 desde wifi on + D; consultas DNS=1 demora=['0.0'] PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E3,D=0,e3d0r2t114230,1,1.0,0,0,0,1.0,5.91,1.19,0,0,0,0,m4 desde wifi on + D; consultas DNS=1 demora=['0.0'] PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E3,D=0,e3d0r3t114259,1,1.0,0,0,0,1.0,5.73,1.29,0,0,0,0,m4 desde wifi on + D; consultas DNS=1 demora=['0.0'] PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E3,D=0,e3d0r4t114328,1,1.0,0,0,0,1.0,5.98,1.45,0,0,0,0,m4 desde wifi on + D; consultas DNS=1 demora=['0.0'] PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E3,D=0,e3d0r5t114357,1,1.0,0,0,0,1.0,6.0,1.12,0,0,0,0,m4 desde wifi on + D; consultas DNS=1 demora=['0.0'] PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E3,D=2,e3d2r1t114426,1,1.0,0,0,0,1.0,5.9,1.27,0,0,0,0,m4 desde wifi on + D; consultas DNS=1 demora=['2.0'] PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E3,D=2,e3d2r2t114458,1,1.0,0,0,0,1.0,5.96,1.56,0,0,0,0,m4 desde wifi on + D; consultas DNS=1 demora=['2.0'] PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E3,D=2,e3d2r3t114529,1,1.0,0,0,0,1.0,5.9,1.4,0,0,0,0,m4 desde wifi on + D; consultas DNS=1 demora=['2.0'] PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E3,D=2,e3d2r4t114600,1,1.0,0,0,0,1.0,5.85,1.5,0,0,0,0,m4 desde wifi on + D; consultas DNS=1 demora=['2.0'] PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E3,D=2,e3d2r5t114631,1,1.0,0,0,0,1.0,5.97,1.19,0,0,0,0,m4 desde wifi on + D; consultas DNS=1 demora=['2.0'] PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E3,D=5,e3d5r1t114702,1,0.0,0,0,0,0.0,,,0,0,5,0,m4 desde wifi on + D; consultas DNS=4 demora=['5.0']; incompleta PUT/foto
+E3,D=5,e3d5r2t115029,1,0.0,0,0,0,0.0,,,0,0,5,0,m4 desde wifi on + D; consultas DNS=5 demora=['5.0']; incompleta PUT/foto
+E3,D=5,e3d5r3t115356,1,0.0,0,0,0,0.0,,,0,0,5,0,m4 desde wifi on + D; consultas DNS=4 demora=['5.0']; incompleta PUT/foto
+E3,D=5,e3d5r4t115722,1,0.0,0,0,0,0.0,,,0,0,5,0,m4 desde wifi on + D; consultas DNS=4 demora=['5.0']; incompleta PUT/foto
+E3,D=5,e3d5r5t120049,1,0.0,0,0,0,0.0,,,0,0,5,0,m4 desde wifi on + D; consultas DNS=4 demora=['5.0']; incompleta PUT/foto
+E3,D=15,e3d15r1t120417,1,0.0,0,0,0,0.0,,,0,0,5,0,m4 desde wifi on + D; consultas DNS=9 demora=['15.0']; incompleta PUT/foto
+E3,D=15,e3d15r2t120754,1,0.0,0,0,0,0.0,,,0,0,5,0,m4 desde wifi on + D; consultas DNS=8 demora=['15.0']; incompleta PUT/foto
+E3,D=15,e3d15r3t121130,1,0.0,0,0,0,0.0,,,0,0,5,0,m4 desde wifi on + D; consultas DNS=8 demora=['15.0']; incompleta PUT/foto
+E3,D=15,e3d15r4t121506,1,0.0,0,0,0,0.0,,,0,0,5,0,m4 desde wifi on + D; consultas DNS=9 demora=['15.0']; incompleta PUT/foto
+E3,D=15,e3d15r5t121843,1,0.0,0,0,0,0.0,,,0,0,5,0,m4 desde wifi on + D; consultas DNS=9 demora=['15.0']; incompleta PUT/foto
+E5,speed edge,e5speededger1t122220,1,1.0,0,0,200,1.0,615.2,0.46,0,0,0,0,en 10 min llegaron fotos []; con red full después: completa a 120 s PUT/foto f1:1 f2:1 f3:1
+E5,speed edge,e5speededger2t123252,1,1.0,1,1,57,1.0,544.85,65.52,1,0,0,0,en 10 min llegaron fotos []; con red full después: completa a 120 s PUT/foto f1:2 f2:1 f3:1
+E5,speed edge,e5speededger3t124349,1,1.0,3,17,17,0.667,0.2,40.2,18,1,0,0,en 10 min llegaron fotos []; con red full después: incompleta a 120 s PUT/foto f1:7 f2:7 f3:6
+E5,speed umts,e5speedumtsr1t125609,1,1.0,3,15,17,0.333,20.29,40.3,17,0,0,0,en 10 min llegaron fotos []; con red full después: incompleta a 120 s PUT/foto f1:6 f2:6 f3:6
+E5,speed umts,e5speedumtsr2t130825,1,1.0,3,17,18,0.667,0.16,40.16,18,1,0,0,en 10 min llegaron fotos []; con red full después: incompleta a 120 s PUT/foto f1:7 f2:7 f3:6
+E5,speed umts,e5speedumtsr3t132040,1,1.0,3,15,18,0.333,0.2,60.2,17,1,0,0,en 10 min llegaron fotos []; con red full después: incompleta a 120 s PUT/foto f1:6 f2:6 f3:6
+E5,delay gprs,e5delaygprsr1t133255,1,1.0,0,0,0,1.0,0.2,0.52,0,0,0,0,"en 10 min llegaron fotos [f1,f2,f3]; con red full después: completa a 120 s PUT/foto f1:1 f2:1 f3:1"
+E5,delay gprs,e5delaygprsr2t133313,1,1.0,0,0,1,1.0,0.5,0.36,0,0,0,0,"en 10 min llegaron fotos [f1,f2,f3]; con red full después: completa a 120 s PUT/foto f1:1 f2:1 f3:1"
+E5,delay gprs,e5delaygprsr3t133331,1,1.0,0,0,0,1.0,0.2,0.45,0,0,0,0,"en 10 min llegaron fotos [f1,f2,f3]; con red full después: completa a 120 s PUT/foto f1:1 f2:1 f3:1"
+E6,umts 3x1M,e6umtsr1t133350,1,1.0,1,4,7,0.0,-29.44,0.0,5,0,10,0,"en el corte 1 el receptor lista la fila: sí, con 0 de 3 fotos; incompleta a 420 s PUT/foto f1:5"
+E6,umts 3x1M,e6umtsr2t134132,1,1.0,1,3,8,0.0,-29.35,0.0,4,0,17,0,"en el corte 1 el receptor lista la fila: sí, con 0 de 3 fotos; incompleta a 420 s PUT/foto f1:4"
+E6,umts 3x1M,e6umtsr3t134914,1,1.0,1,5,9,0.0,-29.31,0.0,6,0,8,0,"en el corte 1 el receptor lista la fila: sí, con 0 de 3 fotos; incompleta a 420 s PUT/foto f1:6"
+E6,umts 3x1M,e6umtsr4t135656,1,1.0,1,4,9,0.0,-29.34,0.0,5,0,18,0,"en el corte 1 el receptor lista la fila: sí, con 0 de 3 fotos; incompleta a 420 s PUT/foto f1:5"
+E6,umts 3x1M,e6umtsr5t140438,1,1.0,1,5,10,0.0,-29.39,0.0,6,0,8,0,"en el corte 1 el receptor lista la fila: sí, con 0 de 3 fotos; incompleta a 420 s PUT/foto f1:6"
+E2,3s,e23sr1t141221,0,1.0,0,0,1,1.0,0.81,1.7,0,0,0,0,todo llegó antes del corte (sin envío en curso) PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E2,3s,e23sr2t141236,0,1.0,0,0,0,1.0,0.18,2.15,0,0,0,0,todo llegó antes del corte (sin envío en curso) PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E2,3s,e23sr3t141251,0,1.0,0,0,0,1.0,0.28,1.99,0,0,0,0,todo llegó antes del corte (sin envío en curso) PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E2,3s,e23sr4t141306,0,1.0,0,0,0,1.0,0.2,1.74,0,0,0,0,todo llegó antes del corte (sin envío en curso) PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E2,3s,e23sr5t141321,0,1.0,0,0,0,1.0,0.21,1.9,0,0,0,0,todo llegó antes del corte (sin envío en curso) PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E2,10s,e210sr1t141336,0,1.0,0,0,0,1.0,0.24,1.65,0,0,0,0,todo llegó antes del corte (sin envío en curso) PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E2,10s,e210sr2t141350,0,1.0,0,0,0,1.0,0.19,1.83,0,0,0,0,todo llegó antes del corte (sin envío en curso) PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E2,10s,e210sr3t141405,0,1.0,0,0,0,1.0,0.18,1.75,0,0,0,0,todo llegó antes del corte (sin envío en curso) PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E2,10s,e210sr4t141420,0,1.0,0,0,0,1.0,0.27,1.76,0,0,0,0,todo llegó antes del corte (sin envío en curso) PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E2,10s,e210sr5t141435,0,1.0,0,0,0,1.0,0.2,1.95,0,0,0,0,todo llegó antes del corte (sin envío en curso) PUT/foto f1:1 f2:1 f3:1 f4:1 f5:1
+E3,D=30,e3d30r1t141449,1,0.0,0,0,0,0.0,,,0,0,5,0,m4 desde wifi on + D; consultas DNS=8 demora=['30.0']; incompleta PUT/foto
+E3,D=30,e3d30r2t141840,1,0.0,0,0,0,0.0,,,0,0,5,0,m4 desde wifi on + D; consultas DNS=8 demora=['30.0']; incompleta PUT/foto
+E3,D=30,e3d30r3t142231,1,0.0,0,0,0,0.0,,,0,0,5,0,m4 desde wifi on + D; consultas DNS=8 demora=['30.0']; incompleta PUT/foto
+E3,D=30,e3d30r4t142622,1,0.0,0,0,0,0.0,,,0,0,5,0,m4 desde wifi on + D; consultas DNS=9 demora=['30.0']; incompleta PUT/foto
+E3,D=30,e3d30r5t143013,1,0.0,0,0,0,0.0,,,0,0,5,0,m4 desde wifi on + D; consultas DNS=9 demora=['30.0']; incompleta PUT/foto
