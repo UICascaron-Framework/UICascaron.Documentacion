@@ -142,6 +142,8 @@ K2: las decide la mesa y se avisan al PO con un plazo para objetar de 48 horas d
 
 Las 12 K3 del dictamen §3, pasadas por un filtro. **Salida:** «Ya decidido» si una frase del PO la contesta para este caso; «Confirmación» si sólo se infiere; «K2 con aviso» si la evidencia lleva a una sola respuesta reversible que no toca alcance, dinero, seguridad, lo público, equipos ni la experiencia que definió el PO; «Pregunta» en el resto.
 
+**Todas contestadas el 2026-12-23** (`Mandato-2026-12-23.md`).
+
 | K3 | Tema | Salida |
 |---|---|---|
 | K3-1 | Acción puntual con un ajuste fijo | Pregunta 1 |
@@ -162,9 +164,13 @@ Las 12 K3 del dictamen §3, pasadas por un filtro. **Salida:** «Ya decidido» s
 ### Confirmaciones
 
 - **A (K3-7).** Creo que ya lo contestaste con «"sólo con wifi" como sugerencia que la persona puede cambiar» (respuesta delegada del 21/12/2026, sobre el valor por defecto del envío automático en Trayecto). ¿Vale para esto: que en Trayecto el administrador no pueda **fijar** la red del envío con la app cerrada, y en RelevamientoVial sí? Difiere en que aquello era el valor inicial, no si se puede bloquear. Para RelevamientoVial la mesa propone la lista de C-13 (voz C).
+  - **Respuesta del PO (2026-12-23):** sí, como propone la mesa. Ver `Mandato-2026-12-23.md`.
 - **B (K3-12).** Creo que ya lo contestaste con «con la credencial propia del teléfono que sólo sube y el administrador puede revocar» (21/12/2026, sobre el envío con la app cerrada con cuenta). ¿Vale también para el modo sin cuenta, con un alta por código de un solo uso? Difiere en que hoy ese modo sube sin token y exigirla obliga a un alta y a una fecha de corte; si no, el panel dice «este equipo no se puede revocar» (disidencia de coherencia).
+  - **Respuesta del PO (2026-12-23):** sí, como propone la mesa. Ver `Mandato-2026-12-23.md`.
 - **C (K3-4).** Creo que ya lo contestaste al contar que «el administrador habilita la salida del equipo desde el panel y le da el visto bueno al usuario» (relevamiento vial, sobre la salida sin terminal de retiro). ¿Vale para esto: alcanza con el panel y la aceptación en el teléfono es optativa? Difiere en que tu relato no dice si el usuario tiene que aceptar en el teléfono, y sin señal esa aceptación llega tarde.
+  - **Respuesta del PO (2026-12-23):** sí, como propone la mesa. Ver `Mandato-2026-12-23.md`.
 - **D (K3-5).** Creo que ya lo contestaste con «Sí, con motivo y firma, distinto de un completo» (respuesta delegada del 21/12/2026, sobre dar por cerrado un registro incompleto). ¿Vale para esto: un equipo devuelto con pendientes queda «devuelto con pendientes», con alerta, hasta que suban o el administrador los dé por perdidos con un motivo? Difiere en que aquello era un registro con una foto perdida, y esto es el equipo entero.
+  - **Respuesta del PO (2026-12-23):** sí, como propone la mesa. Ver `Mandato-2026-12-23.md`.
 
 ### Preguntas
 
@@ -174,30 +180,37 @@ Ordenadas por lo que frenan: las dos primeras traban la configuración en dos ca
    - *Historia:* el administrador fijó «sólo con wifi». El agente está en un hotel sin wifi, con datos móviles, y le falta un mapa de 800 MB; la oficina no puede destrabarlo porque el cambio llega con la próxima sincronización, que el mismo ajuste impide.
    - *Propuesta de la mesa:* el administrador elige, por ajuste, si permite «bajar esto ahora por datos» una vez. Se registra y se reporta.
    - *Da por sentado* que «fijo» bloquea cambiar el ajuste; *falta entender* si bloquea también hacer una excepción de una sola vez.
+   - **Respuesta del PO (2026-12-23):** sí, como propone la mesa. Ver `Mandato-2026-12-23.md`.
 2. **¿La consulta de configuración y el reporte pueden usar los datos móviles del encuestador? (K3-8)**
    - *Historia:* en Trayecto el teléfono y el abono son del encuestador, que eligió «sólo wifi» o apagó la sincronización; un perfil equivocado que corta la red deja a los equipos sin el arreglo por semanas.
    - *Propuesta de la mesa:* sí, con un tope de KB (por consulta o por día; los jurados difieren) y la pantalla «qué ve la organización» lo dice.
    - *Da por sentado* que la consulta es chica y nunca arrastra el plan; *falta entender* si gastar datos del encuestador, aunque sean pocos, es aceptable.
+   - **Respuesta del PO (2026-12-23):** sí, como propone la mesa. Ver `Mandato-2026-12-23.md`. Suma la opción de red «lo maneja el sistema operativo», sin restricción propia de la app, que elige el administrador junto a «sólo con wifi» y las excepciones.
 3. **¿Qué piezas de la gestión de equipos entran en la primera versión? (K3-11)**
    - *Historia:* la salida y el plan con mapas son las piezas más caras, y el dictamen no costea cada una.
    - *Propuesta de la mesa:* las dos capas, «todos» y las etiquetas ordenadas, el reporte, la revocación y el lote con Q6; la salida (sólo el registro) y el plan con mapas, después.
    - *Da por sentado* que las dos capas entran (capacidad del framework); *falta entender* cuánto de RelevamientoVial tiene que mostrar la primera versión.
+   - **Respuesta del PO (2026-12-23):** sí, como propone la mesa. Ver `Mandato-2026-12-23.md`.
 4. **¿Qué roles hay y qué puede cada uno? (K3-6)**
    - *Historia:* un equipo se pierde un domingo y el administrador no está.
    - *Propuesta de la mesa:* administrador, encargado y lector. El encargado de una etiqueta revoca y aplica perfiles sólo a su etiqueta, y queda en la auditoría; «todos» y el orden de las etiquetas, sólo el administrador.
    - *Da por sentado* que hay más de un administrador posible; *falta entender* cuánto se le delega al encargado.
+   - **Respuesta del PO (2026-12-23):** sí, como propone la mesa. Ver `Mandato-2026-12-23.md`.
 5. **¿Qué datos del equipo se reportan, por app? (K3-2)**
    - *Historia:* el teléfono de Trayecto es del encuestador, y el mensaje de una falla puede arrastrar lo que respondió un encuestado.
    - *Propuesta de la mesa:* la lista «Sí» de S 2.6; el modelo, encendido en RelevamientoVial y apagado en Trayecto; las fallas con tipo y código, sin el mensaje ni la pila, salvo un diagnóstico pedido que la persona ve.
    - *Da por sentado* que versión, sincronización y configuración se reportan; *falta entender* dónde está el límite con la persona en un teléfono propio.
+   - **Respuesta del PO (2026-12-23):** sí, como propone la mesa. Ver `Mandato-2026-12-23.md`.
 6. **¿Va la pantalla «qué ve la organización» con la lectura del art. 5 de la Ley 25.326? (K3-9)**
    - *Historia:* el encuestador usa su teléfono y la organización recibe datos de él.
    - *Propuesta de la mesa:* la pantalla y la lectura de S 2.6, con la confirmación de un abogado como pedido aparte.
    - *Da por sentado* que hace falta un aviso; *falta entender* si la lectura legal la confirma un abogado antes de publicar.
+   - **Respuesta del PO (2026-12-23):** sí, como propone la mesa. Ver `Mandato-2026-12-23.md`. La confirmación de un abogado es un pedido aparte, con su costo, que decide el PO.
 7. **¿Se borra lo que el receptor ya confirmó cuando se revoca la credencial? (K3-3)**
    - *Historia:* un encuestador deja la organización, o le roban el teléfono, y quedan respuestas de terceros.
    - *Propuesta de la mesa:* sí, como un retiro selectivo («Retire» de Intune); lo pendiente no se borra.
    - *Da por sentado* que lo pendiente se conserva; *falta entender* si borrar en el teléfono lo ya confirmado es lo que querés, porque no se puede deshacer.
+   - **Respuesta del PO (2026-12-23):** sí, como propone la mesa. Ver `Mandato-2026-12-23.md`.
 
 ## 7. Lo que queda afuera
 

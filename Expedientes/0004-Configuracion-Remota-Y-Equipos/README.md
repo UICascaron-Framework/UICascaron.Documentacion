@@ -13,6 +13,7 @@
 7. [La mesa](#7-la-mesa)
 8. [Qué se entrega](#8-qué-se-entrega)
 9. [Reglas](#9-reglas)
+10. [Panel y eventos](#10-panel-y-eventos)
 
 ## 1. Palabras
 
@@ -117,3 +118,7 @@ Si el frente D necesita una prueba en un teléfono, se diseña acá y se corre d
 - **Fuentes:** cada afirmación lleva su fuente verificada: un enlace que se abrió, o archivo y línea. Lo que no se pudo verificar se marca `[SIN VERIFICAR]`. Nada de memoria sin fuente.
 - **Repositorio público:** sin nombres de personas, equipos o servidores internos, sesiones de trabajo, números de tarea o de fase, rutas de gestión ni nombres de modelos de IA. El PO es «el PO».
 - **Límites:** no se instala nada; no se usan teléfonos ni emuladores en este tramo; ningún secreto va al texto.
+
+## 10. Panel y eventos
+
+El 2026-12-23 el PO contestó todas las preguntas y confirmaciones de la Propuesta §6 y abrió un tema nuevo: el panel gobierna la configuración del equipo y ve sus eventos (`Mandato-2026-12-23.md`). Se estudió con su propia mesa, en `Panel-Y-Eventos/`, y sus reglas se suman a `ADR-0005-borrador.md`.

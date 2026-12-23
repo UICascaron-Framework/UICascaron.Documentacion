@@ -8,7 +8,7 @@ Los expedientes nuevos del framework van en esta carpeta, numerados.
 |---|---|---|
 | [0002](0002-Publicacion-Del-Framework.md) | Publicación del framework y sus PoC: pedido del PO, barrido de la fase 1039, su respuesta y la publicación (fase 1045) | cerrado el 2026-12-06 |
 | [0003](0003-Sincronizacion-Resiliente/README.md) | Sincronización resiliente, tramo 1: cómo sincronizan los instrumentos de relevamiento, la red en el teléfono y el paquete completo; informe, propuesta, respuestas del PO, ADR-0004 aceptado, prueba medida e impacto en las apps | abierto: falta en la prueba medida el paso de wifi a datos con un envío en curso |
-| [0004](0004-Configuracion-Remota-Y-Equipos/README.md) | Configuración remota con bloqueo y gestión de equipos (tramo 2): configuración en dos capas, perfiles por etiqueta, lo que reporta el equipo, credencial del teléfono, salida del equipo y plan de trabajo; informe, propuesta y ADR-0005 en borrador | abierto: espera las respuestas del PO a sus preguntas y confirmaciones |
+| [0004](0004-Configuracion-Remota-Y-Equipos/README.md) | Configuración remota con bloqueo y gestión de equipos (tramo 2): configuración en dos capas, perfiles por etiqueta, lo que reporta el equipo, credencial del teléfono, salida del equipo y plan de trabajo; informe, propuesta y ADR-0005 en borrador; el PO contestó todo el 2026-12-23. [Panel y eventos](0004-Configuracion-Remota-Y-Equipos/Panel-Y-Eventos/README.md): el panel gobierna la configuración del equipo y ve sus eventos, con su propuesta | abierto: espera las respuestas del PO a las preguntas y confirmaciones de Panel y eventos |
 
 El 0001 es el heredado de Lab-Documentos (abajo).
 
