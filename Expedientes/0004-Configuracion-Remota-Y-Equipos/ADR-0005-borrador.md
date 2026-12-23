@@ -62,6 +62,14 @@ Cada fila es una pieza que se enciende por app; los métodos nuevos son un cambi
 9. **K2-9 a K2-12.** Las cuatro de la Propuesta §4.
 10. **K2-13.** Un sugerido nuevo no pisa la elección del usuario.
 11. **K2-14.** Se puede habilitar la salida con el plan no listo; sólo suma una alerta en el panel y en el teléfono.
+12. **K2-15 a K2-20 (Panel y eventos).** Las seis de `Panel-Y-Eventos/Propuesta.md` §3:
+    - el acceso a la configuración se abre o se cierra y lo niega el contenedor, sin alcanzar el tema ni lo que nunca se bloquea;
+    - la excepción de un equipo es una etiqueta de un solo miembro;
+    - el panel muestra cinco estados mínimos de la configuración;
+    - el acuse va por número de secuencia, con topes y un contador de descartes;
+    - el reporte tiene un camino aparte cuando la sincronización falla;
+    - debajo de la API 30 no se construye otro camino de captura.
+13. **Respuesta 5 del PO (Panel y eventos).** Ninguna falla sale del equipo con texto libre ni con la pila, salvo un diagnóstico pedido que la persona ve y acepta antes de enviarlo (`Panel-Y-Eventos/Propuesta.md` §2.7). La captura actual, que guarda el mensaje y el detalle crudos (`Demo/src/UICascaron.Core/Fallas/CapturaDeFallas.cs:42-44`), se corrige con la implementación del reporte del equipo.
 
 ## 4. Consecuencias
 
@@ -82,21 +90,8 @@ Cada fila es una pieza que se enciende por app; los métodos nuevos son un cambi
 
 **K2:** se avisan al PO con 48 horas para objetar desde que recibe el aviso; ninguna se implementa antes.
 
-**Preguntas al PO** (Propuesta §6, sin respuesta por defecto):
+**Preguntas al PO de la primera parte:** las siete preguntas y las cuatro confirmaciones de la Propuesta §6 tienen respuesta, «sí, como propone la mesa», del 2026-12-23 (`Mandato-2026-12-23.md`). La pregunta 2 suma la opción de red «lo maneja el sistema operativo».
 
-1. K3-1: ¿el ajuste fijo bloquea también una excepción de una sola vez, como bajar un mapa por datos?
-2. K3-8: ¿la consulta y el reporte pueden usar los datos móviles del encuestador, con un tope?
-3. K3-11: ¿qué piezas entran en la primera versión?
-4. K3-6: ¿qué roles hay y cuánto se le delega al encargado de una etiqueta?
-5. K3-2: ¿qué datos del equipo se reportan, por app?
-6. K3-9: ¿va la pantalla «qué ve la organización» con la lectura del art. 5 de la Ley 25.326?
-7. K3-3: ¿al revocar, se borra en el teléfono lo que el receptor ya confirmó?
+**Preguntas al PO de Panel y eventos:** las confirmaciones E a I y las preguntas 8 a 12 de `Panel-Y-Eventos/Propuesta.md` §4, sin respuesta por defecto.
 
-**Confirmaciones** (la mesa cree que ya están contestadas):
-
-- A. K3-7: en Trayecto el administrador no puede fijar la red del envío con la app cerrada; en RelevamientoVial, sí.
-- B. K3-12: la credencial propia vale también sin cuenta, con alta por código de un solo uso.
-- C. K3-4: alcanza con el panel; la aceptación en el teléfono es optativa.
-- D. K3-5: un equipo devuelto con pendientes queda «devuelto con pendientes» hasta que suban o se den por perdidos con motivo.
-
-Pasa a `Decisiones/` cuando estas K3 tengan respuesta y las K2 hayan cumplido el aviso.
+Pasa a `Decisiones/` cuando las K3 de Panel y eventos tengan respuesta y las K2 (K2-1 a K2-20) hayan cumplido el aviso. Si Panel y eventos se demora, las reglas 1 a 11 pueden pasar solas, con Panel y eventos como ADR aparte.
