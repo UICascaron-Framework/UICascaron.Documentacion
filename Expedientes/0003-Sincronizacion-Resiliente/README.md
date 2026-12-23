@@ -93,7 +93,7 @@ Fuentes: documentación oficial y, donde el código es abierto (ODK, Kobo, CommC
 | E. Especialista en integridad de envíos | El frente E, contra el código del framework y OpenRosa | `comisiones/voz-E.md` |
 | Refutador | Busca dónde falla en el campo: el teléfono compartido, la isla sin señal, la batería, la red que va y viene en medio de una subida, el registro a medio llegar. Propone el mínimo que alcanza para la primera versión | `comisiones/refutador.md` |
 | Jurado de cinco | Vota las opciones del refutador desde cinco lentes: evidencia, impacto, costo y beneficio, coherencia con el framework, y riesgo | `comisiones/jurado-<lente>.md` |
-| Integrador | Escribe el informe, la propuesta y el ADR en borrador | `Informe.md`, `Propuesta.md`, `ADR-0004-borrador.md` |
+| Integrador | Escribe el informe, la propuesta y el ADR en borrador | `Informe.md`, `Propuesta.md` y el ADR (hoy en `Decisiones/ADR-0004-Sincronizacion-Resiliente.md` del repositorio `UICascaron`) |
 | Impacto | Qué cambia en Trayecto, RelevamientoVial y la guía 7 | `Impacto.md` |
 
 Independencia: las voces A, B y E trabajan por separado, sin ver los informes de las otras. El refutador y los jurados no escribieron ninguno de los informes que juzgan.
@@ -102,9 +102,11 @@ Independencia: las voces A, B y E trabajan por separado, sin ver los informes de
 
 1. **Informe** (`Informe.md`): lo encontrado en A, B y E, cada afirmación con su fuente verificada.
 2. **Propuesta para el framework** (`Propuesta.md`): las capacidades que faltan y su contrato —la bandeja que sigue enviando con la app cerrada, la sincronización de subida y bajada con comprobante, la subida reanudable y la regla del paquete completo—, con lo mínimo para la primera versión.
-3. **ADR en borrador** (`ADR-0004-borrador.md`), con la forma de `Decisiones/ADR-0002-Autenticacion-Por-Piezas.md` del repositorio `UICascaron`. Pasa a `Decisiones/` cuando sus K3 tengan respuesta del PO y sus K2 hayan cumplido el plazo de aviso.
+3. **ADR**, con la forma de `Decisiones/ADR-0002-Autenticacion-Por-Piezas.md` del repositorio `UICascaron`. Se escribió en borrador y, con las K3 contestadas por el PO y las K2 vigentes desde el 2026-12-21, quedó aceptado en `Decisiones/ADR-0004-Sincronizacion-Resiliente.md` del repositorio `UICascaron`.
 4. **Impacto en las apps** (`Impacto.md`).
 5. **Lo que decide el PO:** las K3, como preguntas concretas con su propuesta y sin respuesta por defecto (por ejemplo, si la sincronización automática viene encendida y con qué red, y si el envío con la app cerrada justifica su gasto de batería).
+6. **Mandato** (`Mandato-2026-12-21.md`): el testimonio del PO del 2026-12-21, cinco mensajes literales con los que contesta y delega las K3, y su alcance por pregunta.
+7. **Respuestas** (`Respuestas.md`): cómo quedó cada una de las 14 K3 (respuesta, quién la decidió y qué cambia en la Propuesta) y que las 12 K2 rigen desde el 2026-12-21.
 
 ## 8. Reglas
 
