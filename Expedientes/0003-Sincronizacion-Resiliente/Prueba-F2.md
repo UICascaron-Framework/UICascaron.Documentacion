@@ -69,7 +69,9 @@ Fuera de la tabla, de la bitácora de la app:
 - **Los envíos extra de `edge`** (57 POST de más en la mediana) y su m4 de 545 s salen de respuestas cortadas por el mismo tope. Esa m4 se repite antes de usarla, porque esas corridas siguieron a las de E3 con D = 15 s.
 
 ## 5. Lo que no se midió
-- **E2 no quedó medido:** con la red completa, las 20 filas llegan en unos 2 s, antes de cualquier corte, así que las 10 corridas son inválidas. Para medirlo hace falta cortar con la red lenta y una fila en curso.
+- **E2 no quedó medido:** con la red completa, las 20 filas llegan en unos 2 s, antes de cualquier corte, así que las 10 corridas son inválidas.
+  - **Segundo intento (2026-12-23):** se repitió con la red `umts`, 2 filas sin fotos y 1 con una foto de 300 KB, cortando el wifi 3 s después de la primera llegada. El corte cae a mitad de la subida de la foto (las 3 filas llegaron antes y la foto no), pero el emulador del banco no tiene SIM. Al apagar el wifi, la radio queda fuera de servicio (`dumpsys telephony.registry`: `OUT_OF_SERVICE`; `Active default network: none`; un ping falla) y el teléfono queda sin red, no pasa a datos. La foto no llegó en 300 s. La corrida de prueba prueba el guion, no el paso a datos.
+  - **Qué hace falta para medirlo:** un teléfono real con datos móviles, con un receptor alcanzable desde internet (decisión del dueño del producto), o un emulador con el simulador de módem activo y una SIM emulada.
 - **E4 y E7:** E4 no se corrió; E7 espera el envío con la app cerrada.
 - **Los casos de vE (P11):** matar la app entre el 201 y el `.ok`, y corromper un byte.
 - **El teléfono real:** el paso de wifi a datos en un teléfono necesita un receptor alcanzable desde internet. Está pendiente de la decisión del dueño del producto.
