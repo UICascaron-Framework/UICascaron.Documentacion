@@ -108,7 +108,7 @@ Independencia: las voces trabajan por separado, sin ver los informes de las otra
 1. **Informe** (`Informe.md`): lo encontrado en C, D y S, cada afirmación con su fuente verificada.
 2. **Propuesta para el framework** (`Propuesta.md`): la configuración en dos capas con ajustes fijos y sugeridos, los perfiles por etiqueta, lo que ve el administrador de cada equipo y lo que el teléfono reporta, con el contrato del puente, lo mínimo para la primera versión y su costo. Cada capacidad, como pieza que se enciende o se apaga (§3).
 3. **ADR en borrador** (`ADR-0005-borrador.md`), con la forma de `Decisiones/ADR-0002-Autenticacion-Por-Piezas.md` del repositorio `UICascaron`. Pasa a `Decisiones/` cuando sus K3 tengan respuesta del PO y sus K2 hayan cumplido el plazo de aviso.
-4. **Impacto en las apps:** qué cambia en Trayecto, RelevamientoVial, la guía 7 y el panel. Se escribe al empezar la implementación de la configuración en dos capas, que parte de esta Propuesta.
+4. **Impacto en las apps:** qué cambia en Trayecto, RelevamientoVial, la guía 7 y el panel. Se escribe al empezar la implementación de la configuración en dos capas, que parte de esta Propuesta. Escrito el 2026-12-24: [Impacto-En-Las-Apps.md](Impacto-En-Las-Apps.md).
 5. **Lo que decide el PO:** las K3, como preguntas concretas con la historia que las motiva y una propuesta, sin respuesta por defecto. Por ejemplo, qué ajustes puede fijar el administrador y cuáles no, y qué datos del equipo se reportan al panel.
 
 Si el frente D necesita una prueba en un teléfono, se diseña acá y se corre después.

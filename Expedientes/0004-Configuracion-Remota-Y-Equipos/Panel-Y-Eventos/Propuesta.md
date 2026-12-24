@@ -116,6 +116,8 @@ Siguen la numeración de la primera parte (`../ADR-0005-borrador.md` §3).
 
 Las 12 K3 del dictamen §3, por el filtro de `../Propuesta.md` §6.
 
+**Todas contestadas el 2026-12-23** (`../Mandato-2026-12-23.md`, mensaje 3).
+
 | K3 | Tema | Salida |
 |---|---|---|
 | 1 | Volver a lo sugerido | Confirmación E |
@@ -136,35 +138,45 @@ Las 12 K3 del dictamen §3, por el filtro de `../Propuesta.md` §6.
 ### Confirmaciones
 
 - **E (K3 n.º 1).** Creo que ya lo contestaste con la confirmación A: en RelevamientoVial el administrador fija la red y en Trayecto sólo la sugiere. ¿Vale para esto: «volver a lo sugerido» encendido en RelevamientoVial y apagado en Trayecto? Difiere en que borra una elección de la persona en lugar de fijar.
+  - **Respuesta del PO (2026-12-23):** sí, como propone la mesa. Ver `../Mandato-2026-12-23.md`, mensaje 3.
 - **F (K3 n.º 5).** Creo que ya lo contestaste con la respuesta 5: el modelo, encendido en RelevamientoVial y apagado en Trayecto. ¿Vale para mostrar en el panel lo que eligió la persona? Difiere en que una elección, como la letra grande, dice algo de la persona y no del equipo.
+  - **Respuesta del PO (2026-12-23):** sí, como propone la mesa. Ver `../Mandato-2026-12-23.md`, mensaje 3.
 - **G (K3 n.º 7).** Creo que ya lo contestaste con «tipo y código, sin el mensaje ni la pila». ¿La huella cuenta como código? Difiere en que se calcula a partir de la pila, aunque no deja reconstruirla.
+  - **Respuesta del PO (2026-12-23):** sí, como propone la mesa. Ver `../Mandato-2026-12-23.md`, mensaje 3.
 - **H (K3 n.º 8).** Creo que ya lo contestaste con «las fallas van con tipo y código»: el cierre anterior lleva clase y código de Android. ¿Vale también para el cambio de motor web (paquete y versión del WebView)? Difiere en que no es una falla, y el cotejo con la lista «Sí» está pendiente.
+  - **Respuesta del PO (2026-12-23):** sí, como propone la mesa. Ver `../Mandato-2026-12-23.md`, mensaje 3.
 - **I (K3 n.º 9).** Creo que ya lo contestaste con la respuesta 4: el encargado actúa sólo sobre su etiqueta y queda auditado. ¿Vale para esto: cierra la configuración y vuelve a lo sugerido dentro de su etiqueta, y crear la excepción de un equipo es del administrador? Difiere de la mesa, que proponía las tres cosas sólo para el administrador en la primera versión.
+  - **Respuesta del PO (2026-12-23):** sí, como propone la mesa. Ver `../Mandato-2026-12-23.md`, mensaje 3.
 
 ### Preguntas
 
-Numeradas después de las de la primera parte. Las tres primeras traban la configuración en dos capas; las dos últimas, el reporte. Ninguna tiene respuesta por defecto.
+Numeradas después de las de la primera parte. Las tres primeras traban la configuración en dos capas; las dos últimas, el reporte. Ninguna tenía respuesta por defecto.
 
 8. **¿La capa «usuario» va por equipo o por cuenta? (K3 n.º 4)**
    - *Historia:* si dos personas usan la misma tableta por turnos, la letra grande que eligió una le queda a la otra, y el panel la atribuye al equipo.
    - *Propuesta de la mesa:* por equipo en la primera versión; por cuenta si los equipos se comparten (voz P, P1; Intune reporta por usuario [P1] `[SIN VERIFICAR]`).
    - *Da por sentado* un equipo por persona; *falta entender* si hay equipos compartidos.
+   - **Respuesta del PO (2026-12-23):** **por cuenta**, no por equipo como proponía la mesa: «porque el equipo se lo asignen a otra persona, y esa persona no tenga el perfil que se necesite». Lo que elige la persona sigue a su cuenta y no queda en el equipo para quien venga después. El modo sin cuenta lo resuelve la implementación como K2 con aviso (`../ADR-0005-borrador.md` §3). Ver `../Mandato-2026-12-23.md`, mensaje 3.
 9. **¿Qué nunca se bloquea, además del tema? (K3 n.º 2)** Toca las preguntas 5 y 6.
    - *Historia:* con la configuración cerrada y sin señal, la persona que necesita letra grande no puede agrandarla.
    - *Propuesta de la mesa:* el tamaño de letra (la app no impide el escalado del sistema [P3]), «qué ve la organización», la versión de la app, el diagnóstico y el cierre de sesión; lo hace cumplir el contenedor.
    - *Da por sentado* que la pantalla «qué ve la organización» y el diagnóstico siempre están a mano; *falta entender* si el idioma entra y si alguna organización necesita cerrar el cierre de sesión.
+   - **Respuesta del PO (2026-12-23):** sí, como propone la mesa, y suma el idioma: nunca se bloquean el tamaño de letra, «qué ve la organización», la versión de la app, el diagnóstico, el cierre de sesión ni el idioma; lo hace cumplir el contenedor. Ver `../Mandato-2026-12-23.md`, mensaje 3.
 10. **¿Un equipo cerrado se destraba sólo desde el panel? (K3 n.º 3)**
     - *Historia:* sin señal, la persona no puede cambiar nada hasta el próximo contacto; «bajar esto ahora por datos» (respuesta 1) no sirve sin señal.
     - *Propuesta de la mesa:* sí, con un cambio del fijo que baja en la próxima consulta; sin contraseña en el QR, que va en claro (`../Informe.md` §3 [W13]).
     - *Da por sentado* que se puede esperar al contacto; *falta entender* si hay trabajo de campo que no puede esperar.
+    - **Respuesta del PO (2026-12-23):** sí, como propone la mesa: se destraba sólo desde el panel, sin contraseña en el QR. Ver `../Mandato-2026-12-23.md`, mensaje 3.
 11. **¿Se agrega `instalacion.id` al registro de notificaciones? (K3 n.º 10)** Toca las preguntas 5 y 6.
     - *Historia:* un equipo deja de sincronizar y el panel sólo ve silencio; cruzarlo con las notificaciones diría si el teléfono sigue vivo.
     - *Propuesta de la mesa:* sí, y se dice en «qué ve la organización», si el servicio es propio; si el dato pasa a un proveedor externo, no, y sin él el cruce no entra.
     - *Da por sentado* que es un dato vinculable nuevo; *falta entender* si el servicio de notificaciones es propio.
+    - **Respuesta del PO (2026-12-23):** sí, como propone la mesa: con el servicio de notificaciones propio, y dicho en «qué ve la organización». Ver `../Mandato-2026-12-23.md`, mensaje 3.
 12. **¿Cuánto retiene el panel? (K3 n.º 6)** Toca la pregunta 6.
     - *Historia:* la línea de tiempo de un teléfono que es del encuestador queda en el servidor.
     - *Propuesta de la mesa:* 90 días para los eventos y el último reporte mientras el equipo esté activo; el diagnóstico pedido, hasta cerrar el caso (voz E, 2.5; la cifra no viene de una medida).
     - *Da por sentado* que hace falta un plazo; *falta entender* cuál y si el abogado de la pregunta 6 lo revisa.
+    - **Respuesta del PO (2026-12-23):** sí, como propone la mesa: 90 días para los eventos, a revisar con el uso real. Ver `../Mandato-2026-12-23.md`, mensaje 3.
 
 ## 5. Lo que queda afuera
 
